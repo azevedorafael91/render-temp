@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:02,472
+Diga um jogador com a letra I!
+
+2
+00:00:05,708 --> 00:00:13,028
+INIESTA, IBRAHIMOVIĆ, ISAK! O Iniesta fez o gol do título da Espanha na Copa de 2010.
+
+3
+00:00:13,542 --> 00:00:15,438
+Jogador com K!
+
+4
+00:00:18,708 --> 00:00:24,468
+KAKÁ, KANE, KLOSE! O Kaká foi eleito o melhor do mundo em 2007.
+
+5
+00:00:24,958 --> 00:00:26,830
+Jogador com Q!
+
+6
+00:00:30,083 --> 00:00:37,979
+QUARESMA, QUINTERO, QUAGLIARELLA! O Quintero fez um golaço na final da Libertadores de 2018, pelo River.
+
+7
+00:00:38,500 --> 00:00:42,412
+Acertou todas? Comenta e se inscreve!

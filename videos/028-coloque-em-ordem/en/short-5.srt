@@ -1,0 +1,39 @@
+1
+00:00:00,125 --> 00:00:01,997
+IMPOSSIBLE LEVEL!
+
+2
+00:00:02,333 --> 00:00:13,325
+Put these in order, from shortest to tallest: a large tree, the Eiffel Tower, the Statue of Liberty, with its pedestal and a one-story house. What comes first?
+
+3
+00:00:15,750 --> 00:00:38,742
+First, a one-story house, which reaches about 3 meters high. Second, a large tree, which reaches about 30 meters high. Third, the Statue of Liberty, with its pedestal, which reaches about 93 meters high. Fourth, the Eiffel Tower, which reaches about 330 meters high. The Eiffel Tower was built in 1889 for the Paris World's Fair.
+
+4
+00:00:40,667 --> 00:00:49,523
+Put these in order, from lightest to heaviest: the house cat, a large dog, the adult male hippo and the adult male lion. What comes first?
+
+5
+00:00:51,958 --> 00:01:13,822
+First, the house cat, which weighs about 4 kilograms. Second, a large dog, which weighs about 30 kilograms. Third, the adult male lion, which weighs about 190 kilograms. Fourth, the adult male hippo, which weighs about 1,500 kilograms. The hippo spends the day in the water and comes out at night to graze.
+
+6
+00:01:15,750 --> 00:01:24,102
+Put these in order, from slowest to fastest: the dolphin, the racehorse, the adult male lion and the cheetah. What comes first?
+
+7
+00:01:26,500 --> 00:01:48,340
+First, the dolphin, which reaches about 35 kilometers per hour. Second, the racehorse, which reaches about 70 kilometers per hour. Third, the adult male lion, which reaches about 80 kilometers per hour. Fourth, the cheetah, which reaches about 100 kilometers per hour. Dolphins swim fast and love leaping out of the water.
+
+8
+00:01:50,250 --> 00:01:59,130
+Put these in order, from slowest to fastest: the brown bear, the cheetah, the adult male lion and the ostrich. What comes first?
+
+9
+00:02:01,542 --> 00:02:23,022
+First, the brown bear, which reaches about 50 kilometers per hour. Second, the ostrich, which reaches about 70 kilometers per hour. Third, the adult male lion, which reaches about 80 kilometers per hour. Fourth, the cheetah, which reaches about 100 kilometers per hour. A brown bear runs almost as fast as a car in the city.
+
+10
+00:02:24,917 --> 00:02:29,165
+How many did you put in the right order? Comment below and subscribe!

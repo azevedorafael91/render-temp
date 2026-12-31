@@ -1,0 +1,39 @@
+1
+00:00:00,125 --> 00:00:02,093
+NÍVEL IMPOSSÍVEL!
+
+2
+00:00:02,417 --> 00:00:12,377
+Coloque em ordem, do menor para o maior em altura: uma árvore grande, a Torre Eiffel, a Estátua da Liberdade, com o pedestal e uma casa de um andar. Quem vem primeiro?
+
+3
+00:00:14,792 --> 00:00:38,936
+Primeiro, uma casa de um andar, que chega a cerca de 3 metros de altura. Segundo, uma árvore grande, que chega a cerca de 30 metros de altura. Terceiro, a Estátua da Liberdade, com o pedestal, que chega a cerca de 93 metros de altura. Quarto, a Torre Eiffel, que chega a cerca de 330 metros de altura. A Torre Eiffel foi construída em 1889 para a Exposição Universal de Paris.
+
+4
+00:00:40,833 --> 00:00:50,793
+Coloque em ordem, do mais leve para o mais pesado: o gato doméstico, um cachorro de porte grande, o hipopótamo macho adulto e o leão macho adulto. Quem vem primeiro?
+
+5
+00:00:53,208 --> 00:01:13,368
+Primeiro, o gato doméstico, que pesa cerca de 4 quilos. Segundo, um cachorro de porte grande, que pesa cerca de 30 quilos. Terceiro, o leão macho adulto, que pesa cerca de 190 quilos. Quarto, o hipopótamo macho adulto, que pesa cerca de 1.500 quilos. O hipopótamo passa o dia na água e sai à noite para comer capim.
+
+6
+00:01:15,292 --> 00:01:23,452
+Coloque em ordem, do mais lento para o mais rápido: o golfinho, o cavalo de corrida, o leão macho adulto e o guepardo. Quem vem primeiro?
+
+7
+00:01:25,875 --> 00:01:46,251
+Primeiro, o golfinho, que chega a cerca de 35 quilômetros por hora. Segundo, o cavalo de corrida, que chega a cerca de 70 quilômetros por hora. Terceiro, o leão macho adulto, que chega a cerca de 80 quilômetros por hora. Quarto, o guepardo, que chega a cerca de 100 quilômetros por hora. O golfinho nada rápido e adora saltar para fora da água.
+
+8
+00:01:48,167 --> 00:01:56,159
+Coloque em ordem, do mais lento para o mais rápido: o urso-pardo, o guepardo, o leão macho adulto e o avestruz. Quem vem primeiro?
+
+9
+00:01:58,583 --> 00:02:18,791
+Primeiro, o urso-pardo, que chega a cerca de 50 quilômetros por hora. Segundo, o avestruz, que chega a cerca de 70 quilômetros por hora. Terceiro, o leão macho adulto, que chega a cerca de 80 quilômetros por hora. Quarto, o guepardo, que chega a cerca de 100 quilômetros por hora. Um urso-pardo corre quase tão rápido quanto um carro na cidade.
+
+10
+00:02:20,667 --> 00:02:25,131
+Quantos você colocou em ordem certa? Comenta aí e se inscreve!

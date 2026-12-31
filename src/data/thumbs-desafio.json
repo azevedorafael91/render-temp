@@ -1,0 +1,883 @@
+{
+  "014": {
+    "B": {
+      "tipo": "naodiga",
+      "emoji": "emoji/1f353.svg",
+      "cor": "#3b0d6b",
+      "cor2": "#8b3fe0",
+      "manchete": [
+        "DIGA UMA",
+        "FRUTA!"
+      ]
+    },
+    "C": {
+      "tipo": "naodiga",
+      "emoji": "emoji/1f353.svg",
+      "cor": "#3b0d6b",
+      "cor2": "#8b3fe0",
+      "manchete": [
+        "NÃO DIGA",
+        "MORANGO!"
+      ]
+    }
+  },
+  "015": {
+    "B": {
+      "tipo": "jogador",
+      "bandeira": "v015/img/bandeiras/br.png",
+      "clubes": [
+        "v015/img/clubes/santos.png",
+        "v015/img/clubes/barcelona.png"
+      ],
+      "foto": "v015/img/jogadores/neymar.jpg",
+      "manchete": [
+        "QUEM É?"
+      ]
+    },
+    "C": {
+      "tipo": "jogador",
+      "bandeira": "v015/img/bandeiras/br.png",
+      "clubes": [
+        "v015/img/clubes/santos.png",
+        "v015/img/clubes/barcelona.png"
+      ],
+      "foto": "v015/img/jogadores/neymar.jpg",
+      "manchete": [
+        "QUE JOGADOR",
+        "É ESSE?"
+      ]
+    }
+  },
+  "016": {
+    "B": {
+      "tipo": "cena",
+      "imagem": "v016/cenas/016-cena05.png",
+      "posX": [
+        0.21,
+        0.5,
+        0.83
+      ],
+      "manchete": [
+        "QUEM ROUBOU",
+        "O DIAMANTE?"
+      ]
+    },
+    "C": {
+      "tipo": "cena",
+      "imagem": "v016/cenas/016-cena05.png",
+      "posX": [
+        0.21,
+        0.5,
+        0.83
+      ],
+      "manchete": [
+        "QUEM É",
+        "O CULPADO?"
+      ]
+    }
+  },
+  "025": {
+    "B": {
+      "tipo": "grade",
+      "alvo": "emoji/1f992.svg",
+      "cols": 7,
+      "emojis": [
+        "emoji/1f406.svg",
+        "emoji/1f405.svg",
+        "emoji/1f42a.svg",
+        "emoji/1f999.svg",
+        "emoji/1f98c.svg",
+        "emoji/1f993.svg",
+        "emoji/1f434.svg",
+        "emoji/1f981.svg",
+        "emoji/1f42f.svg",
+        "emoji/1f415.svg",
+        "emoji/1f98a.svg",
+        "emoji/1f43f.svg",
+        "emoji/1f412.svg",
+        "emoji/1f992.svg",
+        "emoji/1f42b.svg",
+        "emoji/1f411.svg",
+        "emoji/1f410.svg",
+        "emoji/1f402.svg",
+        "emoji/1f98f.svg",
+        "emoji/1f418.svg",
+        "emoji/1f43b.svg"
+      ],
+      "cor": "#0a2a5e",
+      "cor2": "#1e6fd0",
+      "manchete": "ACHE A GIRAFA!"
+    },
+    "C": {
+      "tipo": "grade",
+      "alvo": "emoji/1f992.svg",
+      "cols": 7,
+      "emojis": [
+        "emoji/1f406.svg",
+        "emoji/1f405.svg",
+        "emoji/1f42a.svg",
+        "emoji/1f999.svg",
+        "emoji/1f98c.svg",
+        "emoji/1f993.svg",
+        "emoji/1f434.svg",
+        "emoji/1f981.svg",
+        "emoji/1f42f.svg",
+        "emoji/1f415.svg",
+        "emoji/1f98a.svg",
+        "emoji/1f43f.svg",
+        "emoji/1f412.svg",
+        "emoji/1f992.svg",
+        "emoji/1f42b.svg",
+        "emoji/1f411.svg",
+        "emoji/1f410.svg",
+        "emoji/1f402.svg",
+        "emoji/1f98f.svg",
+        "emoji/1f418.svg",
+        "emoji/1f43b.svg"
+      ],
+      "cor": "#0a2a5e",
+      "cor2": "#1e6fd0",
+      "manchete": "ACHA EM 5s?"
+    }
+  },
+  "018": {
+    "A": {
+      "tipo": "grade",
+      "bandeiras": true,
+      "manchete": "ADIVINHE 100 BANDEIRAS",
+      "cols": 7,
+      "emojis": [
+        "flags/BR.svg",
+        "flags/US.svg",
+        "flags/JP.svg",
+        "flags/AR.svg",
+        "flags/FR.svg",
+        "flags/DE.svg",
+        "flags/IT.svg",
+        "flags/ES.svg",
+        "flags/PT.svg",
+        "flags/GB.svg",
+        "flags/CA.svg",
+        "flags/MX.svg",
+        "flags/KR.svg",
+        "flags/CN.svg",
+        "flags/IN.svg",
+        "flags/ZA.svg",
+        "flags/AU.svg",
+        "flags/SE.svg",
+        "flags/CH.svg",
+        "flags/GR.svg",
+        "flags/TR.svg",
+        "flags/EG.svg",
+        "flags/NG.svg",
+        "flags/JM.svg",
+        "flags/CL.svg",
+        "flags/CO.svg",
+        "flags/UY.svg",
+        "flags/NO.svg"
+      ],
+      "cor": "#0a2a5e",
+      "cor2": "#1e6fd0"
+    },
+    "C": {
+      "tipo": "grade",
+      "bandeiras": true,
+      "manchete": "ADIVINHE 100 BANDEIRAS",
+      "cols": 7,
+      "emojis": [
+        "flags/BR.svg",
+        "flags/US.svg",
+        "flags/JP.svg",
+        "flags/AR.svg",
+        "flags/FR.svg",
+        "flags/DE.svg",
+        "flags/IT.svg",
+        "flags/ES.svg",
+        "flags/PT.svg",
+        "flags/GB.svg",
+        "flags/CA.svg",
+        "flags/MX.svg",
+        "flags/KR.svg",
+        "flags/CN.svg",
+        "flags/IN.svg",
+        "flags/ZA.svg",
+        "flags/AU.svg",
+        "flags/SE.svg",
+        "flags/CH.svg",
+        "flags/GR.svg",
+        "flags/TR.svg",
+        "flags/EG.svg",
+        "flags/NG.svg",
+        "flags/JM.svg",
+        "flags/CL.svg",
+        "flags/CO.svg",
+        "flags/UY.svg",
+        "flags/NO.svg"
+      ],
+      "cor": "#0b86a8",
+      "cor2": "#46d3ea"
+    }
+  },
+  "017": {
+    "A": {
+      "tipo": "prefere",
+      "manchete": "VOCÊ PREFERE?",
+      "a": {
+        "emoji": "emoji/2744.svg",
+        "texto": [
+          "NATAL NA",
+          "NEVE"
+        ],
+        "cor": "#0a3a8a",
+        "cor2": "#3aa0f0"
+      },
+      "b": {
+        "emoji": "emoji/1f3d6.svg",
+        "texto": [
+          "NATAL NA",
+          "PRAIA"
+        ],
+        "cor": "#b3350a",
+        "cor2": "#ff9a2e"
+      }
+    },
+    "B": {
+      "tipo": "soma",
+      "faixa": "QUE FILME DE NATAL?",
+      "emojis": [
+        "emoji/2744.svg",
+        "emoji/1f478.svg"
+      ],
+      "corFaixa": "#E11D2E",
+      "cor": "#14532d",
+      "cor2": "#22c55e"
+    },
+    "C": {
+      "tipo": "fatofake",
+      "pergunta": [
+        "JINGLE BELLS",
+        "TOCOU NO ESPAÇO?"
+      ],
+      "emoji": "emoji/1f680.svg",
+      "cor": "#0b1f4d",
+      "cor2": "#2563eb"
+    }
+  },
+  "021": {
+    "A": {
+      "tipo": "prefere",
+      "manchete": "NO ANO NOVO VOCÊ...",
+      "a": {
+        "emoji": "emoji/1f319.svg",
+        "texto": [
+          "VIRA A",
+          "NOITE"
+        ],
+        "cor": "#1b1464",
+        "cor2": "#5b3fd6"
+      },
+      "b": {
+        "emoji": "emoji/1f634.svg",
+        "texto": [
+          "DORME",
+          "CEDO"
+        ],
+        "cor": "#0b5c4a",
+        "cor2": "#1fbf8f"
+      }
+    }
+  },
+  "029": {
+    "A": {
+      "tipo": "fatofake",
+      "pergunta": [
+        "A COPA DE 2026",
+        "TEVE 48 SELEÇÕES?"
+      ],
+      "emoji": "emoji/26bd.svg",
+      "cor": "#3b0d6b",
+      "cor2": "#8b3fe0"
+    }
+  },
+  "033": {
+    "C": {
+      "tipo": "grade",
+      "bandeiras": true,
+      "manchete": "QUE CAPITAL É ESSA?",
+      "cols": 7,
+      "emojis": [
+        "flags/US.svg",
+        "flags/AR.svg",
+        "flags/BR.svg",
+        "flags/FR.svg",
+        "flags/JP.svg",
+        "flags/IT.svg",
+        "flags/GB.svg",
+        "flags/PT.svg",
+        "flags/ES.svg",
+        "flags/CL.svg",
+        "flags/PE.svg",
+        "flags/CO.svg",
+        "flags/UY.svg",
+        "flags/MX.svg",
+        "flags/DE.svg",
+        "flags/RU.svg",
+        "flags/GR.svg",
+        "flags/NL.svg",
+        "flags/CN.svg",
+        "flags/KR.svg",
+        "flags/IN.svg",
+        "flags/EG.svg",
+        "flags/AU.svg",
+        "flags/CA.svg",
+        "flags/CH.svg",
+        "flags/NZ.svg",
+        "flags/TR.svg",
+        "flags/SE.svg"
+      ],
+      "cor": "#0b2350",
+      "cor2": "#1f6fb2"
+    },
+    "B": {
+      "tipo": "alternativas",
+      "manchete": [
+        "QUAL É A CAPITAL",
+        "DA AUSTRÁLIA?"
+      ],
+      "bandeira": "flags/AU.svg",
+      "opcoes": [
+        "SYDN_Y",
+        "M_LB__RN_",
+        "C_MB_RR_"
+      ],
+      "mascote": "mascote/bolinha/pensando.png",
+      "cor": "#0b2350",
+      "cor2": "#1f6fb2"
+    }
+  },
+  "034": {
+    "A": {
+      "tipo": "charada",
+      "faixa": "O QUE É, O QUE É?",
+      "charada": [
+        "SOBE E DESCE,",
+        "MAS NUNCA SAI",
+        "DO LUGAR?"
+      ],
+      "emoji": "emoji/1f914.svg",
+      "resposta": "ESCADA"
+    },
+    "B": {
+      "tipo": "quiz",
+      "faixa": "QUANTOS MESES TÊM 28 DIAS?",
+      "emoji": "emoji/1f4c5.svg",
+      "opcoes": [
+        "1 MÊS",
+        "6 MESES",
+        "12 MESES"
+      ],
+      "corFaixa": "#111",
+      "cor": "#1d4ed8",
+      "cor2": "#60a5fa"
+    },
+    "C": {
+      "tipo": "prefere",
+      "manchete": "O QUE PESA MAIS?",
+      "a": {
+        "emoji": "emoji/2601.svg",
+        "texto": [
+          "1 KG DE",
+          "ALGODÃO"
+        ],
+        "cor": "#0e7490",
+        "cor2": "#67e8f9"
+      },
+      "b": {
+        "emoji": "emoji/1f529.svg",
+        "texto": [
+          "1 KG DE",
+          "FERRO"
+        ],
+        "cor": "#374151",
+        "cor2": "#9ca3af"
+      }
+    }
+  },
+  "013": {
+    "B": {
+      "tipo": "fatofake",
+      "pergunta": [
+        "O POLVO TEM",
+        "3 CORAÇÕES?"
+      ],
+      "emoji": "emoji/1f419.svg",
+      "cor": "#3b0d6b",
+      "cor2": "#8b3fe0"
+    },
+    "C": {
+      "tipo": "fatofake",
+      "pergunta": [
+        "MORCEGOS",
+        "SÃO CEGOS?"
+      ],
+      "emoji": "emoji/1f987.svg",
+      "cor": "#7f1d1d",
+      "cor2": "#ef4444"
+    }
+  },
+  "012": {
+    "B": {
+      "tipo": "charada",
+      "faixa": "O QUE É, O QUE É?",
+      "charada": [
+        "TEM DENTES,",
+        "MAS NÃO",
+        "MORDE?"
+      ],
+      "emoji": "emoji/1f914.svg",
+      "resposta": "PENTE"
+    },
+    "C": {
+      "tipo": "quiz",
+      "faixa": "CAI EM PÉ E CORRE DEITADO?",
+      "emoji": "emoji/1f914.svg",
+      "opcoes": [
+        "COBRA",
+        "CHUVA",
+        "RIO"
+      ],
+      "corFaixa": "#111",
+      "cor": "#065f46",
+      "cor2": "#34d399"
+    }
+  },
+  "001": {
+    "B": {
+      "tipo": "alternativas",
+      "manchete": [
+        "QUE PAÍS",
+        "É ESSE?"
+      ],
+      "bandeira": "flags/EG.svg",
+      "opcoes": [
+        "_G_T_",
+        "M_RR_C_S",
+        "S_R__"
+      ],
+      "mascote": "mascote/bolinha/pensando.png",
+      "cor": "#7f1d1d",
+      "cor2": "#ef4444"
+    },
+    "C": {
+      "tipo": "grade",
+      "bandeiras": true,
+      "manchete": "ADIVINHE 80 PAÍSES",
+      "cols": 7,
+      "emojis": [
+        "flags/BR.svg",
+        "flags/US.svg",
+        "flags/JP.svg",
+        "flags/AR.svg",
+        "flags/FR.svg",
+        "flags/DE.svg",
+        "flags/IT.svg",
+        "flags/ES.svg",
+        "flags/PT.svg",
+        "flags/GB.svg",
+        "flags/CA.svg",
+        "flags/MX.svg",
+        "flags/KR.svg",
+        "flags/CN.svg",
+        "flags/IN.svg",
+        "flags/ZA.svg",
+        "flags/AU.svg",
+        "flags/SE.svg",
+        "flags/CH.svg",
+        "flags/GR.svg",
+        "flags/TR.svg",
+        "flags/EG.svg",
+        "flags/NG.svg",
+        "flags/JM.svg",
+        "flags/CL.svg",
+        "flags/CO.svg",
+        "flags/UY.svg",
+        "flags/NO.svg"
+      ],
+      "cor": "#065f46",
+      "cor2": "#34d399"
+    }
+  },
+  "002": {
+    "B": {
+      "tipo": "grade",
+      "bandeiras": true,
+      "manchete": "ADIVINHE 70 BANDEIRAS",
+      "cols": 7,
+      "emojis": [
+        "flags/BR.svg",
+        "flags/US.svg",
+        "flags/JP.svg",
+        "flags/AR.svg",
+        "flags/FR.svg",
+        "flags/DE.svg",
+        "flags/IT.svg",
+        "flags/ES.svg",
+        "flags/PT.svg",
+        "flags/GB.svg",
+        "flags/CA.svg",
+        "flags/MX.svg",
+        "flags/KR.svg",
+        "flags/CN.svg",
+        "flags/IN.svg",
+        "flags/ZA.svg",
+        "flags/AU.svg",
+        "flags/SE.svg",
+        "flags/CH.svg",
+        "flags/GR.svg",
+        "flags/TR.svg",
+        "flags/EG.svg",
+        "flags/NG.svg",
+        "flags/JM.svg",
+        "flags/CL.svg",
+        "flags/CO.svg",
+        "flags/UY.svg",
+        "flags/NO.svg"
+      ],
+      "cor": "#3b0d6b",
+      "cor2": "#8b3fe0"
+    },
+    "C": {
+      "tipo": "alternativas",
+      "manchete": [
+        "QUE PAÍS",
+        "É ESSE?"
+      ],
+      "bandeira": "flags/AT.svg",
+      "opcoes": [
+        "PERU",
+        "ÁUSTRIA",
+        "LETÔNIA"
+      ],
+      "mascote": "mascote/bolinha/pensando.png",
+      "cor": "#065f46",
+      "cor2": "#34d399"
+    }
+  },
+  "008": {
+    "B": {
+      "tipo": "alternativas",
+      "manchete": [
+        "ADIVINHE",
+        "O CRAQUE!"
+      ],
+      "bandeira": "flags/AR.svg",
+      "opcoes": [
+        "M_SS_",
+        "D_ M_R__",
+        "L__T_R_"
+      ],
+      "mascote": "mascote/bolinha/pensando.png",
+      "cor": "#0b2350",
+      "cor2": "#1f6fb2"
+    },
+    "C": {
+      "tipo": "jogador",
+      "bandeira": "v015/img/bandeiras/pt.png",
+      "clubes": [
+        "v015/img/clubes/sporting.png",
+        "v015/img/clubes/juventus.png"
+      ],
+      "foto": "v015/img/jogadores/cristiano-ronaldo.jpg",
+      "manchete": [
+        "QUEM É?"
+      ]
+    }
+  },
+  "035": {
+    "A": {
+      "tipo": "soma",
+      "faixa": "QUAL É A COMIDA?",
+      "emojis": [
+        "emoji/1f436.svg",
+        "emoji/1f525.svg"
+      ],
+      "corFaixa": "#E11D2E",
+      "cor": "#0369a1",
+      "cor2": "#7dd3fc"
+    },
+    "B": {
+      "tipo": "pares",
+      "faixa": "ADIVINHE 50 COMIDAS",
+      "cols": 3,
+      "pares": [
+        [
+          "emoji/1f35e.svg",
+          "emoji/1f9c0.svg"
+        ],
+        [
+          "emoji/1f382.svg",
+          "emoji/1f955.svg"
+        ],
+        [
+          "emoji/1f35a.svg",
+          "emoji/1f41f.svg"
+        ],
+        [
+          "emoji/1f95b.svg",
+          "emoji/1f36b.svg"
+        ],
+        [
+          "emoji/1f353.svg",
+          "emoji/1f366.svg"
+        ],
+        [
+          "emoji/1f436.svg",
+          "emoji/1f525.svg"
+        ]
+      ],
+      "corFaixa": "#E11D2E",
+      "cor": "#047857",
+      "cor2": "#6ee7b7"
+    },
+    "C": {
+      "tipo": "soma",
+      "faixa": "",
+      "emojis": [
+        "emoji/1f35a.svg",
+        "emoji/1f41f.svg"
+      ],
+      "resposta": "SUSHI",
+      "corFaixa": "#E11D2E",
+      "cor": "#7c3aed",
+      "cor2": "#c4b5fd"
+    }
+  },
+  "005": {
+    "B": {
+      "tipo": "grade",
+      "manchete": "70 COMIDAS",
+      "alvo": "emoji/1f32d.svg",
+      "cols": 7,
+      "emojis": [
+        "emoji/1f355.svg",
+        "emoji/1f354.svg",
+        "emoji/1f35f.svg",
+        "emoji/1f363.svg",
+        "emoji/1f353.svg",
+        "emoji/1f349.svg",
+        "emoji/1f34d.svg",
+        "emoji/1f36b.svg",
+        "emoji/1f366.svg",
+        "emoji/1f369.svg",
+        "emoji/1f382.svg",
+        "emoji/1f37f.svg",
+        "emoji/1f950.svg",
+        "emoji/1f95e.svg",
+        "emoji/1f35d.svg",
+        "emoji/1f32e.svg",
+        "emoji/1f951.svg",
+        "emoji/1f966.svg",
+        "emoji/1f953.svg",
+        "emoji/1f9c1.svg",
+        "emoji/1f968.svg"
+      ],
+      "cor": "#7f1d1d",
+      "cor2": "#ef4444"
+    },
+    "C": {
+      "tipo": "alternativas",
+      "manchete": [
+        "QUE COMIDA",
+        "É ESSA?"
+      ],
+      "bandeira": "emoji/1f951.svg",
+      "opcoes": [
+        "_B_C_T_",
+        "P_P_N_",
+        "K_W_"
+      ],
+      "mascote": "mascote/bolinha/pensando.png",
+      "cor": "#065f46",
+      "cor2": "#34d399"
+    }
+  },
+  "028": {
+    "A": {
+      "tipo": "k-versus",
+      "faixa": "QUEM *PESA* MAIS?",
+      "a": "leao",
+      "b": "tigre",
+      "na": "",
+      "nb": ""
+    },
+    "B": {
+      "tipo": "k-ordem",
+      "faixa": "COLOQUE EM *ORDEM*",
+      "itens": [
+        "cavalo",
+        "tartaruga",
+        "leopardo"
+      ],
+      "casas": [
+        "?",
+        "1",
+        "?"
+      ]
+    },
+    "C": {
+      "tipo": "k-cartoes",
+      "faixa": "QUEM *PESA* MAIS?",
+      "itens": [
+        "gorila",
+        "leao",
+        "urso"
+      ]
+    }
+  },
+  "030": {
+    "A": {
+      "tipo": "k-mapa",
+      "faixa": "QUE *PAÍS* É ESSE?",
+      "pais": "IT",
+      "bandeiras": [
+        "mx",
+        "it",
+        "ie"
+      ]
+    },
+    "B": {
+      "tipo": "k-grade",
+      "faixa": "QUAIS *PAÍSES* SÃO ESSES?",
+      "cols": 4,
+      "paises": true,
+      "itens": [
+        "BR",
+        "IT",
+        "US",
+        "AU",
+        "MX",
+        "CL",
+        "IN",
+        "JP"
+      ]
+    },
+    "C": {
+      "tipo": "k-pais",
+      "faixa": "ADIVINHE O *PAÍS*",
+      "iso": "AU"
+    }
+  },
+  "027": {
+    "A": {
+      "tipo": "k-palavra",
+      "faixa": "QUE *COMIDA* É ESSA?",
+      "txt": "L_G_ST_",
+      "img": "lagosta"
+    },
+    "B": {
+      "tipo": "k-palavras",
+      "faixa": "ADIVINHE A *COMIDA*",
+      "palavras": [
+        {
+          "txt": "P_LV_",
+          "img": "polvo"
+        },
+        {
+          "txt": "C_M_R__",
+          "img": "camarao"
+        },
+        {
+          "txt": "L_G_ST_",
+          "img": "lagosta"
+        }
+      ]
+    },
+    "C": {
+      "tipo": "k-grade",
+      "faixa": "ADIVINHE 80 *COMIDAS*",
+      "cols": 4,
+      "itens": [
+        "lagosta",
+        "cafe",
+        "camarao",
+        "caranguejo",
+        "carne",
+        "chocolate",
+        "morango",
+        "polvo"
+      ]
+    }
+  },
+  "047": {
+    "A": {
+      "tipo": "k-letra",
+      "faixa": "DIGA UM *TIME*",
+      "letra": "K",
+      "img": "jogador-uau",
+      "w": 1000,
+      "x": -210,
+      "y": 166,
+      "seta": {
+        "x": 478,
+        "y": 205,
+        "w": 270,
+        "rot": 14
+      }
+    },
+    "B": {
+      "tipo": "k-escudo",
+      "faixa": "*TIME* COM A LETRA...",
+      "letra": "C"
+    },
+    "C": {
+      "tipo": "k-az",
+      "faixa": "NOME DE UM *TIME*",
+      "img": "jogador-shh"
+    }
+  },
+  "050": {
+    "A": {
+      "tipo": "k-conta",
+      "faixa": "CONSEGUE *RESOLVER?*",
+      "partes": [
+        "8",
+        "+",
+        "2",
+        "x",
+        "5",
+        "="
+      ],
+      "opcoes": [
+        "50",
+        "18",
+        "20"
+      ],
+      "cor": "#5B12C9",
+      "cor2": "#4A0BAA"
+    },
+    "B": {
+      "tipo": "k-lousa",
+      "faixa": "QUANTO *É?*",
+      "partes": [
+        "12",
+        "x",
+        "12"
+      ],
+      "opcoes": [
+        "124",
+        "144",
+        "142"
+      ],
+      "cor": "#FFC400",
+      "cor2": "#FFB000"
+    },
+    "C": {
+      "tipo": "k-frutas",
+      "faixa": "QUANTO *DÁ ESSA?*",
+      "img": "morango",
+      "soma": "10",
+      "cor": "#0A6CF0",
+      "cor2": "#0557D0"
+    }
+  }
+}

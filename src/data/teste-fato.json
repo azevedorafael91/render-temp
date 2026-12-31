@@ -1,0 +1,50 @@
+{
+ "fps": 24,
+ "total": 1162,
+ "cenas": [
+  {
+   "tipo": "intro",
+   "from": 0,
+   "dur": 154,
+   "audio": "teste013/intro.mp3"
+  },
+  {
+   "tipo": "item",
+   "from": 154,
+   "dur": 415,
+   "n": 1,
+   "total": 2,
+   "afirmacao": "O polvo tem três corações.",
+   "explicacao": "Dois corações bombeiam sangue para as brânquias e um para o resto do corpo. E o sangue dele é azul!",
+   "verdade": true,
+   "emoji": "🐙",
+   "audioA": "teste013/item1-afirmacao.mp3",
+   "audioB": "teste013/item1-explicacao.mp3",
+   "revela": 193,
+   "leitura": 73,
+   "img": "emoji/1f419.svg"
+  },
+  {
+   "tipo": "item",
+   "from": 569,
+   "dur": 449,
+   "n": 2,
+   "total": 2,
+   "afirmacao": "A Muralha da China dá pra ver do espaço a olho nu.",
+   "explicacao": "Ela é muito comprida, mas estreita demais. Os astronautas confirmam: a olho nu, não dá pra ver.",
+   "verdade": false,
+   "emoji": "🧱",
+   "audioA": "teste013/item2-afirmacao.mp3",
+   "audioB": "teste013/item2-explicacao.mp3",
+   "revela": 213,
+   "leitura": 93,
+   "img": "emoji/1f9f1.svg"
+  },
+  {
+   "tipo": "outro",
+   "from": 1018,
+   "dur": 144,
+   "audio": "teste013/outro.mp3"
+  }
+ ]
+}

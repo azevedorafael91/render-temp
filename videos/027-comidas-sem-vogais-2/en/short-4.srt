@@ -1,0 +1,27 @@
+1
+00:00:00,125 --> 00:00:01,997
+FRUITS, NO VOWELS!
+
+2
+00:00:09,000 --> 00:00:14,616
+Lychee! Lychee originated in China and has been grown there for more than two thousand years.
+
+3
+00:00:21,917 --> 00:00:28,301
+Raspberry! The raspberry is a strawberry relative, but it's hollow inside, like a tiny thimble.
+
+4
+00:00:35,583 --> 00:00:42,183
+Fig! The fig isn't technically a fruit: botanically, it's a flower that grows turned inward on itself.
+
+5
+00:00:49,500 --> 00:00:55,404
+Plum! Dried plums are rich in fiber and have been used for centuries as a natural digestive aid.
+
+6
+00:01:02,708 --> 00:01:07,484
+Cantaloupe! Cantaloupe is part of the same family as squash and cucumber.
+
+7
+00:01:08,083 --> 00:01:11,995
+Which one did you miss? Comment below and subscribe!

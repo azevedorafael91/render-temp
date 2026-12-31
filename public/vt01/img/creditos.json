@@ -1,0 +1,614 @@
+{
+ "Pizza": {
+  "local": "vt01/img/pizza.jpg",
+  "licenca": "CC0",
+  "autor": "igorovsyannykov",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg"
+ },
+ "Hamburger": {
+  "local": "vt01/img/hamburger.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "Hongreddotbrewhouse",
+  "pagina": "https://commons.wikimedia.org/wiki/File:RedDot_Burger.jpg"
+ },
+ "Coxinha": {
+  "local": "vt01/img/coxinha.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Romerito Pontes from São Carlos",
+  "pagina": "https://commons.wikimedia.org/wiki/File:(2014-11-22)_La_Donosti_-_Agudos_-_Coxinha_de_Leitoa_Romerito_Pontes_(15870107515).jpg"
+ },
+ "Pão de queijo": {
+  "local": "vt01/img/pao-de-queijo.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Murilo manzini",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cheesebread.jpg"
+ },
+ "Empanada": {
+  "local": "vt01/img/empanada.jpg",
+  "licenca": "CC BY 3.0",
+  "autor": "Tamorlan",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Tapa_de_empanadillitas.JPG"
+ },
+ "French fries": {
+  "local": "vt01/img/french-fries.jpg",
+  "licenca": "CC0",
+  "autor": "StockSnap",
+  "pagina": "https://commons.wikimedia.org/wiki/File:French_Fries.JPG"
+ },
+ "Chicken nugget": {
+  "local": "vt01/img/chicken-nugget.jpg",
+  "licenca": "CC BY-SA 2.0",
+  "autor": "James Palinsad",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Chicken_Nuggets.jpg"
+ },
+ "Hot dog": {
+  "local": "vt01/img/hot-dog.png",
+  "licenca": "Public domain",
+  "autor": "Czar, original photographed by Renee Comet",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Hot_dog_with_mustard.png"
+ },
+ "Taco": {
+  "local": "vt01/img/taco.jpg",
+  "licenca": "CC BY-SA 2.0",
+  "autor": "Larry Miller",
+  "pagina": "https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg"
+ },
+ "Brigadeiro": {
+  "local": "vt01/img/brigadeiro.jpg",
+  "licenca": "CC BY-SA 2.0",
+  "autor": "User Mayra (Maych) on Flickr",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Brigadeiro.jpg"
+ },
+ "Crème caramel": {
+  "local": "vt01/img/creme-caramel.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "Popo le Chien",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cremecaramel.jpg"
+ },
+ "Ice cream": {
+  "local": "vt01/img/ice-cream.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Steven Depolo",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg"
+ },
+ "Açaí na tigela": {
+  "local": "vt01/img/acai-na-tigela.jpg",
+  "licenca": "CC BY 3.0 br",
+  "autor": "Gervásio Baptista/ABr",
+  "pagina": "https://commons.wikimedia.org/wiki/File:A%C3%A7a%C3%AD.jpg"
+ },
+ "Chocolate cake": {
+  "local": "vt01/img/chocolate-cake.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Tracy Hunter from Kabul,, Afghanistan",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Chocolate_fudge_cake.jpg"
+ },
+ "Cheesecake": {
+  "local": "vt01/img/cheesecake.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "zingyyellow",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Baked_cheesecake_with_raspberries_and_blueberries.jpg"
+ },
+ "Doughnut": {
+  "local": "vt01/img/doughnut.jpg",
+  "licenca": "Public domain",
+  "autor": "Evan-Amos",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Glazed-Donut.jpg"
+ },
+ "Churro": {
+  "local": "vt01/img/churro.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Joy",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Chocolate_con_churros_(27343655726).jpg"
+ },
+ "Chocolate brownie": {
+  "local": "vt01/img/chocolate-brownie.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "Ɱ",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Chocolatebrownie.JPG"
+ },
+ "Chocolate chip cookie": {
+  "local": "vt01/img/chocolate-chip-cookie.png",
+  "licenca": "CC BY 2.5",
+  "autor": "brainloc on sxc.hu (Bob Smith)",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Choco_chip_cookie.png"
+ },
+ "Feijoada": {
+  "local": "vt01/img/feijoada.jpg",
+  "licenca": "CC BY 3.0",
+  "autor": "Adrião",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Feijoada_%C3%A0_transmontada.jpg"
+ },
+ "Lasagne": {
+  "local": "vt01/img/lasagne.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "jules / stonesoup",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lasagne_-_stonesoup.jpg"
+ },
+ "Beef Stroganoff": {
+  "local": "vt01/img/beef-stroganoff.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "jimmyweee",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Moscow_(8351271825).jpg"
+ },
+ "Sushi": {
+  "local": "vt01/img/sushi.jpg",
+  "licenca": "CC BY-SA 2.0",
+  "autor": "chidorian from Japan",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg"
+ },
+ "Fried chicken": {
+  "local": "vt01/img/fried-chicken.jpg",
+  "licenca": "CC0",
+  "autor": "Evan-Amos",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Fried-Chicken-Set.jpg"
+ },
+ "Fish as food": {
+  "local": "vt01/img/fish-as-food.jpg",
+  "licenca": "Public domain",
+  "autor": "User:Mattes",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Fish_stuffed_with_Thai_herbs.jpg"
+ },
+ "Risotto": {
+  "local": "vt01/img/risotto.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Luca Nebuloni from Milan, Italy",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Risotto_with_speck_and_goat_cheese_(6101067436).jpg"
+ },
+ "Yakisoba": {
+  "local": "vt01/img/yakisoba.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Quercus acuta",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Yakisoba_-_01.jpg"
+ },
+ "Pancake": {
+  "local": "vt01/img/pancake.jpg",
+  "licenca": "CC0",
+  "autor": "Mae Mu",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg"
+ },
+ "Waffle": {
+  "local": "vt01/img/waffle.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Parkerman &amp; Christie from San Diego, USA",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Waffles_with_Strawberries.jpg"
+ },
+ "Croissant": {
+  "local": "vt01/img/croissant.jpg",
+  "licenca": "CC0",
+  "autor": "Petr Kratochvil",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Croissant-Petr_Kratochvil.jpg"
+ },
+ "Pão francês": {
+  "local": "vt01/img/pao-frances.jpg",
+  "licenca": "CC BY 3.0 br",
+  "autor": "Roosewelt Pinheiro/ABr",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pao_frances.jpg"
+ },
+ "Tapioca": {
+  "local": "vt01/img/tapioca.jpg",
+  "licenca": "Public domain",
+  "autor": "36Lilis",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Tepung_casava.jpg"
+ },
+ "Couscous": {
+  "local": "vt01/img/couscous.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Lmmima",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Moroccan_cuscus,_from_Casablanca,_September_2018.jpg"
+ },
+ "Coffee": {
+  "local": "vt01/img/coffee.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Bex Walton",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Latte_and_dark_coffee.jpg"
+ },
+ "Hot chocolate": {
+  "local": "vt01/img/hot-chocolate.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "|| UggBoy♥UggGirl || PHOTO || WORLD || TRAVEL ||",
+  "pagina": "https://commons.wikimedia.org/wiki/File:After_The_St._Patrick%27s_Parade_Late_Lunch_@_Lemon,_Dawson_Street,_Dublin,_Rep._Of_Ireland_A_Fine_Tradition!_(6992614913).jpg"
+ },
+ "Orange juice": {
+  "local": "vt01/img/orange-juice.jpg",
+  "licenca": "CC0",
+  "autor": "rawpixel.com",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Orangejuice.jpg"
+ },
+ "Smoothie": {
+  "local": "vt01/img/smoothie.jpg",
+  "licenca": "CC0",
+  "autor": "rawpixel.com",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Kiwi_Smoothie.jpg"
+ },
+ "Mango": {
+  "local": "vt01/img/mango.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Ivar Leidus",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg"
+ },
+ "Strawberry": {
+  "local": "vt01/img/strawberry.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Ivar Leidus",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg"
+ },
+ "Grape": {
+  "local": "vt01/img/grape.jpg",
+  "licenca": "CC BY 4.0",
+  "autor": "Vyacheslav Argenberg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg"
+ },
+ "Banana": {
+  "local": "vt01/img/banana.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "TimothyPilgrim",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bananavarieties.jpg"
+ },
+ "Guava": {
+  "local": "vt01/img/guava.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Ivar Leidus",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Guava_pink_fruit.jpg"
+ },
+ "Turkey as food": {
+  "local": "vt01/img/turkey-as-food.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Patrick Fitzgerald from Atlanta, GA, USA",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Thanksgiving_Turkey.jpg"
+ },
+ "Panettone": {
+  "local": "vt01/img/panettone.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "N i c o l a from Fiumicino (Rome), Italy",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7085_(31752542285).jpg"
+ },
+ "French toast": {
+  "local": "vt01/img/french-toast.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "Jonathunder",
+  "pagina": "https://commons.wikimedia.org/wiki/File:FrenchToast.JPG"
+ },
+ "Farofa": {
+  "local": "vt01/img/farofa.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "User Carioca",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Farofa_brazil.jpg"
+ },
+ "Potato salad": {
+  "local": "vt01/img/potato-salad.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "SajjadF",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Potato_salad_(1).jpg"
+ },
+ "Ham": {
+  "local": "vt01/img/ham.jpg",
+  "licenca": "Public domain",
+  "autor": "Renee Comet (Photographer)",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ham_(4).jpg"
+ },
+ "Tiramisu": {
+  "local": "vt01/img/tiramisu.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Raffaele Diomede from Pordenone, ITALIA",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Tiramisu_-_Raffaele_Diomede.jpg"
+ },
+ "Blancmange": {
+  "local": "vt01/img/blancmange.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "SKopp",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Blanc-manger_on_glass_platter.jpg"
+ },
+ "Lion": {
+  "local": "vt01/img/lion.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Giles Laurent",
+  "pagina": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+ },
+ "Giant panda": {
+  "local": "vt01/img/giant-panda.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "J. Patrick Fischer",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG"
+ },
+ "Koala": {
+  "local": "vt01/img/koala.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "Diliff",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg"
+ },
+ "Meerkat": {
+  "local": "vt01/img/meerkat.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Charles J. Sharp",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Meerkat_(Suricata_suricatta)_Tswalu.jpg"
+ },
+ "Ring-tailed lemur": {
+  "local": "vt01/img/ring-tailed-lemur.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Charles J. Sharp",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ring-tailed_lemur_(Lemur_catta).jpg"
+ },
+ "Okapi": {
+  "local": "vt01/img/okapi.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Daniel Jolivet",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg"
+ },
+ "Axolotl": {
+  "local": "vt01/img/axolotl.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "LoKiLeCh",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Axolotl_ganz.jpg"
+ },
+ "Common bottlenose dolphin": {
+  "local": "vt01/img/common-bottlenose-dolphin.jpg",
+  "licenca": "Public domain",
+  "autor": "NASA",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg"
+ },
+ "Common octopus": {
+  "local": "vt01/img/common-octopus.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "albert kok",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Octopus2.jpg"
+ },
+ "Seahorse": {
+  "local": "vt01/img/seahorse.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Hans Hillewaert",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Hippocampus_hippocampus_(on_Ascophyllum_nodosum).jpg"
+ },
+ "Jellyfish": {
+  "local": "vt01/img/jellyfish.jpg",
+  "licenca": "CC BY-SA 2.0",
+  "autor": "Dan90266",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Jelly_cc11.jpg"
+ },
+ "Manta ray": {
+  "local": "vt01/img/manta-ray.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "Shiyam ElkCloner",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dharavandhoo_Thila_-_Manata_Black_Pearl.JPG"
+ },
+ "Pterois": {
+  "local": "vt01/img/pterois.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "Alexander Vasenin",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Red_lionfish_near_Gilli_Banta_Island.JPG"
+ },
+ "Narwhal": {
+  "local": "vt01/img/narwhal.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "пресс-служба ПАО \"Газпром нефть\"",
+  "pagina": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg"
+ },
+ "Ocean sunfish": {
+  "local": "vt01/img/ocean-sunfish.jpg",
+  "licenca": "Public domain",
+  "autor": "U.S. National Oceanic and Atmospheric Administration",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mola_mola.jpg"
+ },
+ "Christ the Redeemer (statue)": {
+  "local": "vt01/img/christ-the-redeemer-statue.jpg",
+  "licenca": "CC BY-SA 3.0 de",
+  "autor": "Arne Müseler",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg"
+ },
+ "Eiffel Tower": {
+  "local": "vt01/img/eiffel-tower.jpg",
+  "licenca": "Public domain",
+  "autor": "Benh LIEU SONG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg"
+ },
+ "Colosseum": {
+  "local": "vt01/img/colosseum.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "FeaturedPics",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+ },
+ "Taj Mahal": {
+  "local": "vt01/img/taj-mahal.jpeg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Yann; edited by Jim Carter",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg"
+ },
+ "Machu Picchu": {
+  "local": "vt01/img/machu-picchu.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Draceane",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg"
+ },
+ "Petra": {
+  "local": "vt01/img/petra.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "Azurfrog",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG"
+ },
+ "Angkor Wat": {
+  "local": "vt01/img/angkor-wat.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Bjørn Christian Tørrissen",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg"
+ },
+ "Alhambra": {
+  "local": "vt01/img/alhambra.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Diego Delso",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg"
+ },
+ "Pomegranate": {
+  "local": "vt01/img/pomegranate.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "Augustus Binu : flickr",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg"
+ },
+ "Pitaya": {
+  "local": "vt01/img/pitaya.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "SMasters",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pitaya_cross_section_ed2.jpg"
+ },
+ "Lychee": {
+  "local": "vt01/img/lychee.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "B.navez",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Litchi_chinensis_fruits.JPG"
+ },
+ "Carambola": {
+  "local": "vt01/img/carambola.jpg",
+  "licenca": "Public domain",
+  "autor": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Averrhoa_carambola_ARS_k5735-7.jpg"
+ },
+ "Emperor penguin": {
+  "local": "vt01/img/emperor-penguin.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Ian Duffy from UK",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg"
+ },
+ "Flamingo": {
+  "local": "vt01/img/flamingo.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Valdiney Pimenta",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Flamingos_Laguna_Colorada.jpg"
+ },
+ "Toco toucan": {
+  "local": "vt01/img/toco-toucan.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Giles Laurent",
+  "pagina": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_(cropped).jpg"
+ },
+ "Barn owl": {
+  "local": "vt01/img/barn-owl.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Charles J. Sharp",
+  "pagina": "https://commons.wikimedia.org/wiki/File:American_Barn_Owl_(Tyto_furcata_guatemalae),_Orange_Walk.jpg"
+ },
+ "Indian peafowl": {
+  "local": "vt01/img/indian-peafowl.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Kandukuru Nagarjun from Bangalore, India",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Peacock_on_tree_(52077240794).jpg"
+ },
+ "Pelican": {
+  "local": "vt01/img/pelican.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Rui Ornelas from Lisboa, Portugal",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pelikan_Walvis_Bay.jpg"
+ },
+ "Great hornbill": {
+  "local": "vt01/img/great-hornbill.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Shantanu Kuveskar",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Great_hornbill_Photograph_by_Shantanu_Kuveskar.jpg"
+ },
+ "Kiwi (bird)": {
+  "local": "vt01/img/kiwi-bird.jpg",
+  "licenca": "Public domain",
+  "autor": "Maungatautari Ecological Island Trust",
+  "pagina": "https://commons.wikimedia.org/wiki/File:TeTuatahianui.jpg"
+ },
+ "Paella": {
+  "local": "vt01/img/paella.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Jan Harenburg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:01_Paella_Valenciana_original.jpg"
+ },
+ "Ceviche": {
+  "local": "vt01/img/ceviche.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Picanteria karol",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cebiche_de_corvina.JPG"
+ },
+ "Falafel": {
+  "local": "vt01/img/falafel.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "Popo le Chien",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Falafels_2.jpg"
+ },
+ "Baklava": {
+  "local": "vt01/img/baklava.png",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Sakaman",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Baklava(1).png"
+ },
+ "File:Pastel frito.jpg": {
+  "local": "vt01/img/file-pastel-frito-jpg.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Túllio F",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pastel_frito.jpg"
+ },
+ "File:GrilledPicanha.jpg": {
+  "local": "vt01/img/file-grilledpicanha-jpg.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Darubrub",
+  "pagina": "https://commons.wikimedia.org/wiki/File:GrilledPicanha.jpg"
+ },
+ "File:004 2015 06 07 Kurven und Spiralen.jpg": {
+  "local": "vt01/img/file-004-2015-06-07-kurven-und-spiralen-jpg.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Friedrich Haag",
+  "pagina": "https://commons.wikimedia.org/wiki/File:004_2015_06_07_Kurven_und_Spiralen.jpg"
+ },
+ "File:Ananas~May 2008-1.jpg": {
+  "local": "vt01/img/file-ananas-may-2008-1-jpg.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "Alvesgaspar",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ananas~May_2008-1.jpg"
+ },
+ "Orange (fruit)": {
+  "local": "vt01/img/orange-fruit.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Ivar Leidus",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg"
+ },
+ "File:Autumn Red peaches.jpg": {
+  "local": "vt01/img/file-autumn-red-peaches-jpg.jpg",
+  "licenca": "Public domain",
+  "autor": "Jack Dykinga, USDA",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg"
+ },
+ "File:Kiwi aka.jpg": {
+  "local": "vt01/img/file-kiwi-aka-jpg.jpg",
+  "licenca": "CC BY-SA 2.5",
+  "autor": "André Karwath aka Aka",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Kiwi_aka.jpg"
+ },
+ "Cooked rice": {
+  "local": "vt01/img/cooked-rice.jpg",
+  "licenca": "CC0",
+  "autor": "Ocdp",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Meshi_001.jpg"
+ },
+ "File:008 Bacalhau com natas serving in a restaurant in Coimbra, Portugal - Portuguese cuisine dish.jpg": {
+  "local": "vt01/img/file-008-bacalhau-com-natas-serving-in-a-restaurant-in-coimbra-portugal-portuguese-cuisine-dish-jpg.jpg",
+  "licenca": "CC BY 3.0",
+  "autor": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+  "pagina": "https://commons.wikimedia.org/wiki/File:008_Bacalhau_com_natas_serving_in_a_restaurant_in_Coimbra,_Portugal_-_Portuguese_cuisine_dish.jpg"
+ },
+ "File:Pangolin monitoring at working with wildlife.jpg": {
+  "local": "vt01/img/file-pangolin-monitoring-at-working-with-wildlife-jpg.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "WildlifeConservationist",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pangolin_monitoring_at_working_with_wildlife.jpg"
+ },
+ "File:Mangosteens - whole and opened.jpg": {
+  "local": "vt01/img/file-mangosteens-whole-and-opened-jpg.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Ivar Leidus",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mangosteens_-_whole_and_opened.jpg"
+ },
+ "File:Slice of Watermelon from Wilson Farm, Lexington MA.jpg": {
+  "local": "vt01/img/file-slice-of-watermelon-from-wilson-farm-lexington-ma-jpg.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "John Phelan",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Slice_of_Watermelon_from_Wilson_Farm,_Lexington_MA.jpg"
+ },
+ "Cherry": {
+  "local": "vt01/img/cherry.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "spurekar",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cherry_season_(48216568227).jpg"
+ }
+}

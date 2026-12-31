@@ -1,0 +1,1712 @@
+{
+ "lang": "en",
+ "fps": 24,
+ "leve": true,
+ "v2": true,
+ "musica": "cued-for-liftoff.mp3",
+ "vozes": [
+  [
+   0,
+   311
+  ],
+  [
+   340,
+   385
+  ],
+  [
+   468,
+   513
+  ],
+  [
+   602,
+   641
+  ],
+  [
+   654,
+   699
+  ],
+  [
+   781,
+   826
+  ],
+  [
+   915,
+   960
+  ],
+  [
+   1049,
+   1068
+  ],
+  [
+   1169,
+   1187
+  ],
+  [
+   1213,
+   1271
+  ],
+  [
+   1353,
+   1398
+  ],
+  [
+   1487,
+   1507
+  ],
+  [
+   1607,
+   1652
+  ],
+  [
+   1741,
+   1786
+  ],
+  [
+   1799,
+   1845
+  ],
+  [
+   1927,
+   1948
+  ],
+  [
+   2047,
+   2092
+  ],
+  [
+   2181,
+   2226
+  ],
+  [
+   2315,
+   2360
+  ],
+  [
+   2373,
+   2418
+  ],
+  [
+   2500,
+   2545
+  ],
+  [
+   2568,
+   2639
+  ],
+  [
+   2722,
+   2767
+  ],
+  [
+   2856,
+   2901
+  ],
+  [
+   2914,
+   2959
+  ],
+  [
+   3041,
+   3086
+  ],
+  [
+   3175,
+   3220
+  ],
+  [
+   3309,
+   3354
+  ],
+  [
+   3443,
+   3488
+  ],
+  [
+   3501,
+   3546
+  ],
+  [
+   3628,
+   3673
+  ],
+  [
+   3762,
+   3807
+  ],
+  [
+   3896,
+   3941
+  ],
+  [
+   4030,
+   4049
+  ],
+  [
+   4074,
+   4119
+  ],
+  [
+   4201,
+   4246
+  ],
+  [
+   4335,
+   4380
+  ],
+  [
+   4469,
+   4514
+  ],
+  [
+   4603,
+   4621
+  ],
+  [
+   4647,
+   4692
+  ],
+  [
+   4774,
+   4819
+  ],
+  [
+   4908,
+   4953
+  ],
+  [
+   5042,
+   5064
+  ],
+  [
+   5162,
+   5207
+  ],
+  [
+   5220,
+   5265
+  ],
+  [
+   5347,
+   5367
+  ],
+  [
+   5467,
+   5512
+  ],
+  [
+   5525,
+   5570
+  ],
+  [
+   5652,
+   5669
+  ],
+  [
+   5706,
+   5855
+  ],
+  [
+   5961,
+   6006
+  ],
+  [
+   6119,
+   6164
+  ],
+  [
+   6177,
+   6222
+  ],
+  [
+   6328,
+   6373
+  ],
+  [
+   6486,
+   6531
+  ],
+  [
+   6644,
+   6689
+  ],
+  [
+   6802,
+   6828
+  ],
+  [
+   6846,
+   6904
+  ],
+  [
+   7010,
+   7055
+  ],
+  [
+   7168,
+   7213
+  ],
+  [
+   7326,
+   7371
+  ],
+  [
+   7484,
+   7529
+  ],
+  [
+   7542,
+   7588
+  ],
+  [
+   7694,
+   7739
+  ],
+  [
+   7752,
+   7797
+  ],
+  [
+   7903,
+   7948
+  ],
+  [
+   7971,
+   8057
+  ],
+  [
+   8164,
+   8209
+  ],
+  [
+   8322,
+   8367
+  ],
+  [
+   8380,
+   8425
+  ],
+  [
+   8531,
+   8576
+  ],
+  [
+   8689,
+   8734
+  ],
+  [
+   8847,
+   8892
+  ],
+  [
+   9005,
+   9050
+  ],
+  [
+   9063,
+   9108
+  ],
+  [
+   9214,
+   9259
+  ],
+  [
+   9372,
+   9417
+  ],
+  [
+   9530,
+   9575
+  ],
+  [
+   9688,
+   9733
+  ],
+  [
+   9746,
+   9791
+  ],
+  [
+   9897,
+   9917
+  ],
+  [
+   9941,
+   9995
+  ],
+  [
+   10101,
+   10146
+  ],
+  [
+   10159,
+   10600
+  ]
+ ],
+ "lembrete": "✍️ Keep your score!",
+ "shortCta": {
+  "audio": "v008/en/short-cta.mp3",
+  "dur": 110
+ },
+ "shortGanchos": [
+  {
+   "audio": "v008/en/short1-gancho.mp3",
+   "dur": 71
+  },
+  {
+   "audio": "v008/en/short2-gancho.mp3",
+   "dur": 55
+  },
+  {
+   "audio": "v008/en/short3-gancho.mp3",
+   "dur": 65
+  },
+  {
+   "audio": "v008/en/short4-gancho.mp3",
+   "dur": 74
+  },
+  {
+   "audio": "v008/en/short5-gancho.mp3",
+   "dur": 55
+  },
+  {
+   "audio": "v008/en/short6-gancho.mp3",
+   "dur": 55
+  },
+  {
+   "audio": "v008/en/short7-gancho.mp3",
+   "dur": 72
+  },
+  {
+   "audio": "v008/en/short8-gancho.mp3",
+   "dur": 65
+  }
+ ],
+ "total": 10660,
+ "modo": "sem-vogais",
+ "imagemNaPergunta": true,
+ "textos": {
+  "cabecalho": "GUESS THE PLAYER",
+  "niveis": {
+   "facil": "EASY",
+   "medio": "MEDIUM",
+   "dificil": "HARD",
+   "impossivel": "IMPOSSIBLE"
+  },
+  "placar": [
+   "0–17: Nice start",
+   "18–34: Well done",
+   "35–47: Pro!",
+   "48–60: GENIUS! 🧠"
+  ],
+  "canal": "MindBlow",
+  "inscrevase": "SUBSCRIBE",
+  "exemplo": "Messi",
+  "unidade": "PLAYERS"
+ },
+ "cenas": [
+  {
+   "tipo": "intro",
+   "audio": "v008/en/intro.mp3",
+   "dur": 330,
+   "from": 0
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "audio": "v008/en/nivel-facil.mp3",
+   "dur": 62,
+   "from": 330
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 1,
+   "total": 60,
+   "iso": "AR",
+   "img": "flags/AR.svg",
+   "imgs": [
+    "flags/AR.svg"
+   ],
+   "nome": "Messi",
+   "audio": "v008/en/pais-messi.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 392
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 2,
+   "total": 60,
+   "iso": "PT",
+   "img": "flags/PT.svg",
+   "imgs": [
+    "flags/PT.svg"
+   ],
+   "nome": "Cristiano Ronaldo",
+   "audio": "v008/en/pais-cristiano-ronaldo.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 128,
+   "from": 526
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 3,
+   "total": 60,
+   "iso": "BR",
+   "img": "flags/BR.svg",
+   "imgs": [
+    "flags/BR.svg"
+   ],
+   "nome": "Neymar",
+   "audio": "v008/en/pais-neymar.mp3",
+   "reacao": "v008/en/reacao-0.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 654
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 4,
+   "total": 60,
+   "iso": "FR",
+   "img": "flags/FR.svg",
+   "imgs": [
+    "flags/FR.svg"
+   ],
+   "nome": "Mbappe",
+   "audio": "v008/en/pais-mbappe.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 839
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 5,
+   "total": 60,
+   "iso": "NO",
+   "img": "flags/NO.svg",
+   "imgs": [
+    "flags/NO.svg"
+   ],
+   "nome": "Haaland",
+   "audio": "v008/en/pais-haaland.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 973
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 6,
+   "total": 60,
+   "iso": "BR",
+   "img": "flags/BR.svg",
+   "imgs": [
+    "flags/BR.svg"
+   ],
+   "nome": "Pele",
+   "audio": "v008/en/pais-pele.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 1093
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 7,
+   "total": 60,
+   "iso": "AR",
+   "img": "flags/AR.svg",
+   "imgs": [
+    "flags/AR.svg"
+   ],
+   "nome": "Maradona",
+   "audio": "v008/en/pais-maradona.mp3",
+   "reacao": "v008/en/reacao-1.mp3",
+   "reacaoTexto": null,
+   "pre": 64,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 198,
+   "from": 1213
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 8,
+   "total": 60,
+   "iso": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "img": "emoji/1f3f4-e0067-e0062-e0065-e006e-e0067-e007f.svg",
+   "imgs": [
+    "emoji/1f3f4-e0067-e0062-e0065-e006e-e0067-e007f.svg"
+   ],
+   "nome": "Beckham",
+   "audio": "v008/en/pais-beckham.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 1411
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 9,
+   "total": 60,
+   "iso": "BR",
+   "img": "flags/BR.svg",
+   "imgs": [
+    "flags/BR.svg"
+   ],
+   "nome": "Ronaldinho",
+   "audio": "v008/en/pais-ronaldinho.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 1531
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 10,
+   "total": 60,
+   "iso": "FR",
+   "img": "flags/FR.svg",
+   "imgs": [
+    "flags/FR.svg"
+   ],
+   "nome": "Zidane",
+   "audio": "v008/en/pais-zidane.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 1665
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 11,
+   "total": 60,
+   "iso": "EG",
+   "img": "flags/EG.svg",
+   "imgs": [
+    "flags/EG.svg"
+   ],
+   "nome": "Salah",
+   "audio": "v008/en/pais-salah.mp3",
+   "reacao": "v008/en/reacao-2.mp3",
+   "reacaoTexto": null,
+   "pre": 52,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 172,
+   "from": 1799
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 12,
+   "total": 60,
+   "iso": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "img": "emoji/1f3f4-e0067-e0062-e0065-e006e-e0067-e007f.svg",
+   "imgs": [
+    "emoji/1f3f4-e0067-e0062-e0065-e006e-e0067-e007f.svg"
+   ],
+   "nome": "Harry Kane",
+   "audio": "v008/en/pais-harry-kane.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 1971
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 13,
+   "total": 60,
+   "iso": "PL",
+   "img": "flags/PL.svg",
+   "imgs": [
+    "flags/PL.svg"
+   ],
+   "nome": "Lewandowski",
+   "audio": "v008/en/pais-lewandowski.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 2105
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 14,
+   "total": 60,
+   "iso": "BR",
+   "img": "flags/BR.svg",
+   "imgs": [
+    "flags/BR.svg"
+   ],
+   "nome": "Vinicius Junior",
+   "audio": "v008/en/pais-vinicius-junior.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 2239
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 15,
+   "total": 60,
+   "iso": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "img": "emoji/1f3f4-e0067-e0062-e0065-e006e-e0067-e007f.svg",
+   "imgs": [
+    "emoji/1f3f4-e0067-e0062-e0065-e006e-e0067-e007f.svg"
+   ],
+   "nome": "Bellingham",
+   "audio": "v008/en/pais-bellingham.mp3",
+   "reacao": "v008/en/reacao-ultimo.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 2373
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "audio": "v008/en/nivel-medio.mp3",
+   "dur": 88,
+   "from": 2558
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 16,
+   "total": 60,
+   "iso": "BR",
+   "img": "flags/BR.svg",
+   "imgs": [
+    "flags/BR.svg"
+   ],
+   "nome": "Ronaldo",
+   "audio": "v008/en/pais-ronaldo.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 2646
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 17,
+   "total": 60,
+   "iso": "BR",
+   "img": "flags/BR.svg",
+   "imgs": [
+    "flags/BR.svg"
+   ],
+   "nome": "Kaka",
+   "audio": "v008/en/pais-kaka.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 2780
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 18,
+   "total": 60,
+   "iso": "FR",
+   "img": "flags/FR.svg",
+   "imgs": [
+    "flags/FR.svg"
+   ],
+   "nome": "Henry",
+   "audio": "v008/en/pais-henry.mp3",
+   "reacao": "v008/en/reacao-3.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 2914
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 19,
+   "total": 60,
+   "iso": "HR",
+   "img": "flags/HR.svg",
+   "imgs": [
+    "flags/HR.svg"
+   ],
+   "nome": "Modric",
+   "audio": "v008/en/pais-modric.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 3099
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 20,
+   "total": 60,
+   "iso": "UY",
+   "img": "flags/UY.svg",
+   "imgs": [
+    "flags/UY.svg"
+   ],
+   "nome": "Suarez",
+   "audio": "v008/en/pais-suarez.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 3233
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 21,
+   "total": 60,
+   "iso": "SE",
+   "img": "flags/SE.svg",
+   "imgs": [
+    "flags/SE.svg"
+   ],
+   "nome": "Ibrahimovic",
+   "audio": "v008/en/pais-ibrahimovic.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 3367
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 22,
+   "total": 60,
+   "iso": "FR",
+   "img": "flags/FR.svg",
+   "imgs": [
+    "flags/FR.svg"
+   ],
+   "nome": "Griezmann",
+   "audio": "v008/en/pais-griezmann.mp3",
+   "reacao": "v008/en/reacao-4.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 3501
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 23,
+   "total": 60,
+   "iso": "BE",
+   "img": "flags/BE.svg",
+   "imgs": [
+    "flags/BE.svg"
+   ],
+   "nome": "De Bruyne",
+   "audio": "v008/en/pais-de-bruyne.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 3686
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 24,
+   "total": 60,
+   "iso": "BE",
+   "img": "flags/BE.svg",
+   "imgs": [
+    "flags/BE.svg"
+   ],
+   "nome": "Hazard",
+   "audio": "v008/en/pais-hazard.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 3820
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 25,
+   "total": 60,
+   "iso": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "img": "emoji/1f3f4-e0067-e0062-e0065-e006e-e0067-e007f.svg",
+   "imgs": [
+    "emoji/1f3f4-e0067-e0062-e0065-e006e-e0067-e007f.svg"
+   ],
+   "nome": "Rooney",
+   "audio": "v008/en/pais-rooney.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 3954
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 26,
+   "total": 60,
+   "iso": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "img": "emoji/1f3f4-e0067-e0062-e0065-e006e-e0067-e007f.svg",
+   "imgs": [
+    "emoji/1f3f4-e0067-e0062-e0065-e006e-e0067-e007f.svg"
+   ],
+   "nome": "Gerrard",
+   "audio": "v008/en/pais-gerrard.mp3",
+   "reacao": "v008/en/reacao-5.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 4074
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 27,
+   "total": 60,
+   "iso": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "img": "emoji/1f3f4-e0067-e0062-e0065-e006e-e0067-e007f.svg",
+   "imgs": [
+    "emoji/1f3f4-e0067-e0062-e0065-e006e-e0067-e007f.svg"
+   ],
+   "nome": "Lampard",
+   "audio": "v008/en/pais-lampard.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 4259
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 28,
+   "total": 60,
+   "iso": "ES",
+   "img": "flags/ES.svg",
+   "imgs": [
+    "flags/ES.svg"
+   ],
+   "nome": "Iniesta",
+   "audio": "v008/en/pais-iniesta.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 4393
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 29,
+   "total": 60,
+   "iso": "ES",
+   "img": "flags/ES.svg",
+   "imgs": [
+    "flags/ES.svg"
+   ],
+   "nome": "Xavi",
+   "audio": "v008/en/pais-xavi.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 4527
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 30,
+   "total": 60,
+   "iso": "ES",
+   "img": "flags/ES.svg",
+   "imgs": [
+    "flags/ES.svg"
+   ],
+   "nome": "Casillas",
+   "audio": "v008/en/pais-casillas.mp3",
+   "reacao": "v008/en/reacao-6.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 4647
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 31,
+   "total": 60,
+   "iso": "ES",
+   "img": "flags/ES.svg",
+   "imgs": [
+    "flags/ES.svg"
+   ],
+   "nome": "Sergio Ramos",
+   "audio": "v008/en/pais-sergio-ramos.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 4832
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 32,
+   "total": 60,
+   "iso": "IT",
+   "img": "flags/IT.svg",
+   "imgs": [
+    "flags/IT.svg"
+   ],
+   "nome": "Pirlo",
+   "audio": "v008/en/pais-pirlo.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 4966
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 33,
+   "total": 60,
+   "iso": "IT",
+   "img": "flags/IT.svg",
+   "imgs": [
+    "flags/IT.svg"
+   ],
+   "nome": "Buffon",
+   "audio": "v008/en/pais-buffon.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 5086
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 34,
+   "total": 60,
+   "iso": "DE",
+   "img": "flags/DE.svg",
+   "imgs": [
+    "flags/DE.svg"
+   ],
+   "nome": "Neuer",
+   "audio": "v008/en/pais-neuer.mp3",
+   "reacao": "v008/en/reacao-7.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 171,
+   "from": 5220
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 35,
+   "total": 60,
+   "iso": "DE",
+   "img": "flags/DE.svg",
+   "imgs": [
+    "flags/DE.svg"
+   ],
+   "nome": "Thomas Muller",
+   "audio": "v008/en/pais-thomas-muller.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 5391
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 36,
+   "total": 60,
+   "iso": "KR",
+   "img": "flags/KR.svg",
+   "imgs": [
+    "flags/KR.svg"
+   ],
+   "nome": "Son",
+   "audio": "v008/en/pais-son.mp3",
+   "reacao": "v008/en/reacao-ultimo.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 171,
+   "from": 5525
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "audio": "v008/en/nivel-dificil.mp3",
+   "dur": 165,
+   "from": 5696
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 37,
+   "total": 60,
+   "iso": "NL",
+   "img": "flags/NL.svg",
+   "imgs": [
+    "flags/NL.svg"
+   ],
+   "nome": "Cruyff",
+   "audio": "v008/en/pais-cruyff.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 5861
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 38,
+   "total": 60,
+   "iso": "DE",
+   "img": "flags/DE.svg",
+   "imgs": [
+    "flags/DE.svg"
+   ],
+   "nome": "Beckenbauer",
+   "audio": "v008/en/pais-beckenbauer.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 6019
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 39,
+   "total": 60,
+   "iso": "HU",
+   "img": "flags/HU.svg",
+   "imgs": [
+    "flags/HU.svg"
+   ],
+   "nome": "Puskas",
+   "audio": "v008/en/pais-puskas.mp3",
+   "reacao": "v008/en/reacao-0.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 6177
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 40,
+   "total": 60,
+   "iso": "PT",
+   "img": "flags/PT.svg",
+   "imgs": [
+    "flags/PT.svg"
+   ],
+   "nome": "Eusebio",
+   "audio": "v008/en/pais-eusebio.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 6386
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 41,
+   "total": 60,
+   "iso": "IT",
+   "img": "flags/IT.svg",
+   "imgs": [
+    "flags/IT.svg"
+   ],
+   "nome": "Maldini",
+   "audio": "v008/en/pais-maldini.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 6544
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 42,
+   "total": 60,
+   "iso": "BR",
+   "img": "flags/BR.svg",
+   "imgs": [
+    "flags/BR.svg"
+   ],
+   "nome": "Romario",
+   "audio": "v008/en/pais-romario.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 144,
+   "from": 6702
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 43,
+   "total": 60,
+   "iso": "BR",
+   "img": "flags/BR.svg",
+   "imgs": [
+    "flags/BR.svg"
+   ],
+   "nome": "Rivaldo",
+   "audio": "v008/en/pais-rivaldo.mp3",
+   "reacao": "v008/en/reacao-1.mp3",
+   "reacaoTexto": null,
+   "pre": 64,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 222,
+   "from": 6846
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 44,
+   "total": 60,
+   "iso": "BR",
+   "img": "flags/BR.svg",
+   "imgs": [
+    "flags/BR.svg"
+   ],
+   "nome": "Cafu",
+   "audio": "v008/en/pais-cafu.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 7068
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 45,
+   "total": 60,
+   "iso": "BR",
+   "img": "flags/BR.svg",
+   "imgs": [
+    "flags/BR.svg"
+   ],
+   "nome": "Roberto Carlos",
+   "audio": "v008/en/pais-roberto-carlos.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 7226
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 46,
+   "total": 60,
+   "iso": "PT",
+   "img": "flags/PT.svg",
+   "imgs": [
+    "flags/PT.svg"
+   ],
+   "nome": "Figo",
+   "audio": "v008/en/pais-figo.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 7384
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 47,
+   "total": 60,
+   "iso": "IT",
+   "img": "flags/IT.svg",
+   "imgs": [
+    "flags/IT.svg"
+   ],
+   "nome": "Baggio",
+   "audio": "v008/en/pais-baggio.mp3",
+   "reacao": "v008/en/reacao-2.mp3",
+   "reacaoTexto": null,
+   "pre": 52,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 210,
+   "from": 7542
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 48,
+   "total": 60,
+   "iso": "CI",
+   "img": "flags/CI.svg",
+   "imgs": [
+    "flags/CI.svg"
+   ],
+   "nome": "Drogba",
+   "audio": "v008/en/pais-drogba.mp3",
+   "reacao": "v008/en/reacao-ultimo.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 7752
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "audio": "v008/en/nivel-impossivel.mp3",
+   "dur": 103,
+   "from": 7961
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 49,
+   "total": 60,
+   "iso": "RU",
+   "img": "flags/RU.svg",
+   "imgs": [
+    "flags/RU.svg"
+   ],
+   "nome": "Yashin",
+   "audio": "v008/en/pais-yashin.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 8064
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 50,
+   "total": 60,
+   "iso": "AR",
+   "img": "flags/AR.svg",
+   "imgs": [
+    "flags/AR.svg"
+   ],
+   "nome": "Di Stefano",
+   "audio": "v008/en/pais-di-stefano.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 8222
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 51,
+   "total": 60,
+   "iso": "DE",
+   "img": "flags/DE.svg",
+   "imgs": [
+    "flags/DE.svg"
+   ],
+   "nome": "Gerd Muller",
+   "audio": "v008/en/pais-gerd-muller.mp3",
+   "reacao": "v008/en/reacao-3.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 8380
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 52,
+   "total": 60,
+   "iso": "FR",
+   "img": "flags/FR.svg",
+   "imgs": [
+    "flags/FR.svg"
+   ],
+   "nome": "Platini",
+   "audio": "v008/en/pais-platini.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 8589
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 53,
+   "total": 60,
+   "iso": "NL",
+   "img": "flags/NL.svg",
+   "imgs": [
+    "flags/NL.svg"
+   ],
+   "nome": "Van Basten",
+   "audio": "v008/en/pais-van-basten.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 8747
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 54,
+   "total": 60,
+   "iso": "NL",
+   "img": "flags/NL.svg",
+   "imgs": [
+    "flags/NL.svg"
+   ],
+   "nome": "Bergkamp",
+   "audio": "v008/en/pais-bergkamp.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 8905
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 55,
+   "total": 60,
+   "iso": "BR",
+   "img": "flags/BR.svg",
+   "imgs": [
+    "flags/BR.svg"
+   ],
+   "nome": "Garrincha",
+   "audio": "v008/en/pais-garrincha.mp3",
+   "reacao": "v008/en/reacao-4.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 9063
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 56,
+   "total": 60,
+   "iso": "BR",
+   "img": "flags/BR.svg",
+   "imgs": [
+    "flags/BR.svg"
+   ],
+   "nome": "Socrates",
+   "audio": "v008/en/pais-socrates.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 9272
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 57,
+   "total": 60,
+   "iso": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "img": "emoji/1f3f4-e0067-e0062-e0065-e006e-e0067-e007f.svg",
+   "imgs": [
+    "emoji/1f3f4-e0067-e0062-e0065-e006e-e0067-e007f.svg"
+   ],
+   "nome": "Bobby Charlton",
+   "audio": "v008/en/pais-bobby-charlton.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 9430
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 58,
+   "total": 60,
+   "iso": "BR",
+   "img": "flags/BR.svg",
+   "imgs": [
+    "flags/BR.svg"
+   ],
+   "nome": "Zico",
+   "audio": "v008/en/pais-zico.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 9588
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 59,
+   "total": 60,
+   "iso": "NL",
+   "img": "flags/NL.svg",
+   "imgs": [
+    "flags/NL.svg"
+   ],
+   "nome": "Gullit",
+   "audio": "v008/en/pais-gullit.mp3",
+   "reacao": "v008/en/reacao-5.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 195,
+   "from": 9746
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 60,
+   "total": 60,
+   "iso": "DE",
+   "img": "flags/DE.svg",
+   "imgs": [
+    "flags/DE.svg"
+   ],
+   "nome": "Matthaus",
+   "audio": "v008/en/pais-matthaus.mp3",
+   "reacao": "v008/en/reacao-ultimo-final.mp3",
+   "reacaoTexto": null,
+   "pre": 60,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 218,
+   "from": 9941
+  },
+  {
+   "tipo": "outro",
+   "audio": "v008/en/outro.mp3",
+   "dur": 501,
+   "from": 10159
+  }
+ ]
+}

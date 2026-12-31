@@ -1,0 +1,1689 @@
+{
+ "lang": "en",
+ "fps": 24,
+ "leve": true,
+ "v2": true,
+ "musica": "matterhorn.mp3",
+ "vozes": [
+  [
+   0,
+   267
+  ],
+  [
+   296,
+   341
+  ],
+  [
+   424,
+   469
+  ],
+  [
+   558,
+   603
+  ],
+  [
+   616,
+   661
+  ],
+  [
+   743,
+   789
+  ],
+  [
+   878,
+   923
+  ],
+  [
+   1012,
+   1057
+  ],
+  [
+   1146,
+   1182
+  ],
+  [
+   1195,
+   1253
+  ],
+  [
+   1335,
+   1380
+  ],
+  [
+   1469,
+   1514
+  ],
+  [
+   1603,
+   1620
+  ],
+  [
+   1723,
+   1768
+  ],
+  [
+   1781,
+   1827
+  ],
+  [
+   1909,
+   1954
+  ],
+  [
+   2043,
+   2071
+  ],
+  [
+   2163,
+   2208
+  ],
+  [
+   2297,
+   2342
+  ],
+  [
+   2355,
+   2400
+  ],
+  [
+   2482,
+   2527
+  ],
+  [
+   2616,
+   2661
+  ],
+  [
+   2750,
+   2795
+  ],
+  [
+   2808,
+   2853
+  ],
+  [
+   2935,
+   2980
+  ],
+  [
+   3003,
+   3074
+  ],
+  [
+   3157,
+   3202
+  ],
+  [
+   3291,
+   3336
+  ],
+  [
+   3349,
+   3394
+  ],
+  [
+   3476,
+   3521
+  ],
+  [
+   3610,
+   3655
+  ],
+  [
+   3744,
+   3789
+  ],
+  [
+   3878,
+   3923
+  ],
+  [
+   3936,
+   3981
+  ],
+  [
+   4063,
+   4108
+  ],
+  [
+   4197,
+   4217
+  ],
+  [
+   4317,
+   4362
+  ],
+  [
+   4451,
+   4496
+  ],
+  [
+   4509,
+   4554
+  ],
+  [
+   4636,
+   4681
+  ],
+  [
+   4770,
+   4815
+  ],
+  [
+   4904,
+   4949
+  ],
+  [
+   5038,
+   5056
+  ],
+  [
+   5082,
+   5127
+  ],
+  [
+   5209,
+   5229
+  ],
+  [
+   5329,
+   5374
+  ],
+  [
+   5463,
+   5508
+  ],
+  [
+   5597,
+   5642
+  ],
+  [
+   5655,
+   5700
+  ],
+  [
+   5782,
+   5827
+  ],
+  [
+   5916,
+   5961
+  ],
+  [
+   6050,
+   6095
+  ],
+  [
+   6108,
+   6153
+  ],
+  [
+   6235,
+   6280
+  ],
+  [
+   6303,
+   6452
+  ],
+  [
+   6558,
+   6603
+  ],
+  [
+   6716,
+   6761
+  ],
+  [
+   6774,
+   6832
+  ],
+  [
+   6938,
+   6983
+  ],
+  [
+   7096,
+   7141
+  ],
+  [
+   7254,
+   7299
+  ],
+  [
+   7412,
+   7457
+  ],
+  [
+   7470,
+   7516
+  ],
+  [
+   7622,
+   7667
+  ],
+  [
+   7780,
+   7825
+  ],
+  [
+   7938,
+   7983
+  ],
+  [
+   8096,
+   8141
+  ],
+  [
+   8154,
+   8199
+  ],
+  [
+   8305,
+   8350
+  ],
+  [
+   8463,
+   8508
+  ],
+  [
+   8621,
+   8641
+  ],
+  [
+   8765,
+   8810
+  ],
+  [
+   8823,
+   8868
+  ],
+  [
+   8974,
+   9019
+  ],
+  [
+   9132,
+   9177
+  ],
+  [
+   9290,
+   9335
+  ],
+  [
+   9348,
+   9393
+  ],
+  [
+   9499,
+   9544
+  ],
+  [
+   9567,
+   9653
+  ],
+  [
+   9760,
+   9799
+  ],
+  [
+   9911,
+   9956
+  ],
+  [
+   9969,
+   10014
+  ],
+  [
+   10120,
+   10165
+  ],
+  [
+   10278,
+   10323
+  ],
+  [
+   10436,
+   10481
+  ],
+  [
+   10594,
+   10639
+  ],
+  [
+   10652,
+   10697
+  ],
+  [
+   10803,
+   10848
+  ],
+  [
+   10961,
+   11006
+  ],
+  [
+   11119,
+   11164
+  ],
+  [
+   11277,
+   11323
+  ],
+  [
+   11335,
+   11380
+  ],
+  [
+   11486,
+   11531
+  ],
+  [
+   11544,
+   11598
+  ],
+  [
+   11704,
+   11749
+  ],
+  [
+   11762,
+   12181
+  ]
+ ],
+ "lembrete": "✍️ Keep your score!",
+ "shortCta": {
+  "audio": "v003/en/short-cta.mp3",
+  "dur": 110
+ },
+ "shortGanchos": [
+  {
+   "audio": "v003/en/short1-gancho.mp3",
+   "dur": 73
+  },
+  {
+   "audio": "v003/en/short2-gancho.mp3",
+   "dur": 55
+  },
+  {
+   "audio": "v003/en/short3-gancho.mp3",
+   "dur": 68
+  },
+  {
+   "audio": "v003/en/short4-gancho.mp3",
+   "dur": 74
+  },
+  {
+   "audio": "v003/en/short5-gancho.mp3",
+   "dur": 55
+  },
+  {
+   "audio": "v003/en/short6-gancho.mp3",
+   "dur": 55
+  },
+  {
+   "audio": "v003/en/short7-gancho.mp3",
+   "dur": 72
+  },
+  {
+   "audio": "v003/en/short8-gancho.mp3",
+   "dur": 65
+  }
+ ],
+ "total": 12241,
+ "modo": "sem-vogais",
+ "textos": {
+  "cabecalho": "GUESS THE COUNTRY",
+  "niveis": {
+   "facil": "EASY",
+   "medio": "MEDIUM",
+   "dificil": "HARD",
+   "impossivel": "IMPOSSIBLE"
+  },
+  "placar": [
+   "0–20: Nice start",
+   "21–40: Well done",
+   "41–55: Pro!",
+   "56–70: GENIUS! 🧠"
+  ],
+  "canal": "MindBlow",
+  "inscrevase": "SUBSCRIBE",
+  "exemplo": "Haiti",
+  "unidade": "NEW COUNTRIES"
+ },
+ "cenas": [
+  {
+   "tipo": "intro",
+   "audio": "v003/en/intro.mp3",
+   "dur": 286,
+   "from": 0
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "audio": "v003/en/nivel-facil.mp3",
+   "dur": 62,
+   "from": 286
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 1,
+   "total": 70,
+   "iso": "GB",
+   "img": "flags/GB.svg",
+   "nome": "United Kingdom",
+   "audio": "v003/en/pais-united-kingdom.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 348
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 2,
+   "total": 70,
+   "iso": "ZA",
+   "img": "flags/ZA.svg",
+   "nome": "South Africa",
+   "audio": "v003/en/pais-south-africa.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 482
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 3,
+   "total": 70,
+   "iso": "AE",
+   "img": "flags/AE.svg",
+   "nome": "United Arab Emirates",
+   "audio": "v003/en/pais-united-arab-emirates.mp3",
+   "reacao": "v003/en/reacao-0.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 186,
+   "from": 616
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 4,
+   "total": 70,
+   "iso": "SG",
+   "img": "flags/SG.svg",
+   "nome": "Singapore",
+   "audio": "v003/en/pais-singapore.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 802
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 5,
+   "total": 70,
+   "iso": "HT",
+   "img": "flags/HT.svg",
+   "nome": "Haiti",
+   "audio": "v003/en/pais-haiti.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 936
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 6,
+   "total": 70,
+   "iso": "DO",
+   "img": "flags/DO.svg",
+   "nome": "Dominican Republic",
+   "audio": "v003/en/pais-dominican-republic.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 125,
+   "from": 1070
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 7,
+   "total": 70,
+   "iso": "GT",
+   "img": "flags/GT.svg",
+   "nome": "Guatemala",
+   "audio": "v003/en/pais-guatemala.mp3",
+   "reacao": "v003/en/reacao-1.mp3",
+   "pre": 64,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 198,
+   "from": 1195
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 8,
+   "total": 70,
+   "iso": "SN",
+   "img": "flags/SN.svg",
+   "nome": "Senegal",
+   "audio": "v003/en/pais-senegal.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 1393
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 9,
+   "total": 70,
+   "iso": "GH",
+   "img": "flags/GH.svg",
+   "nome": "Ghana",
+   "audio": "v003/en/pais-ghana.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 1527
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 10,
+   "total": 70,
+   "iso": "CM",
+   "img": "flags/CM.svg",
+   "nome": "Cameroon",
+   "audio": "v003/en/pais-cameroon.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 1647
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 11,
+   "total": 70,
+   "iso": "TN",
+   "img": "flags/TN.svg",
+   "nome": "Tunisia",
+   "audio": "v003/en/pais-tunisia.mp3",
+   "reacao": "v003/en/reacao-2.mp3",
+   "pre": 52,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 186,
+   "from": 1781
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 12,
+   "total": 70,
+   "iso": "DZ",
+   "img": "flags/DZ.svg",
+   "nome": "Algeria",
+   "audio": "v003/en/pais-algeria.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 1967
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 13,
+   "total": 70,
+   "iso": "AF",
+   "img": "flags/AF.svg",
+   "nome": "Afghanistan",
+   "audio": "v003/en/pais-afghanistan.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 2087
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 14,
+   "total": 70,
+   "iso": "BD",
+   "img": "flags/BD.svg",
+   "nome": "Bangladesh",
+   "audio": "v003/en/pais-bangladesh.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 2221
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 15,
+   "total": 70,
+   "iso": "MC",
+   "img": "flags/MC.svg",
+   "nome": "Monaco",
+   "audio": "v003/en/pais-monaco.mp3",
+   "reacao": "v003/en/reacao-3.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 2355
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 16,
+   "total": 70,
+   "iso": "VA",
+   "img": "flags/VA.svg",
+   "nome": "Vatican City",
+   "audio": "v003/en/pais-vatican-city.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 2540
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 17,
+   "total": 70,
+   "iso": "QA",
+   "img": "flags/QA.svg",
+   "nome": "Qatar",
+   "audio": "v003/en/pais-qatar.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 2674
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 18,
+   "total": 70,
+   "iso": "SY",
+   "img": "flags/SY.svg",
+   "nome": "Syria",
+   "audio": "v003/en/pais-syria.mp3",
+   "reacao": "v003/en/reacao-ultimo.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 2808
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "audio": "v003/en/nivel-medio.mp3",
+   "dur": 88,
+   "from": 2993
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 19,
+   "total": 70,
+   "iso": "CZ",
+   "img": "flags/CZ.svg",
+   "nome": "Czechia",
+   "audio": "v003/en/pais-czechia.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 3081
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 20,
+   "total": 70,
+   "iso": "RS",
+   "img": "flags/RS.svg",
+   "nome": "Serbia",
+   "audio": "v003/en/pais-serbia.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 3215
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 21,
+   "total": 70,
+   "iso": "BG",
+   "img": "flags/BG.svg",
+   "nome": "Bulgaria",
+   "audio": "v003/en/pais-bulgaria.mp3",
+   "reacao": "v003/en/reacao-4.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 3349
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 22,
+   "total": 70,
+   "iso": "SK",
+   "img": "flags/SK.svg",
+   "nome": "Slovakia",
+   "audio": "v003/en/pais-slovakia.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 3534
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 23,
+   "total": 70,
+   "iso": "SI",
+   "img": "flags/SI.svg",
+   "nome": "Slovenia",
+   "audio": "v003/en/pais-slovenia.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 3668
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 24,
+   "total": 70,
+   "iso": "AL",
+   "img": "flags/AL.svg",
+   "nome": "Albania",
+   "audio": "v003/en/pais-albania.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 3802
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 25,
+   "total": 70,
+   "iso": "CY",
+   "img": "flags/CY.svg",
+   "nome": "Cyprus",
+   "audio": "v003/en/pais-cyprus.mp3",
+   "reacao": "v003/en/reacao-5.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 3936
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 26,
+   "total": 70,
+   "iso": "MT",
+   "img": "flags/MT.svg",
+   "nome": "Malta",
+   "audio": "v003/en/pais-malta.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 4121
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 27,
+   "total": 70,
+   "iso": "GE",
+   "img": "flags/GE.svg",
+   "nome": "Georgia",
+   "audio": "v003/en/pais-georgia.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 4241
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 28,
+   "total": 70,
+   "iso": "AM",
+   "img": "flags/AM.svg",
+   "nome": "Armenia",
+   "audio": "v003/en/pais-armenia.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 4375
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 29,
+   "total": 70,
+   "iso": "LB",
+   "img": "flags/LB.svg",
+   "nome": "Lebanon",
+   "audio": "v003/en/pais-lebanon.mp3",
+   "reacao": "v003/en/reacao-6.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 4509
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 30,
+   "total": 70,
+   "iso": "JO",
+   "img": "flags/JO.svg",
+   "nome": "Jordan",
+   "audio": "v003/en/pais-jordan.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 4694
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 31,
+   "total": 70,
+   "iso": "KW",
+   "img": "flags/KW.svg",
+   "nome": "Kuwait",
+   "audio": "v003/en/pais-kuwait.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 4828
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 32,
+   "total": 70,
+   "iso": "OM",
+   "img": "flags/OM.svg",
+   "nome": "Oman",
+   "audio": "v003/en/pais-oman.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 4962
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 33,
+   "total": 70,
+   "iso": "YE",
+   "img": "flags/YE.svg",
+   "nome": "Yemen",
+   "audio": "v003/en/pais-yemen.mp3",
+   "reacao": "v003/en/reacao-7.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 171,
+   "from": 5082
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 34,
+   "total": 70,
+   "iso": "MM",
+   "img": "flags/MM.svg",
+   "nome": "Myanmar",
+   "audio": "v003/en/pais-myanmar.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 5253
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 35,
+   "total": 70,
+   "iso": "KH",
+   "img": "flags/KH.svg",
+   "nome": "Cambodia",
+   "audio": "v003/en/pais-cambodia.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 5387
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 36,
+   "total": 70,
+   "iso": "LA",
+   "img": "flags/LA.svg",
+   "nome": "Laos",
+   "audio": "v003/en/pais-laos.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 5521
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 37,
+   "total": 70,
+   "iso": "UG",
+   "img": "flags/UG.svg",
+   "nome": "Uganda",
+   "audio": "v003/en/pais-uganda.mp3",
+   "reacao": "v003/en/reacao-0.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 5655
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 38,
+   "total": 70,
+   "iso": "TZ",
+   "img": "flags/TZ.svg",
+   "nome": "Tanzania",
+   "audio": "v003/en/pais-tanzania.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 5840
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 39,
+   "total": 70,
+   "iso": "SO",
+   "img": "flags/SO.svg",
+   "nome": "Somalia",
+   "audio": "v003/en/pais-somalia.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 5974
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 40,
+   "total": 70,
+   "iso": "SV",
+   "img": "flags/SV.svg",
+   "nome": "El Salvador",
+   "audio": "v003/en/pais-el-salvador.mp3",
+   "reacao": "v003/en/reacao-ultimo.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 6108
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "audio": "v003/en/nivel-dificil.mp3",
+   "dur": 165,
+   "from": 6293
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 41,
+   "total": 70,
+   "iso": "EE",
+   "img": "flags/EE.svg",
+   "nome": "Estonia",
+   "audio": "v003/en/pais-estonia.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 6458
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 42,
+   "total": 70,
+   "iso": "LV",
+   "img": "flags/LV.svg",
+   "nome": "Latvia",
+   "audio": "v003/en/pais-latvia.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 6616
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 43,
+   "total": 70,
+   "iso": "LT",
+   "img": "flags/LT.svg",
+   "nome": "Lithuania",
+   "audio": "v003/en/pais-lithuania.mp3",
+   "reacao": "v003/en/reacao-1.mp3",
+   "pre": 64,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 222,
+   "from": 6774
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 44,
+   "total": 70,
+   "iso": "BY",
+   "img": "flags/BY.svg",
+   "nome": "Belarus",
+   "audio": "v003/en/pais-belarus.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 6996
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 45,
+   "total": 70,
+   "iso": "MD",
+   "img": "flags/MD.svg",
+   "nome": "Moldova",
+   "audio": "v003/en/pais-moldova.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 7154
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 46,
+   "total": 70,
+   "iso": "BA",
+   "img": "flags/BA.svg",
+   "nome": "Bosnia",
+   "audio": "v003/en/pais-bosnia.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 7312
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 47,
+   "total": 70,
+   "iso": "ME",
+   "img": "flags/ME.svg",
+   "nome": "Montenegro",
+   "audio": "v003/en/pais-montenegro.mp3",
+   "reacao": "v003/en/reacao-2.mp3",
+   "pre": 52,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 210,
+   "from": 7470
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 48,
+   "total": 70,
+   "iso": "AD",
+   "img": "flags/AD.svg",
+   "nome": "Andorra",
+   "audio": "v003/en/pais-andorra.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 7680
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 49,
+   "total": 70,
+   "iso": "SM",
+   "img": "flags/SM.svg",
+   "nome": "San Marino",
+   "audio": "v003/en/pais-san-marino.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 7838
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 50,
+   "total": 70,
+   "iso": "BH",
+   "img": "flags/BH.svg",
+   "nome": "Bahrain",
+   "audio": "v003/en/pais-bahrain.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 7996
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 51,
+   "total": 70,
+   "iso": "LY",
+   "img": "flags/LY.svg",
+   "nome": "Libya",
+   "audio": "v003/en/pais-libya.mp3",
+   "reacao": "v003/en/reacao-3.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 8154
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 52,
+   "total": 70,
+   "iso": "SD",
+   "img": "flags/SD.svg",
+   "nome": "Sudan",
+   "audio": "v003/en/pais-sudan.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 8363
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 53,
+   "total": 70,
+   "iso": "ML",
+   "img": "flags/ML.svg",
+   "nome": "Mali",
+   "audio": "v003/en/pais-mali.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 144,
+   "from": 8521
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 54,
+   "total": 70,
+   "iso": "NE",
+   "img": "flags/NE.svg",
+   "nome": "Niger",
+   "audio": "v003/en/pais-niger.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 8665
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 55,
+   "total": 70,
+   "iso": "TD",
+   "img": "flags/TD.svg",
+   "nome": "Chad",
+   "audio": "v003/en/pais-chad.mp3",
+   "reacao": "v003/en/reacao-4.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 8823
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 56,
+   "total": 70,
+   "iso": "ZM",
+   "img": "flags/ZM.svg",
+   "nome": "Zambia",
+   "audio": "v003/en/pais-zambia.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 9032
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 57,
+   "total": 70,
+   "iso": "NA",
+   "img": "flags/NA.svg",
+   "nome": "Namibia",
+   "audio": "v003/en/pais-namibia.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 9190
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 58,
+   "total": 70,
+   "iso": "RW",
+   "img": "flags/RW.svg",
+   "nome": "Rwanda",
+   "audio": "v003/en/pais-rwanda.mp3",
+   "reacao": "v003/en/reacao-ultimo.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 9348
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "audio": "v003/en/nivel-impossivel.mp3",
+   "dur": 103,
+   "from": 9557
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 59,
+   "total": 70,
+   "iso": "MK",
+   "img": "flags/MK.svg",
+   "nome": "North Macedonia",
+   "audio": "v003/en/pais-north-macedonia.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 151,
+   "from": 9660
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 60,
+   "total": 70,
+   "iso": "GA",
+   "img": "flags/GA.svg",
+   "nome": "Gabon",
+   "audio": "v003/en/pais-gabon.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 9811
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 61,
+   "total": 70,
+   "iso": "CG",
+   "img": "flags/CG.svg",
+   "nome": "Congo",
+   "audio": "v003/en/pais-congo.mp3",
+   "reacao": "v003/en/reacao-5.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 9969
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 62,
+   "total": 70,
+   "iso": "MW",
+   "img": "flags/MW.svg",
+   "nome": "Malawi",
+   "audio": "v003/en/pais-malawi.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 10178
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 63,
+   "total": 70,
+   "iso": "FJ",
+   "img": "flags/FJ.svg",
+   "nome": "Fiji",
+   "audio": "v003/en/pais-fiji.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 10336
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 64,
+   "total": 70,
+   "iso": "WS",
+   "img": "flags/WS.svg",
+   "nome": "Samoa",
+   "audio": "v003/en/pais-samoa.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 10494
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 65,
+   "total": 70,
+   "iso": "TO",
+   "img": "flags/TO.svg",
+   "nome": "Tonga",
+   "audio": "v003/en/pais-tonga.mp3",
+   "reacao": "v003/en/reacao-6.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 10652
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 66,
+   "total": 70,
+   "iso": "BS",
+   "img": "flags/BS.svg",
+   "nome": "Bahamas",
+   "audio": "v003/en/pais-bahamas.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 10861
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 67,
+   "total": 70,
+   "iso": "BB",
+   "img": "flags/BB.svg",
+   "nome": "Barbados",
+   "audio": "v003/en/pais-barbados.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 11019
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 68,
+   "total": 70,
+   "iso": "TT",
+   "img": "flags/TT.svg",
+   "nome": "Trinidad and Tobago",
+   "audio": "v003/en/pais-trinidad-and-tobago.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 11177
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 69,
+   "total": 70,
+   "iso": "NI",
+   "img": "flags/NI.svg",
+   "nome": "Nicaragua",
+   "audio": "v003/en/pais-nicaragua.mp3",
+   "reacao": "v003/en/reacao-7.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 11335
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 70,
+   "total": 70,
+   "iso": "LK",
+   "img": "flags/LK.svg",
+   "nome": "Sri Lanka",
+   "audio": "v003/en/pais-sri-lanka.mp3",
+   "reacao": "v003/en/reacao-ultimo-total.mp3",
+   "pre": 60,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 218,
+   "from": 11544
+  },
+  {
+   "tipo": "outro",
+   "audio": "v003/en/outro.mp3",
+   "dur": 479,
+   "from": 11762
+  }
+ ]
+}

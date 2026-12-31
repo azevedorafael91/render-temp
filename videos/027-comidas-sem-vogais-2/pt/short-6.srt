@@ -1,0 +1,27 @@
+1
+00:00:00,125 --> 00:00:02,573
+COMIDA DO MUNDO SEM VOGAIS!
+
+2
+00:00:09,583 --> 00:00:15,823
+Fondue! O fondue de queijo surgiu na Suíça como forma de aproveitar queijo e pão duros no inverno.
+
+3
+00:00:23,125 --> 00:00:30,397
+Ceviche! O ceviche é peixe cru marinado no limão, e o ácido do limão é o que deixa a carne com aparência cozida.
+
+4
+00:00:37,708 --> 00:00:44,236
+Goulash! O goulash é um guisado húngaro de carne com páprica, considerado o prato nacional do país.
+
+5
+00:00:51,542 --> 00:00:57,710
+Baklava! A baklava é feita de camadas finíssimas de massa folhada com nozes e calda de mel.
+
+6
+00:01:05,000 --> 00:01:11,336
+Pierogi! O pierogi é um pastel polonês cozido, geralmente recheado com batata, queijo ou carne.
+
+7
+00:01:11,917 --> 00:01:15,181
+Qual você errou? Comenta aí e se inscreve!

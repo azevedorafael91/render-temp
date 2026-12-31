@@ -1,0 +1,367 @@
+1
+00:00:00,125 --> 00:00:06,485
+Coloque em ordem! Quarenta desafios, do fácil ao impossível. Você consegue ordenar certo?
+
+2
+00:00:07,292 --> 00:00:10,460
+Nível 1: Fácil! Vamos começar.
+
+3
+00:00:10,708 --> 00:00:19,396
+Coloque em ordem, do menor para o maior tamanho: a formiga, o elefante-africano adulto, o gato doméstico e o cachorro. Quem vem primeiro?
+
+4
+00:00:25,833 --> 00:00:44,577
+Primeiro, a formiga, que mede cerca de 1 centímetros. Segundo, o gato doméstico, que mede cerca de 30 centímetros. Terceiro, o cachorro, que mede cerca de 60 centímetros. Quarto, o elefante-africano adulto, que mede cerca de 300 centímetros. O elefante-africano é o maior animal terrestre vivo hoje.
+
+5
+00:00:46,500 --> 00:00:54,180
+Coloque em ordem, do mais antigo para o mais novo: a internet, a imprensa de Gutenberg, a roda e o papel. Quem vem primeiro?
+
+6
+00:01:00,583 --> 00:01:17,815
+Primeiro, a roda, que é de 3500 a.C. Segundo, o papel, que é de 100. Terceiro, a imprensa de Gutenberg, que é de 1440. Quarto, a internet, que é de 1969. A roda é mais antiga que a própria escrita em várias regiões do mundo.
+
+7
+00:01:19,750 --> 00:01:29,710
+Coloque em ordem, do menor para o maior em altura: uma árvore grande, a Torre Eiffel, a Estátua da Liberdade, com o pedestal e uma casa de um andar. Quem vem primeiro?
+
+8
+00:01:36,125 --> 00:02:00,269
+Primeiro, uma casa de um andar, que chega a cerca de 3 metros de altura. Segundo, uma árvore grande, que chega a cerca de 30 metros de altura. Terceiro, a Estátua da Liberdade, com o pedestal, que chega a cerca de 93 metros de altura. Quarto, a Torre Eiffel, que chega a cerca de 330 metros de altura. A Torre Eiffel foi construída em 1889 para a Exposição Universal de Paris.
+
+9
+00:02:02,167 --> 00:02:09,535
+Coloque em ordem, do mais lento para o mais rápido: o guepardo, o cachorro, o cavalo e a tartaruga. Quem vem primeiro?
+
+10
+00:02:15,958 --> 00:02:39,070
+Primeiro, a tartaruga, que chega a cerca de 0,3 quilômetros por hora. Segundo, o cachorro, que chega a cerca de 45 quilômetros por hora. Terceiro, o cavalo, que chega a cerca de 70 quilômetros por hora. Quarto, o guepardo, que chega a cerca de 100 quilômetros por hora. O guepardo é o animal terrestre mais rápido do planeta, mas só mantém a velocidade máxima por poucos segundos.
+
+11
+00:02:41,000 --> 00:02:50,696
+Coloque em ordem, do mais leve para o mais pesado: o camundongo, um cachorro de porte grande, o gato doméstico e o elefante-africano adulto. Quem vem primeiro?
+
+12
+00:02:57,125 --> 00:03:16,901
+Primeiro, o camundongo, que pesa cerca de 0,02 quilos. Segundo, o gato doméstico, que pesa cerca de 4 quilos. Terceiro, um cachorro de porte grande, que pesa cerca de 30 quilos. Quarto, o elefante-africano adulto, que pesa cerca de 5.000 quilos. O elefante-africano é o maior animal terrestre vivo hoje.
+
+13
+00:03:18,792 --> 00:03:24,192
+Quantos você colocou em ordem até agora? Foram 5 rodadas! Anota aí!
+
+14
+00:03:25,042 --> 00:03:36,970
+Coloque em ordem, do mais próximo para o mais distante: uma viagem de carro até outra cidade, um foguete até a Lua, uma caminhada até a padaria e uma viagem de avião até outro país. Quem vem primeiro?
+
+15
+00:03:43,375 --> 00:04:06,871
+Primeiro, uma caminhada até a padaria, que tem cerca de 0,5 quilômetros. Segundo, uma viagem de carro até outra cidade, que tem cerca de 50 quilômetros. Terceiro, uma viagem de avião até outro país, que tem cerca de 3.000 quilômetros. Quarto, um foguete até a Lua, que tem cerca de 384.000 quilômetros. Uma viagem de foguete até a Lua demora cerca de três dias.
+
+16
+00:04:08,792 --> 00:04:17,528
+Coloque em ordem, do menor para o maior em altura: a Torre de Tóquio, o Monte Everest, uma igreja pequena e o Burj Khalifa. Quem vem primeiro?
+
+17
+00:04:23,958 --> 00:04:49,470
+Primeiro, uma igreja pequena, que chega a cerca de 20 metros de altura. Segundo, a Torre de Tóquio, que chega a cerca de 333 metros de altura. Terceiro, o Burj Khalifa, que chega a cerca de 828 metros de altura. Quarto, o Monte Everest, que chega a cerca de 8.849 metros de altura. O Monte Everest é o ponto mais alto da Terra, mas o Burj Khalifa é o prédio mais alto já construído.
+
+18
+00:04:51,375 --> 00:04:59,079
+Coloque em ordem, do mais leve para o mais pesado: um ônibus urbano, a bicicleta, o carro e a moto. Quem vem primeiro?
+
+19
+00:05:05,500 --> 00:05:24,268
+Primeiro, a bicicleta, que pesa cerca de 12 quilos. Segundo, a moto, que pesa cerca de 180 quilos. Terceiro, o carro, que pesa cerca de 1.500 quilos. Quarto, um ônibus urbano, que pesa cerca de 12.000 quilos. Um ônibus urbano pode pesar mais de dez vezes o peso de um carro de passeio.
+
+20
+00:05:26,167 --> 00:05:33,991
+Coloque em ordem, do mais antigo para o mais novo: o smartphone, o rádio, a televisão e o livro impresso. Quem vem primeiro?
+
+21
+00:05:40,417 --> 00:05:59,761
+Primeiro, o livro impresso, que é de 1440. Segundo, o rádio, que é de 1895. Terceiro, a televisão, que é de 1927. Quarto, o smartphone, que é de 2007. O primeiro iPhone, lançado em 2007, ajudou a popularizar o smartphone moderno.
+
+22
+00:06:01,667 --> 00:06:09,419
+Coloque em ordem, do menor para o maior tamanho: a baleia-azul, o tubarão-branco, o golfinho e o camarão. Quem vem primeiro?
+
+23
+00:06:15,833 --> 00:06:34,913
+Primeiro, o camarão, que mede cerca de 10 centímetros. Segundo, o golfinho, que mede cerca de 250 centímetros. Terceiro, o tubarão-branco, que mede cerca de 500 centímetros. Quarto, a baleia-azul, que mede cerca de 2.500 centímetros. A baleia-azul é o maior animal que já existiu na Terra.
+
+24
+00:06:36,792 --> 00:06:46,584
+Já foram 10 desafios! Se você está mandando bem, se inscreve no canal e ativa o sininho: toda semana tem desafio novo. Agora fica mais difícil!
+
+25
+00:06:47,875 --> 00:06:51,235
+Nível 2: Médio! Agora esquenta.
+
+26
+00:06:51,500 --> 00:06:59,516
+Coloque em ordem, do mais lento para o mais rápido: a bicicleta, o carro, uma pessoa andando e um avião comercial. Quem vem primeiro?
+
+27
+00:07:06,917 --> 00:07:28,973
+Primeiro, uma pessoa andando, que chega a cerca de 5 quilômetros por hora. Segundo, a bicicleta, que chega a cerca de 20 quilômetros por hora. Terceiro, o carro, que chega a cerca de 120 quilômetros por hora. Quarto, um avião comercial, que chega a cerca de 900 quilômetros por hora. Um avião comercial de passageiros voa a cerca de 900 quilômetros por hora em cruzeiro.
+
+28
+00:07:30,875 --> 00:07:40,643
+Coloque em ordem, do mais antigo para o mais novo: o Taj Mahal, o Burj Khalifa, o Coliseu de Roma e a Estátua da Liberdade, com o pedestal. Quem vem primeiro?
+
+29
+00:07:48,042 --> 00:08:06,714
+Primeiro, o Coliseu de Roma, que é de 80. Segundo, o Taj Mahal, que é de 1653. Terceiro, a Estátua da Liberdade, com o pedestal, que é de 1886. Quarto, o Burj Khalifa, que é de 2010. O Taj Mahal foi construído por um imperador em homenagem à esposa dele.
+
+30
+00:08:08,625 --> 00:08:18,585
+Coloque em ordem, do mais leve para o mais pesado: o gato doméstico, um cachorro de porte grande, o hipopótamo macho adulto e o leão macho adulto. Quem vem primeiro?
+
+31
+00:08:26,000 --> 00:08:46,160
+Primeiro, o gato doméstico, que pesa cerca de 4 quilos. Segundo, um cachorro de porte grande, que pesa cerca de 30 quilos. Terceiro, o leão macho adulto, que pesa cerca de 190 quilos. Quarto, o hipopótamo macho adulto, que pesa cerca de 1.500 quilos. O hipopótamo passa o dia na água e sai à noite para comer capim.
+
+32
+00:08:48,083 --> 00:08:58,475
+Coloque em ordem, do menor para o maior em altura: um prédio de cinco andares, o Burj Khalifa, a Torre Eiffel e a Estátua da Liberdade, com o pedestal. Quem vem primeiro?
+
+33
+00:09:05,875 --> 00:09:30,691
+Primeiro, um prédio de cinco andares, que chega a cerca de 15 metros de altura. Segundo, a Estátua da Liberdade, com o pedestal, que chega a cerca de 93 metros de altura. Terceiro, a Torre Eiffel, que chega a cerca de 330 metros de altura. Quarto, o Burj Khalifa, que chega a cerca de 828 metros de altura. A Estátua da Liberdade chegou da França em pedaços, dentro de caixotes, de navio.
+
+34
+00:09:32,625 --> 00:09:40,785
+Coloque em ordem, do que vive menos tempo para o que vive mais: o cavalo, o gato doméstico, o cachorro e o hamster. Quem vem primeiro?
+
+35
+00:09:48,208 --> 00:10:04,336
+Primeiro, o hamster, que vive cerca de 2 anos. Segundo, o cachorro, que vive cerca de 13 anos. Terceiro, o gato doméstico, que vive cerca de 15 anos. Quarto, o cavalo, que vive cerca de 28 anos. Um cavalo pode passar dos trinta anos de idade.
+
+36
+00:10:06,208 --> 00:10:11,896
+E aí, quantos você já acertou? Já são 15 rodadas! Conta nos comentários.
+
+37
+00:10:12,750 --> 00:10:25,878
+Coloque em ordem, do mais próximo para o mais distante: a estrada entre São Paulo e Brasília, a distância entre o Rio de Janeiro e Lisboa, a distância da Terra até a Lua e a estrada entre o Rio de Janeiro e São Paulo. Quem vem primeiro?
+
+38
+00:10:33,292 --> 00:10:59,212
+Primeiro, a estrada entre o Rio de Janeiro e São Paulo, que tem cerca de 430 quilômetros. Segundo, a estrada entre São Paulo e Brasília, que tem cerca de 1.000 quilômetros. Terceiro, a distância entre o Rio de Janeiro e Lisboa, que tem cerca de 7.700 quilômetros. Quarto, a distância da Terra até a Lua, que tem cerca de 384.000 quilômetros. Brasília foi inaugurada em 1960, no meio do Brasil.
+
+39
+00:11:01,125 --> 00:11:09,693
+Coloque em ordem, do mais leve para o mais pesado: o piano vertical, o carro, o violão e o elefante-africano adulto. Quem vem primeiro?
+
+40
+00:11:17,125 --> 00:11:35,173
+Primeiro, o violão, que pesa cerca de 2 quilos. Segundo, o piano vertical, que pesa cerca de 200 quilos. Terceiro, o carro, que pesa cerca de 1.500 quilos. Quarto, o elefante-africano adulto, que pesa cerca de 5.000 quilos. Um piano vertical tem quase sempre oitenta e oito teclas.
+
+41
+00:11:37,083 --> 00:11:45,819
+Coloque em ordem, do mais antigo para o mais novo: a câmera fotográfica, o telefone, a televisão e o computador pessoal. Quem vem primeiro?
+
+42
+00:11:53,250 --> 00:12:14,850
+Primeiro, a câmera fotográfica, que é de 1826. Segundo, o telefone, que é de 1876. Terceiro, a televisão, que é de 1927. Quarto, o computador pessoal, que é de 1975. A primeira fotografia permanente foi feita em 1826, pelo francês Nicéphore Niépce.
+
+43
+00:12:16,750 --> 00:12:26,158
+Coloque em ordem, do mais lento para o mais rápido: a tartaruga, o falcão-peregrino mergulhando, o elefante-africano adulto e o cavalo. Quem vem primeiro?
+
+44
+00:12:33,583 --> 00:12:56,359
+Primeiro, a tartaruga, que chega a cerca de 0,3 quilômetros por hora. Segundo, o elefante-africano adulto, que chega a cerca de 25 quilômetros por hora. Terceiro, o cavalo, que chega a cerca de 70 quilômetros por hora. Quarto, o falcão-peregrino mergulhando, que chega a cerca de 300 quilômetros por hora. O falcão-peregrino é o animal mais rápido do mundo quando mergulha.
+
+45
+00:12:58,292 --> 00:13:06,044
+Coloque em ordem, do menor para o maior tamanho: o gato doméstico, a formiga, o cavalo e o camundongo. Quem vem primeiro?
+
+46
+00:13:13,458 --> 00:13:31,962
+Primeiro, a formiga, que mede cerca de 1 centímetros. Segundo, o camundongo, que mede cerca de 10 centímetros. Terceiro, o gato doméstico, que mede cerca de 30 centímetros. Quarto, o cavalo, que mede cerca de 160 centímetros. A formiga é um dos animais mais fortes do mundo para o próprio tamanho.
+
+47
+00:13:33,833 --> 00:13:41,249
+Metade do desafio, 20 rodadas! Já contou quantos você acertou? Se estiver gostando, se inscreve no canal!
+
+48
+00:13:42,542 --> 00:13:46,886
+Nível 3: Difícil! Os números ficam parecidos.
+
+49
+00:13:47,125 --> 00:13:55,189
+Coloque em ordem, do mais leve para o mais pesado: o leão macho adulto, o lobo, o gato doméstico e a raposa. Quem vem primeiro?
+
+50
+00:14:02,625 --> 00:14:19,929
+Primeiro, o gato doméstico, que pesa cerca de 4 quilos. Segundo, a raposa, que pesa cerca de 6 quilos. Terceiro, o lobo, que pesa cerca de 40 quilos. Quarto, o leão macho adulto, que pesa cerca de 190 quilos. O lobo vive e caça em grupos chamados de matilhas.
+
+51
+00:14:21,833 --> 00:14:31,409
+Coloque em ordem, do menor para o maior em altura: o Big Ben, a Torre de Tóquio, o Burj Khalifa e a Estátua da Liberdade, com o pedestal. Quem vem primeiro?
+
+52
+00:14:38,833 --> 00:15:02,449
+Primeiro, a Estátua da Liberdade, com o pedestal, que chega a cerca de 93 metros de altura. Segundo, o Big Ben, que chega a cerca de 96 metros de altura. Terceiro, a Torre de Tóquio, que chega a cerca de 333 metros de altura. Quarto, o Burj Khalifa, que chega a cerca de 828 metros de altura. A Estátua da Liberdade e o Big Ben têm quase a mesma altura.
+
+53
+00:15:04,375 --> 00:15:12,535
+Coloque em ordem, do mais lento para o mais rápido: o golfinho, o cavalo de corrida, o leão macho adulto e o guepardo. Quem vem primeiro?
+
+54
+00:15:19,958 --> 00:15:40,334
+Primeiro, o golfinho, que chega a cerca de 35 quilômetros por hora. Segundo, o cavalo de corrida, que chega a cerca de 70 quilômetros por hora. Terceiro, o leão macho adulto, que chega a cerca de 80 quilômetros por hora. Quarto, o guepardo, que chega a cerca de 100 quilômetros por hora. O golfinho nada rápido e adora saltar para fora da água.
+
+55
+00:15:42,250 --> 00:15:52,138
+Coloque em ordem, do mais antigo para o mais novo: a descoberta do Brasil, a Proclamação da República, a independência do Brasil e a chegada à Lua. Quem vem primeiro?
+
+56
+00:15:59,542 --> 00:16:20,734
+Primeiro, a descoberta do Brasil, que é de 1500. Segundo, a independência do Brasil, que é de 1822. Terceiro, a Proclamação da República, que é de 1889. Quarto, a chegada à Lua, que é de 1969. O Brasil se tornou república em 1889, depois de ser um império.
+
+57
+00:16:22,667 --> 00:16:30,971
+Coloque em ordem, do mais leve para o mais pesado: o urso-pardo, o gorila macho adulto, o leão macho adulto e o tigre. Quem vem primeiro?
+
+58
+00:16:38,375 --> 00:16:56,663
+Primeiro, o gorila macho adulto, que pesa cerca de 160 quilos. Segundo, o leão macho adulto, que pesa cerca de 190 quilos. Terceiro, o tigre, que pesa cerca de 220 quilos. Quarto, o urso-pardo, que pesa cerca de 300 quilos. O tigre é o maior felino do mundo.
+
+59
+00:16:58,542 --> 00:17:03,438
+Hora do placar! Foram 25 rodadas. Quantos você acertou?
+
+60
+00:17:04,292 --> 00:17:18,332
+Coloque em ordem, do mais próximo para o mais distante: a distância entre o Rio de Janeiro e Tóquio, a distância entre Brasília e Nova York, a distância entre Lisboa e Madri e a distância entre o Rio de Janeiro e Buenos Aires. Quem vem primeiro?
+
+61
+00:17:25,750 --> 00:17:54,382
+Primeiro, a distância entre Lisboa e Madri, que tem cerca de 502 quilômetros. Segundo, a distância entre o Rio de Janeiro e Buenos Aires, que tem cerca de 1.964 quilômetros. Terceiro, a distância entre Brasília e Nova York, que tem cerca de 7.650 quilômetros. Quarto, a distância entre o Rio de Janeiro e Tóquio, que tem cerca de 18.500 quilômetros. Um voo direto do Rio a Tóquio não existe hoje: é preciso fazer conexão.
+
+62
+00:17:56,292 --> 00:18:05,076
+Coloque em ordem, do que vive menos tempo para o que vive mais: o papagaio, a tartaruga-gigante, o cachorro e o gato doméstico. Quem vem primeiro?
+
+63
+00:18:12,500 --> 00:18:30,884
+Primeiro, o cachorro, que vive cerca de 13 anos. Segundo, o gato doméstico, que vive cerca de 15 anos. Terceiro, o papagaio, que vive cerca de 50 anos. Quarto, a tartaruga-gigante, que vive cerca de 100 anos. Alguns papagaios vivem tanto que passam de uma geração para a outra na mesma família.
+
+64
+00:18:32,792 --> 00:18:41,240
+Coloque em ordem, do menor para o maior em altura: o Monte Everest, o Monte Kilimanjaro, o Aconcágua e o Mont Blanc. Quem vem primeiro?
+
+65
+00:18:48,667 --> 00:19:13,507
+Primeiro, o Mont Blanc, que chega a cerca de 4.809 metros de altura. Segundo, o Monte Kilimanjaro, que chega a cerca de 5.895 metros de altura. Terceiro, o Aconcágua, que chega a cerca de 6.961 metros de altura. Quarto, o Monte Everest, que chega a cerca de 8.849 metros de altura. O Aconcágua é o ponto mais alto fora da Ásia.
+
+66
+00:19:15,417 --> 00:19:23,889
+Coloque em ordem, do mais leve para o mais pesado: uma moto grande, um SUV, um carro pequeno e um caminhão pequeno. Quem vem primeiro?
+
+67
+00:19:31,292 --> 00:19:49,244
+Primeiro, uma moto grande, que pesa cerca de 250 quilos. Segundo, um carro pequeno, que pesa cerca de 1.000 quilos. Terceiro, um SUV, que pesa cerca de 2.000 quilos. Quarto, um caminhão pequeno, que pesa cerca de 7.000 quilos. Um SUV pode pesar o dobro de um carro pequeno.
+
+68
+00:19:51,167 --> 00:19:59,183
+Coloque em ordem, do mais antigo para o mais novo: a televisão, o telefone, o rádio e o micro-ondas doméstico. Quem vem primeiro?
+
+69
+00:20:06,583 --> 00:20:26,767
+Primeiro, o telefone, que é de 1876. Segundo, o rádio, que é de 1895. Terceiro, a televisão, que é de 1927. Quarto, o micro-ondas doméstico, que é de 1967. O forno de micro-ondas doméstico só chegou às casas décadas depois de ser inventado.
+
+70
+00:20:28,917 --> 00:20:33,189
+Nível 4: Impossível! Só os melhores acertam.
+
+71
+00:20:33,458 --> 00:20:42,098
+Coloque em ordem, do mais leve para o mais pesado: o gorila macho adulto, o urso-pardo, o avestruz e o leão macho adulto. Quem vem primeiro?
+
+72
+00:20:50,500 --> 00:21:08,140
+Primeiro, o avestruz, que pesa cerca de 100 quilos. Segundo, o gorila macho adulto, que pesa cerca de 160 quilos. Terceiro, o leão macho adulto, que pesa cerca de 190 quilos. Quarto, o urso-pardo, que pesa cerca de 300 quilos. O gorila é mais leve que um leão adulto.
+
+73
+00:21:10,042 --> 00:21:19,546
+Coloque em ordem, do menor para o maior em altura: o Big Ben, a Torre de Tóquio, a Torre de Pisa e a Estátua da Liberdade, com o pedestal. Quem vem primeiro?
+
+74
+00:21:27,958 --> 00:21:51,070
+Primeiro, a Torre de Pisa, que chega a cerca de 55 metros de altura. Segundo, a Estátua da Liberdade, com o pedestal, que chega a cerca de 93 metros de altura. Terceiro, o Big Ben, que chega a cerca de 96 metros de altura. Quarto, a Torre de Tóquio, que chega a cerca de 333 metros de altura. A Estátua da Liberdade e o Big Ben têm quase a mesma altura.
+
+75
+00:21:53,000 --> 00:22:00,992
+Coloque em ordem, do mais lento para o mais rápido: o urso-pardo, o guepardo, o leão macho adulto e o avestruz. Quem vem primeiro?
+
+76
+00:22:09,417 --> 00:22:29,625
+Primeiro, o urso-pardo, que chega a cerca de 50 quilômetros por hora. Segundo, o avestruz, que chega a cerca de 70 quilômetros por hora. Terceiro, o leão macho adulto, que chega a cerca de 80 quilômetros por hora. Quarto, o guepardo, que chega a cerca de 100 quilômetros por hora. Um urso-pardo corre quase tão rápido quanto um carro na cidade.
+
+77
+00:22:31,542 --> 00:22:39,750
+Coloque em ordem, do mais antigo para o mais novo: a lâmpada elétrica, o automóvel, o fonógrafo e o telefone. Quem vem primeiro?
+
+78
+00:22:48,167 --> 00:23:06,671
+Primeiro, o telefone, que é de 1876. Segundo, o fonógrafo, que é de 1877. Terceiro, a lâmpada elétrica, que é de 1879. Quarto, o automóvel, que é de 1886. Todas essas invenções nasceram em menos de dez anos.
+
+79
+00:23:08,583 --> 00:23:18,015
+Coloque em ordem, do mais leve para o mais pesado: o urso-polar macho adulto, o panda-gigante, o gorila macho adulto e o rinoceronte. Quem vem primeiro?
+
+80
+00:23:26,417 --> 00:23:47,849
+Primeiro, o panda-gigante, que pesa cerca de 100 quilos. Segundo, o gorila macho adulto, que pesa cerca de 160 quilos. Terceiro, o urso-polar macho adulto, que pesa cerca de 450 quilos. Quarto, o rinoceronte, que pesa cerca de 2.300 quilos. Um rinoceronte pode pesar mais de vinte vezes o peso de um panda-gigante.
+
+81
+00:23:49,708 --> 00:23:53,572
+Anota o seu placar! Já foram 35 rodadas.
+
+82
+00:23:54,417 --> 00:24:03,633
+Coloque em ordem, do que vive menos tempo para o que vive mais: o gato doméstico, o morcego, o cachorro e o elefante-africano adulto. Quem vem primeiro?
+
+83
+00:24:12,042 --> 00:24:29,970
+Primeiro, o cachorro, que vive cerca de 13 anos. Segundo, o gato doméstico, que vive cerca de 15 anos. Terceiro, o morcego, que vive cerca de 20 anos. Quarto, o elefante-africano adulto, que vive cerca de 65 anos. O morcego é pequeno, mas vive mais que o gato e o cachorro.
+
+84
+00:24:31,875 --> 00:24:42,027
+Coloque em ordem, do menor para o maior em altura: o Burj Khalifa, o Monte Everest, a Estação Espacial Internacional e um avião em voo de cruzeiro. Quem vem primeiro?
+
+85
+00:24:50,458 --> 00:25:14,962
+Primeiro, o Burj Khalifa, que chega a cerca de 828 metros de altura. Segundo, o Monte Everest, que chega a cerca de 8.849 metros de altura. Terceiro, um avião em voo de cruzeiro, que chega a cerca de 11.000 metros de altura. Quarto, a Estação Espacial Internacional, que chega a cerca de 408.000 metros de altura. Um avião comercial voa mais alto que o Monte Everest.
+
+86
+00:25:16,875 --> 00:25:26,043
+Coloque em ordem, do mais leve para o mais pesado: o polvo-gigante-do-pacífico, o elefante-marinho, o tubarão-branco e o leão-marinho. Quem vem primeiro?
+
+87
+00:25:34,458 --> 00:25:53,130
+Primeiro, o polvo-gigante-do-pacífico, que pesa cerca de 50 quilos. Segundo, o leão-marinho, que pesa cerca de 300 quilos. Terceiro, o tubarão-branco, que pesa cerca de 1.100 quilos. Quarto, o elefante-marinho, que pesa cerca de 2.000 quilos. O elefante-marinho macho é um dos maiores pinípedes do mundo.
+
+88
+00:25:55,042 --> 00:26:02,650
+Coloque em ordem, do mais antigo para o mais novo: o velcro, o zíper, o post-it e a fita adesiva. Quem vem primeiro?
+
+89
+00:26:11,083 --> 00:26:30,067
+Primeiro, o zíper, que é de 1913. Segundo, a fita adesiva, que é de 1930. Terceiro, o velcro, que é de 1955. Quarto, o post-it, que é de 1980. O velcro foi inspirado nas sementes de carrapicho que se prendiam na roupa de um inventor suíço.
+
+90
+00:26:32,000 --> 00:26:41,912
+Coloque em ordem, do mais lento para o mais rápido: um caça supersônico, o ônibus espacial na reentrada, a Terra girando no equador e o som no ar. Quem vem primeiro?
+
+91
+00:26:50,333 --> 00:27:14,189
+Primeiro, o som no ar, que chega a cerca de 1.235 quilômetros por hora. Segundo, a Terra girando no equador, que chega a cerca de 1.670 quilômetros por hora. Terceiro, um caça supersônico, que chega a cerca de 2.000 quilômetros por hora. Quarto, o ônibus espacial na reentrada, que chega a cerca de 28.000 quilômetros por hora. A Terra gira mais rápido que a velocidade do som.
+
+92
+00:27:16,083 --> 00:27:23,595
+E aí, quantos você colocou em ordem certa? Conta aqui nos comentários e se inscreva no Choque Mental para o próximo desafio!

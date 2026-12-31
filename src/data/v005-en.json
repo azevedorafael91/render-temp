@@ -1,0 +1,1689 @@
+{
+ "lang": "en",
+ "fps": 24,
+ "leve": true,
+ "v2": true,
+ "musica": "oats-with-sugar.mp3",
+ "vozes": [
+  [
+   0,
+   211
+  ],
+  [
+   240,
+   285
+  ],
+  [
+   368,
+   413
+  ],
+  [
+   502,
+   547
+  ],
+  [
+   560,
+   605
+  ],
+  [
+   687,
+   723
+  ],
+  [
+   812,
+   857
+  ],
+  [
+   946,
+   966
+  ],
+  [
+   1066,
+   1111
+  ],
+  [
+   1124,
+   1182
+  ],
+  [
+   1264,
+   1309
+  ],
+  [
+   1398,
+   1443
+  ],
+  [
+   1532,
+   1577
+  ],
+  [
+   1666,
+   1711
+  ],
+  [
+   1724,
+   1770
+  ],
+  [
+   1852,
+   1897
+  ],
+  [
+   1986,
+   2031
+  ],
+  [
+   2120,
+   2165
+  ],
+  [
+   2254,
+   2274
+  ],
+  [
+   2298,
+   2343
+  ],
+  [
+   2425,
+   2444
+  ],
+  [
+   2545,
+   2590
+  ],
+  [
+   2679,
+   2697
+  ],
+  [
+   2723,
+   2768
+  ],
+  [
+   2850,
+   2895
+  ],
+  [
+   2918,
+   2989
+  ],
+  [
+   3072,
+   3117
+  ],
+  [
+   3206,
+   3251
+  ],
+  [
+   3264,
+   3309
+  ],
+  [
+   3391,
+   3436
+  ],
+  [
+   3525,
+   3570
+  ],
+  [
+   3659,
+   3704
+  ],
+  [
+   3793,
+   3838
+  ],
+  [
+   3851,
+   3896
+  ],
+  [
+   3978,
+   4023
+  ],
+  [
+   4112,
+   4157
+  ],
+  [
+   4246,
+   4291
+  ],
+  [
+   4380,
+   4425
+  ],
+  [
+   4438,
+   4483
+  ],
+  [
+   4565,
+   4610
+  ],
+  [
+   4699,
+   4744
+  ],
+  [
+   4833,
+   4853
+  ],
+  [
+   4953,
+   4998
+  ],
+  [
+   5011,
+   5056
+  ],
+  [
+   5138,
+   5183
+  ],
+  [
+   5272,
+   5291
+  ],
+  [
+   5392,
+   5437
+  ],
+  [
+   5526,
+   5571
+  ],
+  [
+   5584,
+   5629
+  ],
+  [
+   5711,
+   5756
+  ],
+  [
+   5845,
+   5890
+  ],
+  [
+   5979,
+   6024
+  ],
+  [
+   6037,
+   6082
+  ],
+  [
+   6164,
+   6209
+  ],
+  [
+   6232,
+   6381
+  ],
+  [
+   6487,
+   6532
+  ],
+  [
+   6645,
+   6690
+  ],
+  [
+   6703,
+   6761
+  ],
+  [
+   6867,
+   6912
+  ],
+  [
+   7025,
+   7070
+  ],
+  [
+   7183,
+   7228
+  ],
+  [
+   7341,
+   7386
+  ],
+  [
+   7399,
+   7445
+  ],
+  [
+   7551,
+   7596
+  ],
+  [
+   7709,
+   7729
+  ],
+  [
+   7853,
+   7898
+  ],
+  [
+   8011,
+   8056
+  ],
+  [
+   8069,
+   8114
+  ],
+  [
+   8220,
+   8265
+  ],
+  [
+   8378,
+   8423
+  ],
+  [
+   8536,
+   8581
+  ],
+  [
+   8694,
+   8712
+  ],
+  [
+   8738,
+   8783
+  ],
+  [
+   8889,
+   8906
+  ],
+  [
+   9033,
+   9078
+  ],
+  [
+   9191,
+   9236
+  ],
+  [
+   9249,
+   9294
+  ],
+  [
+   9400,
+   9420
+  ],
+  [
+   9454,
+   9540
+  ],
+  [
+   9647,
+   9676
+  ],
+  [
+   9791,
+   9836
+  ],
+  [
+   9849,
+   9894
+  ],
+  [
+   10000,
+   10045
+  ],
+  [
+   10158,
+   10203
+  ],
+  [
+   10316,
+   10361
+  ],
+  [
+   10474,
+   10519
+  ],
+  [
+   10532,
+   10577
+  ],
+  [
+   10683,
+   10728
+  ],
+  [
+   10841,
+   10886
+  ],
+  [
+   10999,
+   11044
+  ],
+  [
+   11157,
+   11202
+  ],
+  [
+   11215,
+   11260
+  ],
+  [
+   11366,
+   11411
+  ],
+  [
+   11424,
+   11476
+  ],
+  [
+   11582,
+   11627
+  ],
+  [
+   11640,
+   12059
+  ]
+ ],
+ "lembrete": "✍️ Keep your score!",
+ "shortCta": {
+  "audio": "v005/en/short-cta.mp3",
+  "dur": 110
+ },
+ "shortGanchos": [
+  {
+   "audio": "v005/en/short1-gancho.mp3",
+   "dur": 71
+  },
+  {
+   "audio": "v005/en/short2-gancho.mp3",
+   "dur": 55
+  },
+  {
+   "audio": "v005/en/short3-gancho.mp3",
+   "dur": 63
+  },
+  {
+   "audio": "v005/en/short4-gancho.mp3",
+   "dur": 74
+  },
+  {
+   "audio": "v005/en/short5-gancho.mp3",
+   "dur": 55
+  },
+  {
+   "audio": "v005/en/short6-gancho.mp3",
+   "dur": 55
+  },
+  {
+   "audio": "v005/en/short7-gancho.mp3",
+   "dur": 72
+  },
+  {
+   "audio": "v005/en/short8-gancho.mp3",
+   "dur": 65
+  }
+ ],
+ "total": 12119,
+ "modo": "sem-vogais",
+ "textos": {
+  "cabecalho": "GUESS THE FOOD",
+  "niveis": {
+   "facil": "EASY",
+   "medio": "MEDIUM",
+   "dificil": "HARD",
+   "impossivel": "IMPOSSIBLE"
+  },
+  "placar": [
+   "0–20: Nice start",
+   "21–40: Well done",
+   "41–55: Pro!",
+   "56–70: GENIUS! 🧠"
+  ],
+  "canal": "MindBlow",
+  "inscrevase": "SUBSCRIBE",
+  "exemplo": "Pizza",
+  "unidade": "FOODS"
+ },
+ "cenas": [
+  {
+   "tipo": "intro",
+   "audio": "v005/en/intro.mp3",
+   "dur": 230,
+   "from": 0
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "audio": "v005/en/nivel-facil.mp3",
+   "dur": 62,
+   "from": 230
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 1,
+   "total": 70,
+   "iso": "🍕",
+   "img": "emoji/1f355.svg",
+   "nome": "Pizza",
+   "audio": "v005/en/pais-pizza.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 292
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 2,
+   "total": 70,
+   "iso": "🍔",
+   "img": "emoji/1f354.svg",
+   "nome": "Hamburger",
+   "audio": "v005/en/pais-hamburger.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 426
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 3,
+   "total": 70,
+   "iso": "🍟",
+   "img": "emoji/1f35f.svg",
+   "nome": "French fries",
+   "audio": "v005/en/pais-french-fries.mp3",
+   "reacao": "v005/en/reacao-0.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 176,
+   "from": 560
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 4,
+   "total": 70,
+   "iso": "🌭",
+   "img": "emoji/1f32d.svg",
+   "nome": "Hot dog",
+   "audio": "v005/en/pais-hot-dog.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 736
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 5,
+   "total": 70,
+   "iso": "🍎",
+   "img": "emoji/1f34e.svg",
+   "nome": "Apple",
+   "audio": "v005/en/pais-apple.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 870
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 6,
+   "total": 70,
+   "iso": "🍌",
+   "img": "emoji/1f34c.svg",
+   "nome": "Banana",
+   "audio": "v005/en/pais-banana.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 990
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 7,
+   "total": 70,
+   "iso": "🍇",
+   "img": "emoji/1f347.svg",
+   "nome": "Grapes",
+   "audio": "v005/en/pais-grapes.mp3",
+   "reacao": "v005/en/reacao-1.mp3",
+   "pre": 64,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 198,
+   "from": 1124
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 8,
+   "total": 70,
+   "iso": "🍓",
+   "img": "emoji/1f353.svg",
+   "nome": "Strawberry",
+   "audio": "v005/en/pais-strawberry.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 1322
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 9,
+   "total": 70,
+   "iso": "🍉",
+   "img": "emoji/1f349.svg",
+   "nome": "Watermelon",
+   "audio": "v005/en/pais-watermelon.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 1456
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 10,
+   "total": 70,
+   "iso": "🍊",
+   "img": "emoji/1f34a.svg",
+   "nome": "Orange",
+   "audio": "v005/en/pais-orange.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 1590
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 11,
+   "total": 70,
+   "iso": "🍋",
+   "img": "emoji/1f34b.svg",
+   "nome": "Lemon",
+   "audio": "v005/en/pais-lemon.mp3",
+   "reacao": "v005/en/reacao-2.mp3",
+   "pre": 52,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 186,
+   "from": 1724
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 12,
+   "total": 70,
+   "iso": "🍍",
+   "img": "emoji/1f34d.svg",
+   "nome": "Pineapple",
+   "audio": "v005/en/pais-pineapple.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 1910
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 13,
+   "total": 70,
+   "iso": "🥕",
+   "img": "emoji/1f955.svg",
+   "nome": "Carrot",
+   "audio": "v005/en/pais-carrot.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 2044
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 14,
+   "total": 70,
+   "iso": "🌽",
+   "img": "emoji/1f33d.svg",
+   "nome": "Corn",
+   "audio": "v005/en/pais-corn.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 2178
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 15,
+   "total": 70,
+   "iso": "🍞",
+   "img": "emoji/1f35e.svg",
+   "nome": "Bread",
+   "audio": "v005/en/pais-bread.mp3",
+   "reacao": "v005/en/reacao-3.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 171,
+   "from": 2298
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 16,
+   "total": 70,
+   "iso": "🧀",
+   "img": "emoji/1f9c0.svg",
+   "nome": "Cheese",
+   "audio": "v005/en/pais-cheese.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 2469
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 17,
+   "total": 70,
+   "iso": "🥚",
+   "img": "emoji/1f95a.svg",
+   "nome": "Egg",
+   "audio": "v005/en/pais-egg.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 2603
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 18,
+   "total": 70,
+   "iso": "🍫",
+   "img": "emoji/1f36b.svg",
+   "nome": "Chocolate",
+   "audio": "v005/en/pais-chocolate.mp3",
+   "reacao": "v005/en/reacao-ultimo.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 2723
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "audio": "v005/en/nivel-medio.mp3",
+   "dur": 88,
+   "from": 2908
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 19,
+   "total": 70,
+   "iso": "🍦",
+   "img": "emoji/1f366.svg",
+   "nome": "Ice cream",
+   "audio": "v005/en/pais-ice-cream.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 2996
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 20,
+   "total": 70,
+   "iso": "🍩",
+   "img": "emoji/1f369.svg",
+   "nome": "Donut",
+   "audio": "v005/en/pais-donut.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 3130
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 21,
+   "total": 70,
+   "iso": "🍪",
+   "img": "emoji/1f36a.svg",
+   "nome": "Cookie",
+   "audio": "v005/en/pais-cookie.mp3",
+   "reacao": "v005/en/reacao-4.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 3264
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 22,
+   "total": 70,
+   "iso": "🎂",
+   "img": "emoji/1f382.svg",
+   "nome": "Cake",
+   "audio": "v005/en/pais-cake.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 3449
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 23,
+   "total": 70,
+   "iso": "🍿",
+   "img": "emoji/1f37f.svg",
+   "nome": "Popcorn",
+   "audio": "v005/en/pais-popcorn.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 3583
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 24,
+   "total": 70,
+   "iso": "🥐",
+   "img": "emoji/1f950.svg",
+   "nome": "Croissant",
+   "audio": "v005/en/pais-croissant.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 3717
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 25,
+   "total": 70,
+   "iso": "🥞",
+   "img": "emoji/1f95e.svg",
+   "nome": "Pancakes",
+   "audio": "v005/en/pais-pancakes.mp3",
+   "reacao": "v005/en/reacao-5.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 3851
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 26,
+   "total": 70,
+   "iso": "🍝",
+   "img": "emoji/1f35d.svg",
+   "nome": "Spaghetti",
+   "audio": "v005/en/pais-spaghetti.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 4036
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 27,
+   "total": 70,
+   "iso": "🍣",
+   "img": "emoji/1f363.svg",
+   "nome": "Sushi",
+   "audio": "v005/en/pais-sushi.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 4170
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 28,
+   "total": 70,
+   "iso": "🌮",
+   "img": "emoji/1f32e.svg",
+   "nome": "Taco",
+   "audio": "v005/en/pais-taco.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 4304
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 29,
+   "total": 70,
+   "iso": "🥗",
+   "img": "emoji/1f957.svg",
+   "nome": "Salad",
+   "audio": "v005/en/pais-salad.mp3",
+   "reacao": "v005/en/reacao-6.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 4438
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 30,
+   "total": 70,
+   "iso": "🥥",
+   "img": "emoji/1f965.svg",
+   "nome": "Coconut",
+   "audio": "v005/en/pais-coconut.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 4623
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 31,
+   "total": 70,
+   "iso": "🥝",
+   "img": "emoji/1f95d.svg",
+   "nome": "Kiwi",
+   "audio": "v005/en/pais-kiwi.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 4757
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 32,
+   "total": 70,
+   "iso": "🍑",
+   "img": "emoji/1f351.svg",
+   "nome": "Peach",
+   "audio": "v005/en/pais-peach.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 4877
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 33,
+   "total": 70,
+   "iso": "🍒",
+   "img": "emoji/1f352.svg",
+   "nome": "Cherries",
+   "audio": "v005/en/pais-cherries.mp3",
+   "reacao": "v005/en/reacao-7.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 5011
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 34,
+   "total": 70,
+   "iso": "🍐",
+   "img": "emoji/1f350.svg",
+   "nome": "Pear",
+   "audio": "v005/en/pais-pear.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 5196
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 35,
+   "total": 70,
+   "iso": "🥑",
+   "img": "emoji/1f951.svg",
+   "nome": "Avocado",
+   "audio": "v005/en/pais-avocado.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 5316
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 36,
+   "total": 70,
+   "iso": "🍅",
+   "img": "emoji/1f345.svg",
+   "nome": "Tomato",
+   "audio": "v005/en/pais-tomato.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 5450
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 37,
+   "total": 70,
+   "iso": "🥔",
+   "img": "emoji/1f954.svg",
+   "nome": "Potato",
+   "audio": "v005/en/pais-potato.mp3",
+   "reacao": "v005/en/reacao-0.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 5584
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 38,
+   "total": 70,
+   "iso": "🥦",
+   "img": "emoji/1f966.svg",
+   "nome": "Broccoli",
+   "audio": "v005/en/pais-broccoli.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 5769
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 39,
+   "total": 70,
+   "iso": "🧅",
+   "img": "emoji/1f9c5.svg",
+   "nome": "Onion",
+   "audio": "v005/en/pais-onion.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 5903
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 40,
+   "total": 70,
+   "iso": "🍄",
+   "img": "emoji/1f344.svg",
+   "nome": "Mushroom",
+   "audio": "v005/en/pais-mushroom.mp3",
+   "reacao": "v005/en/reacao-ultimo.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 6037
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "audio": "v005/en/nivel-dificil.mp3",
+   "dur": 165,
+   "from": 6222
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 41,
+   "total": 70,
+   "iso": "🥒",
+   "img": "emoji/1f952.svg",
+   "nome": "Cucumber",
+   "audio": "v005/en/pais-cucumber.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 6387
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 42,
+   "total": 70,
+   "iso": "🌶️",
+   "img": "emoji/1f336.svg",
+   "nome": "Hot pepper",
+   "audio": "v005/en/pais-hot-pepper.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 6545
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 43,
+   "total": 70,
+   "iso": "🫑",
+   "img": "emoji/1fad1.svg",
+   "nome": "Bell pepper",
+   "audio": "v005/en/pais-bell-pepper.mp3",
+   "reacao": "v005/en/reacao-1.mp3",
+   "pre": 64,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 222,
+   "from": 6703
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 44,
+   "total": 70,
+   "iso": "🧄",
+   "img": "emoji/1f9c4.svg",
+   "nome": "Garlic",
+   "audio": "v005/en/pais-garlic.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 6925
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 45,
+   "total": 70,
+   "iso": "🥜",
+   "img": "emoji/1f95c.svg",
+   "nome": "Peanuts",
+   "audio": "v005/en/pais-peanuts.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 7083
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 46,
+   "total": 70,
+   "iso": "🌰",
+   "img": "emoji/1f330.svg",
+   "nome": "Chestnut",
+   "audio": "v005/en/pais-chestnut.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 7241
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 47,
+   "total": 70,
+   "iso": "🥨",
+   "img": "emoji/1f968.svg",
+   "nome": "Pretzel",
+   "audio": "v005/en/pais-pretzel.mp3",
+   "reacao": "v005/en/reacao-2.mp3",
+   "pre": 52,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 210,
+   "from": 7399
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 48,
+   "total": 70,
+   "iso": "🥯",
+   "img": "emoji/1f96f.svg",
+   "nome": "Bagel",
+   "audio": "v005/en/pais-bagel.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 144,
+   "from": 7609
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 49,
+   "total": 70,
+   "iso": "🧇",
+   "img": "emoji/1f9c7.svg",
+   "nome": "Waffle",
+   "audio": "v005/en/pais-waffle.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 7753
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 50,
+   "total": 70,
+   "iso": "🥓",
+   "img": "emoji/1f953.svg",
+   "nome": "Bacon",
+   "audio": "v005/en/pais-bacon.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 7911
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 51,
+   "total": 70,
+   "iso": "🍗",
+   "img": "emoji/1f357.svg",
+   "nome": "Chicken leg",
+   "audio": "v005/en/pais-chicken-leg.mp3",
+   "reacao": "v005/en/reacao-3.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 8069
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 52,
+   "total": 70,
+   "iso": "🥩",
+   "img": "emoji/1f969.svg",
+   "nome": "Steak",
+   "audio": "v005/en/pais-steak.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 8278
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 53,
+   "total": 70,
+   "iso": "🧁",
+   "img": "emoji/1f9c1.svg",
+   "nome": "Cupcake",
+   "audio": "v005/en/pais-cupcake.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 8436
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 54,
+   "total": 70,
+   "iso": "🥧",
+   "img": "emoji/1f967.svg",
+   "nome": "Pie",
+   "audio": "v005/en/pais-pie.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 144,
+   "from": 8594
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 55,
+   "total": 70,
+   "iso": "🍮",
+   "img": "emoji/1f36e.svg",
+   "nome": "Pudding",
+   "audio": "v005/en/pais-pudding.mp3",
+   "reacao": "v005/en/reacao-4.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 195,
+   "from": 8738
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 56,
+   "total": 70,
+   "iso": "🍭",
+   "img": "emoji/1f36d.svg",
+   "nome": "Lollipop",
+   "audio": "v005/en/pais-lollipop.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 8933
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 57,
+   "total": 70,
+   "iso": "🍬",
+   "img": "emoji/1f36c.svg",
+   "nome": "Candy",
+   "audio": "v005/en/pais-candy.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 9091
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 58,
+   "total": 70,
+   "iso": "🍯",
+   "img": "emoji/1f36f.svg",
+   "nome": "Honey",
+   "audio": "v005/en/pais-honey.mp3",
+   "reacao": "v005/en/reacao-ultimo.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 195,
+   "from": 9249
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "audio": "v005/en/nivel-impossivel.mp3",
+   "dur": 103,
+   "from": 9444
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 59,
+   "total": 70,
+   "iso": "🫐",
+   "img": "emoji/1fad0.svg",
+   "nome": "Blueberries",
+   "audio": "v005/en/pais-blueberries.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 144,
+   "from": 9547
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 60,
+   "total": 70,
+   "iso": "🥭",
+   "img": "emoji/1f96d.svg",
+   "nome": "Mango",
+   "audio": "v005/en/pais-mango.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 9691
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 61,
+   "total": 70,
+   "iso": "🫒",
+   "img": "emoji/1fad2.svg",
+   "nome": "Olive",
+   "audio": "v005/en/pais-olive.mp3",
+   "reacao": "v005/en/reacao-5.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 9849
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 62,
+   "total": 70,
+   "iso": "🍆",
+   "img": "emoji/1f346.svg",
+   "nome": "Eggplant",
+   "audio": "v005/en/pais-eggplant.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 10058
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 63,
+   "total": 70,
+   "iso": "🫛",
+   "img": "emoji/1fadb.svg",
+   "nome": "Peas",
+   "audio": "v005/en/pais-peas.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 10216
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 64,
+   "total": 70,
+   "iso": "🥟",
+   "img": "emoji/1f95f.svg",
+   "nome": "Dumpling",
+   "audio": "v005/en/pais-dumpling.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 10374
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 65,
+   "total": 70,
+   "iso": "🥙",
+   "img": "emoji/1f959.svg",
+   "nome": "Kebab",
+   "audio": "v005/en/pais-kebab.mp3",
+   "reacao": "v005/en/reacao-6.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 10532
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 66,
+   "total": 70,
+   "iso": "🧆",
+   "img": "emoji/1f9c6.svg",
+   "nome": "Falafel",
+   "audio": "v005/en/pais-falafel.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 10741
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 67,
+   "total": 70,
+   "iso": "🥘",
+   "img": "emoji/1f958.svg",
+   "nome": "Paella",
+   "audio": "v005/en/pais-paella.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 10899
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 68,
+   "total": 70,
+   "iso": "🫔",
+   "img": "emoji/1fad4.svg",
+   "nome": "Tamale",
+   "audio": "v005/en/pais-tamale.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 11057
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 69,
+   "total": 70,
+   "iso": "🍙",
+   "img": "emoji/1f359.svg",
+   "nome": "Onigiri",
+   "audio": "v005/en/pais-onigiri.mp3",
+   "reacao": "v005/en/reacao-7.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 11215
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 70,
+   "total": 70,
+   "iso": "🥠",
+   "img": "emoji/1f960.svg",
+   "nome": "Fortune cookie",
+   "audio": "v005/en/pais-fortune-cookie.mp3",
+   "reacao": "v005/en/reacao-ultimo-final.mp3",
+   "pre": 58,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 216,
+   "from": 11424
+  },
+  {
+   "tipo": "outro",
+   "audio": "v005/en/outro.mp3",
+   "dur": 479,
+   "from": 11640
+  }
+ ]
+}

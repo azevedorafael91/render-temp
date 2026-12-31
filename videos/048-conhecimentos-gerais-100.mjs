@@ -1,0 +1,200 @@
+// 048 — CONHECIMENTOS GERAIS, 100 PERGUNTAS (motor "semvogais" com alternativas A/B/C). Só PT. Longo de QUARTA 20/01/2027 18h.
+// Pesquisa: pesquisa/analises/2026-12-27-concorrentes-conhecimentos-gerais-100.md.
+// Molde dos concorrentes mais vistos (Guessr, Quiz Madness, Quiz da Geral): pergunta no topo, imagem à esquerda, 3 alternativas à direita,
+// barra de tempo, a certa fica verde, cor de fundo por bloco e número da pergunta no canto. Nós acrescentamos a curiosidade depois de cada resposta.
+//  - aberturaDireta: a pergunta 1 (a mesma da miniatura A) já está na tela no quadro 0;
+//  - testa o experimento "multipla-escolha" (alternativas A/B/C retêm mais que resposta aberta).
+// Q(emoji, pergunta, [certa, errada, errada], curiosidade, { f: emoji da resposta, fala: como a voz diz a resposta })
+// A posição da certa é sorteada por uma sequência fixa (sem repetir a mesma letra 3 vezes seguidas).
+const POS = [1, 0, 2, 1, 2, 0, 2, 1, 0, 0, 2, 1, 0, 2, 1, 1, 0, 2, 0, 1, 2, 2, 0, 1, 2, 0, 1, 0, 2, 1];
+let k = 0;
+const Q = (e, q, [certa, x, y], cur, o = {}) => {
+  const c = POS[k++ % POS.length], alt = [x, y];
+  alt.splice(c, 0, certa);
+  return { e, ...(o.f ? { f: o.f } : {}), q: { pt: q }, alt, c, pt: [certa, cur, undefined, o.fala ? `${o.fala}! ${cur}` : undefined] };
+};
+
+export default {
+  id: "048", formato: "semvogais", fps: 24, musica: "treasure-hunt.mp3", idiomas: ["pt"], contaShort: 3,
+  vozes: { pt: "pt-BR-AntonioNeural" },
+  emojiIntro: "🧠",
+  cor: ["#0a4fb0", "#35b0ff"],
+  conta: [3, 3, 3, 3, 3, 3, 4, 4, 4, 5],
+  aberturaDireta: true,
+  escada: true,
+  rotuloN: "PERGUNTA",
+  visual: "cheio",
+  cabeca: ["CONHECIMENTOS", "GERAIS"],
+  textos: {
+    pt: {
+      titulo: ["CONHECIMENTOS", "GERAIS"],
+      intro: "Cem perguntas de conhecimentos gerais, do fácil ao impossível. Quase ninguém passa de oitenta. Conte seus pontos!",
+      cedo: "Vinte perguntas! Se você está indo bem, se inscreve no canal e ativa o sininho: toda semana tem desafio novo. Agora fica mais difícil!",
+      blocos: ["Iniciante", "Fácil", "Médio", "Esperto", "Difícil", "Craque", "Expert", "Mestre", "Gênio", "Impossível"],
+      ganchos: [
+        "",
+        "Dez de dez até aqui? Vamos ver agora.",
+        "A partir daqui muita gente começa a errar.",
+        "Tem pegadinha neste bloco. Atenção!",
+        "Aqui começam as perguntas que derrubam muita gente.",
+        "Metade já foi. Quem acerta sete deste bloco está acima da média.",
+        "Agora você ganha um segundo a mais para pensar. Vai precisar.",
+        "Pergunta oitenta chegando. Aqui a maioria desiste.",
+        "Faltam vinte. Aqui só gênio pontua.",
+      ],
+      final: "Rodada final! As dez perguntas mais difíceis, com cinco segundos para pensar. Quem acerta três já é gênio.",
+      outro: "E aí, quantos pontos você fez? Menos de cinquenta: bom começo. De cinquenta a oitenta: mandou bem. Mais de oitenta: você é gênio. Comenta o seu placar e assista o próximo desafio que está na tela!",
+    },
+  },
+  blocos: [
+    [ // 1 Iniciante
+      Q("🐳", "A baleia é um…", ["Mamífero", "Peixe", "Réptil"], "Ela respira ar pelos pulmões e amamenta os filhotes."),
+      Q("🇧🇷", "Qual é a capital do Brasil?", ["Brasília", "Rio de Janeiro", "São Paulo"], "Brasília foi inaugurada em 1960."),
+      Q("🕷️", "Quantas patas tem uma aranha?", ["8", "6", "10"], "Por isso ela não é inseto: insetos têm 6 patas."),
+      Q("🌈", "Quantas cores tem o arco-íris?", ["7", "5", "9"], "Vermelho, laranja, amarelo, verde, azul, anil e violeta."),
+      Q("🔭", "Qual é o maior planeta do Sistema Solar?", ["Júpiter", "Saturno", "Terra"], "Caberiam mais de 1.300 Terras dentro de Júpiter."),
+      Q("🍯", "Qual inseto produz o mel?", ["Abelha", "Formiga", "Borboleta"], "Uma abelha faz menos de uma colher de chá de mel na vida.", { f: "🐝" }),
+      Q("📅", "Quantos dias tem um ano bissexto?", ["366", "365", "364"], "O dia a mais é 29 de fevereiro."),
+      Q("🧊", "A que temperatura a água congela?", ["0 °C", "10 °C", "100 °C"], "E ela ferve a 100 graus, ao nível do mar.", { fala: "Zero grau Celsius" }),
+      Q("🎨", "Azul com amarelo dá que cor?", ["Verde", "Roxo", "Laranja"], "E azul com vermelho dá roxo."),
+      Q("📏", "Qual é o animal mais alto do mundo?", ["Girafa", "Elefante", "Camelo"], "Uma girafa pode passar de 5 metros de altura.", { f: "🦒" }),
+    ],
+    [ // 2 Fácil
+      Q("🗼", "Em que cidade fica a Torre Eiffel?", ["Paris", "Londres", "Roma"], "Ela é de 1889 e tem cerca de 330 metros."),
+      Q("🌊", "Qual é o maior oceano do mundo?", ["Pacífico", "Atlântico", "Índico"], "Ele cobre quase um terço da superfície da Terra."),
+      Q("⚽", "Quantos jogadores um time de futebol tem em campo?", ["11", "10", "12"], "Já contando o goleiro."),
+      Q("📐", "Quantos lados tem um hexágono?", ["6", "5", "8"], "Os favos de mel das abelhas têm esse formato."),
+      Q("🔴", "Qual planeta é chamado de planeta vermelho?", ["Marte", "Vênus", "Júpiter"], "A cor vem da ferrugem que cobre o solo."),
+      Q("🇯🇵", "Qual é a capital do Japão?", ["Tóquio", "Pequim", "Seul"], "A região de Tóquio é a mais populosa do mundo."),
+      Q("🐦", "Qual destas aves não voa?", ["Pinguim", "Gaivota", "Coruja"], "Mas nada muito bem: as asas viram nadadeiras.", { f: "🐧" }),
+      Q("🎸", "Quantas cordas tem um violão comum?", ["6", "4", "5"], "Já o baixo costuma ter 4."),
+      Q("🌳", "Qual gás as plantas absorvem do ar?", ["Gás carbônico", "Oxigênio", "Hélio"], "Na fotossíntese, elas devolvem oxigênio."),
+      Q("🧮", "Quanto é 9 vezes 7?", ["63", "56", "72"], "Na tabuada do 9, os dois algarismos sempre somam 9."),
+    ],
+    [ // 3 Médio
+      Q("🗽", "Em que país fica a Estátua da Liberdade?", ["Estados Unidos", "França", "Inglaterra"], "Foi um presente da França, entregue em 1886."),
+      Q("🏔️", "Qual é a montanha mais alta do mundo?", ["Everest", "Kilimanjaro", "Aconcágua"], "Tem 8.849 metros e fica entre o Nepal e a China."),
+      Q("🖼️", "Quem pintou a Mona Lisa?", ["Leonardo da Vinci", "Michelangelo", "Van Gogh"], "O quadro fica no Museu do Louvre, em Paris."),
+      Q("🏁", "Qual é o animal terrestre mais rápido?", ["Guepardo", "Leão", "Cavalo"], "Ele passa de 100 quilômetros por hora em corridas curtas.", { f: "🐆" }),
+      Q("🦴", "Quantos ossos tem o corpo de um adulto?", ["206", "186", "306"], "Um bebê nasce com cerca de 300, que vão se juntando."),
+      Q("🇦🇺", "Qual é a capital da Austrália?", ["Camberra", "Sydney", "Melbourne"], "Muita gente erra: Sydney é só a maior cidade."),
+      Q("☀️", "Qual é o planeta mais perto do Sol?", ["Mercúrio", "Vênus", "Marte"], "Mesmo assim, o mais quente é Vênus."),
+      Q("📖", "Quem escreveu Dom Casmurro?", ["Machado de Assis", "José de Alencar", "Jorge Amado"], "O livro é de 1899 e a dúvida continua: Capitu traiu?"),
+      Q("🏅", "De quantos em quantos anos acontecem as Olimpíadas?", ["4 anos", "2 anos", "5 anos"], "As de verão e as de inverno se alternam a cada 2 anos."),
+      Q("🗺️", "Qual é o maior país do mundo?", ["Rússia", "Canadá", "China"], "A Rússia tem 11 fusos horários.", { f: "🇷🇺" }),
+    ],
+    [ // 4 Esperto
+      Q("⛵", "Em que ano os portugueses chegaram ao Brasil?", ["1500", "1492", "1822"], "A frota de Cabral chegou em 22 de abril."),
+      Q("💎", "Qual é o material natural mais duro?", ["Diamante", "Ouro", "Ferro"], "Ele é feito de carbono, o mesmo elemento do grafite."),
+      Q("🌍", "Qual é o maior animal terrestre?", ["Elefante", "Rinoceronte", "Hipopótamo"], "Um elefante africano pode pesar mais de 6 toneladas.", { f: "🐘" }),
+      Q("🎼", "Quantas notas musicais existem?", ["7", "5", "8"], "Dó, ré, mi, fá, sol, lá e si."),
+      Q("🏜️", "Em que país ficam as pirâmides de Gizé?", ["Egito", "México", "Índia"], "A maior delas tem mais de 4.500 anos.", { f: "🇪🇬" }),
+      Q("🧪", "Qual é a fórmula da água?", ["H2O", "CO2", "O2"], "Dois átomos de hidrogênio e um de oxigênio.", { fala: "Agá dois ó" }),
+      Q("🌎", "Qual é o maior país da América do Sul?", ["Brasil", "Argentina", "Colômbia"], "O Brasil ocupa quase metade do continente.", { f: "🇧🇷" }),
+      Q("🕰️", "Quantos segundos tem uma hora?", ["3.600", "360", "6.000"], "São 60 minutos de 60 segundos."),
+      Q("🎭", "Quem escreveu Romeu e Julieta?", ["Shakespeare", "Charles Dickens", "Victor Hugo"], "A história se passa em Verona, na Itália."),
+      Q("🧍", "Qual é o maior órgão do corpo humano?", ["Pele", "Fígado", "Pulmão"], "A pele de um adulto tem cerca de 2 metros quadrados."),
+    ],
+    [ // 5 Difícil
+      Q("🏞️", "Qual é o rio com mais água do mundo?", ["Amazonas", "Nilo", "Mississipi"], "Ele leva cerca de um quinto da água doce que chega ao mar."),
+      Q("🚀", "Quem foi o primeiro homem a pisar na Lua?", ["Neil Armstrong", "Yuri Gagarin", "Buzz Aldrin"], "Foi em 20 de julho de 1969, na missão Apollo 11."),
+      Q("🇨🇦", "Qual é a capital do Canadá?", ["Ottawa", "Toronto", "Vancouver"], "Toronto é a maior cidade, mas a capital é Ottawa."),
+      Q("🌡️", "Qual metal é líquido em temperatura ambiente?", ["Mercúrio", "Chumbo", "Prata"], "Por isso ele era usado nos termômetros antigos."),
+      Q("🗣️", "Qual é a língua com mais falantes nativos?", ["Mandarim", "Inglês", "Espanhol"], "O inglês só passa na frente contando quem aprendeu depois."),
+      Q("🏛️", "Em que cidade fica o Coliseu?", ["Roma", "Atenas", "Istambul"], "Foi inaugurado no ano 80 e cabiam 50 mil pessoas."),
+      Q("🦈", "O tubarão é um…", ["Peixe", "Mamífero", "Réptil"], "E o esqueleto dele é de cartilagem, não de osso."),
+      Q("🎹", "Quantas teclas tem um piano comum?", ["88", "76", "100"], "São 52 brancas e 36 pretas."),
+      Q("🐪", "Qual é o maior deserto quente do mundo?", ["Saara", "Atacama", "Kalahari"], "O Saara é maior que o Brasil inteiro."),
+      Q("🧠", "Quem criou a teoria da relatividade?", ["Albert Einstein", "Isaac Newton", "Galileu Galilei"], "Ele ganhou o Nobel de Física em 1921."),
+    ],
+    [ // 6 Craque
+      Q("🇧🇷", "Quantos estados tem o Brasil?", ["26", "27", "25"], "São 26 estados e mais o Distrito Federal."),
+      Q("⚗️", "Qual elemento químico tem o símbolo O?", ["Oxigênio", "Ouro", "Ósmio"], "O símbolo do ouro é A U, do latim aurum."),
+      Q("🏝️", "Qual é a maior ilha do mundo?", ["Groenlândia", "Madagascar", "Islândia"], "A Austrália é maior, mas conta como continente."),
+      Q("👢", "Qual país tem o formato de uma bota?", ["Itália", "Grécia", "Portugal"], "E a ilha da Sicília parece a bola sendo chutada.", { f: "🇮🇹" }),
+      Q("🐙", "Quantos corações tem um polvo?", ["3", "1", "2"], "E o sangue dele é azul."),
+      Q("🌋", "Qual é a camada de fora da Terra?", ["Crosta", "Manto", "Núcleo"], "É a mais fina: sob os oceanos, tem uns 7 quilômetros."),
+      Q("✍️", "Quantas letras tem o nosso alfabeto?", ["26", "23", "24"], "K, W e Y voltaram oficialmente em 2009."),
+      Q("🕌", "Em que país fica o Taj Mahal?", ["Índia", "Paquistão", "Egito"], "Um imperador mandou construir em memória da esposa.", { f: "🇮🇳" }),
+      Q("🏃", "Quantos quilômetros tem uma maratona?", ["42", "21", "50"], "Para ser exato, 42 quilômetros e 195 metros."),
+      Q("❄️", "Qual é o continente mais frio?", ["Antártida", "Ártico", "Ásia"], "Pegadinha: o Ártico não é continente, é um oceano com gelo."),
+    ],
+    [ // 7 Expert
+      Q("📜", "Quem proclamou a Independência do Brasil?", ["Dom Pedro I", "Dom Pedro II", "Tiradentes"], "Foi em 7 de setembro de 1822, às margens do Ipiranga.", { fala: "Dom Pedro Primeiro" }),
+      Q("🔬", "Qual é a menor unidade de um ser vivo?", ["Célula", "Átomo", "Tecido"], "O corpo humano tem dezenas de trilhões delas."),
+      Q("🔍", "Qual é o menor país do mundo?", ["Vaticano", "Mônaco", "Malta"], "Fica dentro de Roma e tem menos de meio quilômetro quadrado.", { f: "🇻🇦" }),
+      Q("🦅", "Qual é a ave mais rápida do mundo?", ["Falcão-peregrino", "Águia", "Andorinha"], "Em mergulho, ele passa de 300 quilômetros por hora."),
+      Q("🌌", "Quem pintou A Noite Estrelada?", ["Van Gogh", "Picasso", "Monet"], "Ele vendeu pouquíssimos quadros enquanto estava vivo."),
+      Q("🪐", "Quantos planetas tem o Sistema Solar?", ["8", "9", "7"], "Plutão saiu da lista em 2006 e virou planeta anão."),
+      Q("👥", "Qual é o país com mais habitantes?", ["Índia", "China", "Estados Unidos"], "A Índia passou a China em 2023.", { f: "🇮🇳" }),
+      Q("🏆", "Qual seleção masculina tem mais Copas do Mundo?", ["Brasil", "Alemanha", "Itália"], "São 5 títulos, o último em 2002.", { f: "🇧🇷" }),
+      Q("🌬️", "Qual gás existe em maior quantidade no ar?", ["Nitrogênio", "Oxigênio", "Gás carbônico"], "O nitrogênio é 78% do ar. O oxigênio, 21%."),
+      Q("💴", "Qual é a moeda do Japão?", ["Iene", "Yuan", "Won"], "O yuan é da China e o won, da Coreia do Sul."),
+    ],
+    [ // 8 Mestre
+      Q("🇹🇷", "Qual é a capital da Turquia?", ["Ancara", "Istambul", "Esmirna"], "Istambul é a maior cidade, mas a capital é Ancara desde 1923."),
+      Q("🦴", "Qual é o osso mais longo do corpo humano?", ["Fêmur", "Tíbia", "Úmero"], "Ele fica na coxa."),
+      Q("🧱", "Em que ano caiu o Muro de Berlim?", ["1989", "1979", "1991"], "A Alemanha voltou a ser um só país no ano seguinte."),
+      Q("🐾", "Qual é o maior felino do mundo?", ["Tigre", "Leão", "Onça-pintada"], "Um tigre siberiano pode chegar a 300 quilos.", { f: "🐯" }),
+      Q("🥧", "Quanto vale o número pi, arredondado?", ["3,14", "3,41", "2,14"], "O pi tem infinitas casas depois da vírgula.", { fala: "Três vírgula quatorze" }),
+      Q("🗺️", "Qual é o maior estado do Brasil?", ["Amazonas", "Pará", "Mato Grosso"], "É maior que França, Espanha e Alemanha juntas."),
+      Q("🎼", "Quem compôs a Nona Sinfonia, da Ode à Alegria?", ["Beethoven", "Mozart", "Bach"], "Ele já estava quase surdo quando escreveu a música."),
+      Q("☀️", "Quanto tempo a luz do Sol leva até a Terra?", ["8 minutos", "8 segundos", "8 horas"], "São cerca de 150 milhões de quilômetros de viagem."),
+      Q("🇨🇭", "Qual é a capital da Suíça?", ["Berna", "Zurique", "Genebra"], "Zurique é a maior cidade, mas o governo fica em Berna."),
+      Q("⚖️", "Qual é o maior animal que já existiu?", ["Baleia-azul", "Dinossauro", "Mamute"], "Ela pode passar de 30 metros e de 150 toneladas.", { f: "🐋" }),
+    ],
+    [ // 9 Gênio
+      Q("🎖️", "Quem foi o primeiro presidente do Brasil?", ["Deodoro da Fonseca", "Getúlio Vargas", "Floriano Peixoto"], "Ele proclamou a República em 15 de novembro de 1889."),
+      Q("⚛️", "Qual é o elemento mais comum do universo?", ["Hidrogênio", "Oxigênio", "Hélio"], "Ele é o combustível das estrelas, como o Sol."),
+      Q("🗻", "Qual é o ponto mais alto do Brasil?", ["Pico da Neblina", "Pico da Bandeira", "Monte Roraima"], "Tem 2.995 metros e fica no Amazonas."),
+      Q("📚", "Quem escreveu Dom Quixote?", ["Miguel de Cervantes", "Dante Alighieri", "Luís de Camões"], "O livro é de 1605 e é um dos mais vendidos da história."),
+      Q("🌏", "Qual é o maior lago do mundo?", ["Mar Cáspio", "Lago Superior", "Lago Vitória"], "Apesar do nome, o Mar Cáspio é um lago de água salgada."),
+      Q("🇳🇿", "Qual é a capital da Nova Zelândia?", ["Wellington", "Auckland", "Sydney"], "Auckland é a maior cidade, mas a capital é Wellington."),
+      Q("🌙", "Qual é o único mamífero que voa de verdade?", ["Morcego", "Esquilo-voador", "Coruja"], "O esquilo-voador só plana de uma árvore para outra.", { f: "🦇" }),
+      Q("🧬", "Qual molécula guarda o código genético humano?", ["DNA", "ATP", "CO2"], "Esticado, o DNA de uma só célula teria uns 2 metros.", { fala: "Dê ene á" }),
+      Q("🕐", "Qual país tem mais fusos horários?", ["França", "Rússia", "Estados Unidos"], "Com os territórios pelo mundo, são 12. A Rússia tem 11.", { f: "🇫🇷" }),
+      Q("🎨", "Quem pintou o teto da Capela Sistina?", ["Michelangelo", "Leonardo da Vinci", "Rafael"], "Ele levou cerca de 4 anos, pintando em cima de andaimes."),
+    ],
+    [ // 10 Rodada final: Impossível
+      Q("🌊", "Qual é o ponto mais fundo dos oceanos?", ["Fossa das Marianas", "Fossa do Atacama", "Fossa de Java"], "Tem quase 11 mil metros: o Everest caberia inteiro lá dentro."),
+      Q("🇰🇿", "Qual é a capital do Cazaquistão?", ["Astana", "Almaty", "Tashkent"], "A cidade mudou de nome várias vezes e voltou a ser Astana em 2022."),
+      Q("🔢", "Qual é o único número primo par?", ["2", "0", "1"], "Todo outro número par pode ser dividido por 2."),
+      Q("⛏️", "Qual é o metal mais comum na crosta da Terra?", ["Alumínio", "Ferro", "Cobre"], "O ferro vem logo depois, em segundo lugar."),
+      Q("🏝️", "Qual país tem mais ilhas no mundo?", ["Suécia", "Indonésia", "Filipinas"], "São mais de 220 mil ilhas, a maioria sem ninguém morando.", { f: "🇸🇪" }),
+      Q("🥈", "Qual é o símbolo químico da prata?", ["Ag", "Pt", "Pr"], "Vem do latim argentum, a mesma origem do nome Argentina.", { fala: "A gê" }),
+      Q("🧭", "Qual é o rio mais longo da Europa?", ["Volga", "Danúbio", "Reno"], "Tem mais de 3.500 quilômetros e fica todo na Rússia."),
+      Q("🇫🇷", "Em que ano começou a Revolução Francesa?", ["1789", "1776", "1815"], "1776 é o ano da independência dos Estados Unidos."),
+      Q("🪐", "Em qual planeta o dia dura mais que o ano?", ["Vênus", "Mercúrio", "Netuno"], "Vênus leva 243 dias para girar e 225 para dar a volta no Sol."),
+      Q("🏔️", "Qual é a segunda montanha mais alta do mundo?", ["K2", "Lhotse", "Makalu"], "Tem 8.611 metros e fica entre o Paquistão e a China.", { fala: "K dois" }),
+    ],
+  ],
+  // Shorts: [bloco, início, quantidade, gancho/título]
+  shorts: [
+    [0, 0, 3, "VOCÊ ACERTA ESTAS 3 PERGUNTAS?"],
+    [2, 3, 3, "QUASE TODO MUNDO ERRA A ÚLTIMA!"],
+    [5, 2, 3, "SÓ GÊNIOS ACERTAM AS 3!"],
+    [8, 6, 3, "NÍVEL GÊNIO: VOCÊ PASSA?"],
+  ],
+  // Miniaturas: 3 MODELOS diferentes (A/B/C), todos tirados da pesquisa de concorrentes.
+  thumbs: {
+    pt: [
+      { modelo: "pergunta", faixa: ["A BALEIA", "É..."], nome: "", alts: ["PEIXE", "MAMÍFERO", "RÉPTIL"], emoji: "🐳", dica: "", selo: "", cor: ["#0b7a34", "#35d86a"] },
+      { modelo: "cem", faixa: ["CONHECIMENTOS", "GERAIS"], nome: "100", nome2: "PERGUNTAS", emoji: "🧠", bandeiras: ["🐳", "🪐", "🗼", "🇧🇷"], dica: "", selo: "", cor: ["#6d1fb8", "#b46cff"] },
+      { modelo: "placar", faixa: ["VOCÊ", "ACERTA?"], nome: "70", nome2: "DE 100", emoji: "🧠", dica: "", selo: "", cor: ["#0a3f9c", "#2fa8ff"] },
+    ],
+  },
+  metadados: {
+    pt: {
+      titulo: "🧠 99% ERRAM! Quiz de Conhecimentos Gerais | 100 Perguntas",
+      titulosAB: [
+        "🧠 99% ERRAM! Quiz de Conhecimentos Gerais | 100 Perguntas",
+        "🧠 Quiz de Conhecimentos Gerais | 100 Perguntas do Fácil ao Impossível",
+        "🧠 Você acerta 70 de 100? Quiz de Conhecimentos Gerais",
+      ],
+      abre: "🧠 São 100 perguntas de conhecimentos gerais com alternativas A, B e C, do fácil ao impossível: geografia, ciências, história, animais, artes e Brasil. Depois de cada resposta tem uma curiosidade. Conte seus pontos e diga nos comentários quantas você acertou!",
+      hashtags: "#quiz #conhecimentosgerais #perguntaserespostas #choquemental",
+      completos: "As 100 perguntas:",
+      tags: ["quiz de conhecimentos gerais", "conhecimentos gerais", "100 perguntas", "quiz", "perguntas e respostas", "quiz fácil médio difícil", "teste seus conhecimentos", "quiz de perguntas", "cultura geral", "quiz com alternativas", "choque mental"],
+    },
+  },
+};

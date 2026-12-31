@@ -1,0 +1,89 @@
+name: Renderizar vídeo
+# Pipeline do Choque Mental / MindBlow
+
+# Roda manualmente (aba Actions > Renderizar vídeo > Run workflow) ou pelo terminal:
+#   gh workflow run renderizar.yml -f video=002-quiz-conhecimentos-gerais
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Arquivo do vídeo em videos/ (sem .mjs), ex.: 002-quiz-conhecimentos-gerais"
+        required: true
+      pecas:
+        description: "O que renderizar"
+        type: choice
+        options: [tudo, so-shorts-e-thumbs, so-video-longo]
+        default: tudo
+      idioma:
+        description: "Idioma"
+        type: choice
+        options: [ambos, pt, en]
+        default: ambos
+
+jobs:
+  render:
+    permissions:
+      contents: write
+    # 4 máquinas em paralelo: PT longo, PT extras (thumb + shorts), EN longo, EN extras
+    strategy:
+      fail-fast: false
+      matrix:
+        lang: [pt, en]
+        alvo: [longo, extras]
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        if: ${{ (inputs.idioma == 'ambos' || inputs.idioma == matrix.lang) && (inputs.pecas == 'tudo' || (inputs.pecas == 'so-shorts-e-thumbs' && matrix.alvo == 'extras') || (inputs.pecas == 'so-video-longo' && matrix.alvo == 'longo')) }}
+
+      - uses: actions/setup-node@v4
+        if: ${{ (inputs.idioma == 'ambos' || inputs.idioma == matrix.lang) && (inputs.pecas == 'tudo' || (inputs.pecas == 'so-shorts-e-thumbs' && matrix.alvo == 'extras') || (inputs.pecas == 'so-video-longo' && matrix.alvo == 'longo')) }}
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependências
+        if: ${{ (inputs.idioma == 'ambos' || inputs.idioma == matrix.lang) && (inputs.pecas == 'tudo' || (inputs.pecas == 'so-shorts-e-thumbs' && matrix.alvo == 'extras') || (inputs.pecas == 'so-video-longo' && matrix.alvo == 'longo')) }}
+        run: npm ci
+
+      - name: Preparar (narração, bandeiras, efeitos, linha do tempo)
+        if: ${{ (inputs.idioma == 'ambos' || inputs.idioma == matrix.lang) && (inputs.pecas == 'tudo' || (inputs.pecas == 'so-shorts-e-thumbs' && matrix.alvo == 'extras') || (inputs.pecas == 'so-video-longo' && matrix.alvo == 'longo')) }}
+        run: |
+          FORMATO=$(node -e "import('./videos/${{ inputs.video }}.mjs').then(m => console.log(m.default.formato ?? ''))")
+          if [ "$FORMATO" = "naodiga" ] || [ "$FORMATO" = "detetive" ] || [ "$FORMATO" = "jogador" ] || [ "$FORMATO" = "natal" ] || [ "$FORMATO" = "bandeiras100" ] || [ "$FORMATO" = "semvogais" ] || [ "$FORMATO" = "acheemoji" ] || [ "$FORMATO" = "presente" ] || [ "$FORMATO" = "maisoumenos" ] || [ "$FORMATO" = "coloqueemordem" ] || [ "$FORMATO" = "fato" ] || [ "$FORMATO" = "alfabeto" ] || [ "$FORMATO" = "diga" ] || [ "$FORMATO" = "contorno" ] || [ "$FORMATO" = "testes" ] || [ "$FORMATO" = "musicas" ] || [ "$FORMATO" = "batida" ]; then if [ "$FORMATO" = "musicas" ]; then echo "musicas: dados e trechos já estão no repositório privado"; else node "scripts/preparar-$FORMATO.mjs" "${{ inputs.video }}"; fi; else node scripts/preparar.mjs "${{ inputs.video }}"; fi
+
+      - name: Renderizar
+        if: ${{ (inputs.idioma == 'ambos' || inputs.idioma == matrix.lang) && (inputs.pecas == 'tudo' || (inputs.pecas == 'so-shorts-e-thumbs' && matrix.alvo == 'extras') || (inputs.pecas == 'so-video-longo' && matrix.alvo == 'longo')) }}
+        env:
+          SAIDA: saida
+        run: |
+          # vídeo longo com centenas de áudios enche o disco na mixagem: libera ~25 GB de ferramentas que não usamos
+          if [ "${{ matrix.alvo }}" = "longo" ]; then sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true; fi
+          df -h / /tmp || true
+          ID=$(node -e "import('./videos/${{ inputs.video }}.mjs').then(m => console.log(m.default.id))")
+          FORMATO=$(node -e "import('./videos/${{ inputs.video }}.mjs').then(m => console.log(m.default.formato ?? ''))")
+          # formato novo: o próprio script gera metadados, shorts.json e legendas junto com o longo
+          if [ "$FORMATO" = "naodiga" ] || [ "$FORMATO" = "detetive" ] || [ "$FORMATO" = "jogador" ] || [ "$FORMATO" = "natal" ] || [ "$FORMATO" = "bandeiras100" ] || [ "$FORMATO" = "semvogais" ] || [ "$FORMATO" = "acheemoji" ] || [ "$FORMATO" = "presente" ] || [ "$FORMATO" = "maisoumenos" ] || [ "$FORMATO" = "coloqueemordem" ] || [ "$FORMATO" = "fato" ] || [ "$FORMATO" = "alfabeto" ] || [ "$FORMATO" = "diga" ] || [ "$FORMATO" = "contorno" ] || [ "$FORMATO" = "testes" ] || [ "$FORMATO" = "musicas" ] || [ "$FORMATO" = "batida" ]; then CONCORRENCIA=$(nproc) node "scripts/renderizar-$FORMATO.mjs" "${{ inputs.video }}" ${{ matrix.lang }} ${{ matrix.alvo }};
+          else CONCORRENCIA=$(nproc) node scripts/renderizar.mjs "$ID" ${{ matrix.lang }} ${{ matrix.alvo }}; fi
+
+      - name: Metadados (título, descrição, tags)
+        if: ${{ matrix.alvo == 'longo' && inputs.pecas != 'so-shorts-e-thumbs' && (inputs.idioma == 'ambos' || inputs.idioma == matrix.lang) }}
+        env:
+          SAIDA: saida
+        run: |
+          FORMATO=$(node -e "import('./videos/${{ inputs.video }}.mjs').then(m => console.log(m.default.formato ?? ''))")
+          if [ "$FORMATO" != "naodiga" ] && [ "$FORMATO" != "detetive" ] && [ "$FORMATO" != "jogador" ] && [ "$FORMATO" != "natal" ] && [ "$FORMATO" != "bandeiras100" ] && [ "$FORMATO" != "semvogais" ] && [ "$FORMATO" != "acheemoji" ] && [ "$FORMATO" != "presente" ] && [ "$FORMATO" != "maisoumenos" ] && [ "$FORMATO" != "coloqueemordem" ] && [ "$FORMATO" != "fato" ] && [ "$FORMATO" != "alfabeto" ] && [ "$FORMATO" != "diga" ] && [ "$FORMATO" != "contorno" ] && [ "$FORMATO" != "testes" ] && [ "$FORMATO" != "musicas" ] && [ "$FORMATO" != "batida" ]; then node scripts/metadados.mjs "${{ inputs.video }}"; fi
+
+      # Os arquivos vão para uma release (render-<vídeo>), e não para artefatos: o espaço grátis de artefatos (0,5 GB)
+      # enche rápido com vídeos e só é recalculado a cada 6–12 h. Release não conta nesse limite.
+      - name: Enviar para a release
+        if: ${{ (inputs.idioma == 'ambos' || inputs.idioma == matrix.lang) && (inputs.pecas == 'tudo' || (inputs.pecas == 'so-shorts-e-thumbs' && matrix.alvo == 'extras') || (inputs.pecas == 'so-video-longo' && matrix.alvo == 'longo')) }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="render-${{ inputs.video }}"
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Render ${{ inputs.video }}" --notes "Arquivos renderizados pelo GitHub Actions." --prerelease || true
+          mkdir -p envio
+          for f in saida/${{ matrix.lang }}/*; do cp "$f" "envio/${{ matrix.lang }}__$(basename "$f")"; done
+          ls -la envio
+          gh release upload "$TAG" envio/${{ matrix.lang }}__* --clobber

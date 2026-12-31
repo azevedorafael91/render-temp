@@ -1,0 +1,1832 @@
+{
+ "lang": "pt",
+ "fps": 24,
+ "leve": true,
+ "v2": true,
+ "musica": "matterhorn.mp3",
+ "vozes": [
+  [
+   0,
+   329
+  ],
+  [
+   359,
+   404
+  ],
+  [
+   511,
+   543
+  ],
+  [
+   655,
+   700
+  ],
+  [
+   713,
+   758
+  ],
+  [
+   864,
+   909
+  ],
+  [
+   1022,
+   1068
+  ],
+  [
+   1181,
+   1226
+  ],
+  [
+   1339,
+   1384
+  ],
+  [
+   1397,
+   1452
+  ],
+  [
+   1558,
+   1603
+  ],
+  [
+   1716,
+   1763
+  ],
+  [
+   1876,
+   1921
+  ],
+  [
+   2034,
+   2079
+  ],
+  [
+   2092,
+   2149
+  ],
+  [
+   2255,
+   2303
+  ],
+  [
+   2416,
+   2461
+  ],
+  [
+   2574,
+   2619
+  ],
+  [
+   2732,
+   2777
+  ],
+  [
+   2790,
+   2835
+  ],
+  [
+   2941,
+   2995
+  ],
+  [
+   3018,
+   3104
+  ],
+  [
+   3211,
+   3256
+  ],
+  [
+   3369,
+   3414
+  ],
+  [
+   3427,
+   3477
+  ],
+  [
+   3583,
+   3628
+  ],
+  [
+   3741,
+   3786
+  ],
+  [
+   3899,
+   3944
+  ],
+  [
+   4057,
+   4102
+  ],
+  [
+   4115,
+   4160
+  ],
+  [
+   4266,
+   4311
+  ],
+  [
+   4424,
+   4474
+  ],
+  [
+   4586,
+   4638
+  ],
+  [
+   4751,
+   4795
+  ],
+  [
+   4808,
+   4858
+  ],
+  [
+   4964,
+   5009
+  ],
+  [
+   5122,
+   5167
+  ],
+  [
+   5280,
+   5325
+  ],
+  [
+   5438,
+   5484
+  ],
+  [
+   5497,
+   5555
+  ],
+  [
+   5661,
+   5709
+  ],
+  [
+   5822,
+   5867
+  ],
+  [
+   5980,
+   6025
+  ],
+  [
+   6138,
+   6183
+  ],
+  [
+   6196,
+   6258
+  ],
+  [
+   6364,
+   6411
+  ],
+  [
+   6523,
+   6568
+  ],
+  [
+   6581,
+   6626
+  ],
+  [
+   6732,
+   6777
+  ],
+  [
+   6800,
+   6992
+  ],
+  [
+   7123,
+   7168
+  ],
+  [
+   7305,
+   7350
+  ],
+  [
+   7363,
+   7408
+  ],
+  [
+   7538,
+   7584
+  ],
+  [
+   7720,
+   7765
+  ],
+  [
+   7902,
+   7947
+  ],
+  [
+   8084,
+   8129
+  ],
+  [
+   8142,
+   8197
+  ],
+  [
+   8327,
+   8372
+  ],
+  [
+   8509,
+   8554
+  ],
+  [
+   8691,
+   8736
+  ],
+  [
+   8873,
+   8918
+  ],
+  [
+   8931,
+   8988
+  ],
+  [
+   9118,
+   9163
+  ],
+  [
+   9176,
+   9221
+  ],
+  [
+   9351,
+   9396
+  ],
+  [
+   9419,
+   9519
+  ],
+  [
+   9649,
+   9696
+  ],
+  [
+   9832,
+   9865
+  ],
+  [
+   9878,
+   9928
+  ],
+  [
+   10058,
+   10103
+  ],
+  [
+   10240,
+   10285
+  ],
+  [
+   10422,
+   10467
+  ],
+  [
+   10604,
+   10649
+  ],
+  [
+   10662,
+   10707
+  ],
+  [
+   10837,
+   10882
+  ],
+  [
+   11019,
+   11064
+  ],
+  [
+   11201,
+   11246
+  ],
+  [
+   11383,
+   11428
+  ],
+  [
+   11441,
+   11491
+  ],
+  [
+   11621,
+   11676
+  ],
+  [
+   11689,
+   11751
+  ],
+  [
+   11881,
+   11926
+  ],
+  [
+   11939,
+   12373
+  ]
+ ],
+ "lembrete": "✍️ Anote seus acertos!",
+ "shortCta": {
+  "audio": "v011/pt/short-cta.mp3",
+  "dur": 130
+ },
+ "shortGanchos": [
+  {
+   "audio": "v011/pt/short1-gancho.mp3",
+   "dur": 86
+  },
+  {
+   "audio": "v011/pt/short2-gancho.mp3",
+   "dur": 62
+  },
+  {
+   "audio": "v011/pt/short3-gancho.mp3",
+   "dur": 76
+  },
+  {
+   "audio": "v011/pt/short4-gancho.mp3",
+   "dur": 83
+  },
+  {
+   "audio": "v011/pt/short5-gancho.mp3",
+   "dur": 81
+  },
+  {
+   "audio": "v011/pt/short6-gancho.mp3",
+   "dur": 56
+  },
+  {
+   "audio": "v011/pt/short7-gancho.mp3",
+   "dur": 95
+  },
+  {
+   "audio": "v011/pt/short8-gancho.mp3",
+   "dur": 83
+  }
+ ],
+ "total": 12433,
+ "modo": "emojis",
+ "imagemNaPergunta": false,
+ "textos": {
+  "cabecalho": "QUE SÉRIE É ESSA?",
+  "niveis": {
+   "facil": "FÁCIL",
+   "medio": "MÉDIO",
+   "dificil": "DIFÍCIL",
+   "impossivel": "IMPOSSÍVEL"
+  },
+  "placar": [
+   "0–17: Bom começo",
+   "18–34: Mandou bem",
+   "35–47: Craque!",
+   "48–60: GÊNIO! 🧠"
+  ],
+  "canal": "Choque Mental",
+  "inscrevase": "INSCREVA-SE",
+  "exemplo": "Friends",
+  "unidade": "SÉRIES"
+ },
+ "cenas": [
+  {
+   "tipo": "intro",
+   "audio": "v011/pt/intro.mp3",
+   "dur": 349,
+   "from": 0
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "audio": "v011/pt/nivel-facil.mp3",
+   "dur": 62,
+   "from": 349
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 1,
+   "total": 60,
+   "iso": "🚲🔦👾",
+   "img": "emoji/1f6b2.svg",
+   "imgs": [
+    "emoji/1f6b2.svg",
+    "emoji/1f526.svg",
+    "emoji/1f47e.svg"
+   ],
+   "nome": "Stranger Things",
+   "audio": "v011/pt/pais-stranger-things.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 144,
+   "from": 411
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 2,
+   "total": 60,
+   "iso": "🦑🔺⭕",
+   "img": "emoji/1f991.svg",
+   "imgs": [
+    "emoji/1f991.svg",
+    "emoji/1f53a.svg",
+    "emoji/2b55.svg"
+   ],
+   "nome": "Round 6",
+   "audio": "v011/pt/pais-round-6.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 555
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 3,
+   "total": 60,
+   "iso": "🖤✋🎻",
+   "img": "emoji/1f5a4.svg",
+   "imgs": [
+    "emoji/1f5a4.svg",
+    "emoji/270b.svg",
+    "emoji/1f3bb.svg"
+   ],
+   "nome": "Wandinha",
+   "audio": "v011/pt/pais-wandinha.mp3",
+   "reacao": "v011/pt/reacao-0.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 713
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 4,
+   "total": 60,
+   "iso": "🎭💰🏦",
+   "img": "emoji/1f3ad.svg",
+   "imgs": [
+    "emoji/1f3ad.svg",
+    "emoji/1f4b0.svg",
+    "emoji/1f3e6.svg"
+   ],
+   "nome": "La Casa de Papel",
+   "audio": "v011/pt/pais-la-casa-de-papel.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 159,
+   "from": 922
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 5,
+   "total": 60,
+   "iso": "☕🛋️👫",
+   "img": "emoji/2615.svg",
+   "imgs": [
+    "emoji/2615.svg",
+    "emoji/1f6cb.svg",
+    "emoji/1f46b.svg"
+   ],
+   "nome": "Friends",
+   "audio": "v011/pt/pais-friends.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 1081
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 6,
+   "total": 60,
+   "iso": "🧪🚐💵",
+   "img": "emoji/1f9ea.svg",
+   "imgs": [
+    "emoji/1f9ea.svg",
+    "emoji/1f690.svg",
+    "emoji/1f4b5.svg"
+   ],
+   "nome": "Breaking Bad",
+   "audio": "v011/pt/pais-breaking-bad.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 1239
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 7,
+   "total": 60,
+   "iso": "🐉👑🗡️",
+   "img": "emoji/1f409.svg",
+   "imgs": [
+    "emoji/1f409.svg",
+    "emoji/1f451.svg",
+    "emoji/1f5e1.svg"
+   ],
+   "nome": "Game of Thrones",
+   "audio": "v011/pt/pais-game-of-thrones.mp3",
+   "reacao": "v011/pt/reacao-1.mp3",
+   "reacaoTexto": null,
+   "pre": 61,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 219,
+   "from": 1397
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 8,
+   "total": 60,
+   "iso": "🧟‍♂️🚶‍♂️🔫",
+   "img": "emoji/1f9df-200d-2642-fe0f.svg",
+   "imgs": [
+    "emoji/1f9df-200d-2642-fe0f.svg",
+    "emoji/1f6b6-200d-2642-fe0f.svg",
+    "emoji/1f52b.svg"
+   ],
+   "nome": "The Walking Dead",
+   "audio": "v011/pt/pais-the-walking-dead.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 160,
+   "from": 1616
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 9,
+   "total": 60,
+   "iso": "🛢️👦🥪",
+   "img": "emoji/1f6e2.svg",
+   "imgs": [
+    "emoji/1f6e2.svg",
+    "emoji/1f466.svg",
+    "emoji/1f96a.svg"
+   ],
+   "nome": "Chaves",
+   "audio": "v011/pt/pais-chaves.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 1776
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 10,
+   "total": 60,
+   "iso": "🏢📎📄",
+   "img": "emoji/1f3e2.svg",
+   "imgs": [
+    "emoji/1f3e2.svg",
+    "emoji/1f4ce.svg",
+    "emoji/1f4c4.svg"
+   ],
+   "nome": "The Office",
+   "audio": "v011/pt/pais-the-office.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 1934
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 11,
+   "total": 60,
+   "iso": "🎩🪒🥃",
+   "img": "emoji/1f3a9.svg",
+   "imgs": [
+    "emoji/1f3a9.svg",
+    "emoji/1fa92.svg",
+    "emoji/1f943.svg"
+   ],
+   "nome": "Peaky Blinders",
+   "audio": "v011/pt/pais-peaky-blinders.mp3",
+   "reacao": "v011/pt/reacao-2.mp3",
+   "reacaoTexto": null,
+   "pre": 63,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 224,
+   "from": 2092
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 12,
+   "total": 60,
+   "iso": "👗💍🎩",
+   "img": "emoji/1f457.svg",
+   "imgs": [
+    "emoji/1f457.svg",
+    "emoji/1f48d.svg",
+    "emoji/1f3a9.svg"
+   ],
+   "nome": "Bridgerton",
+   "audio": "v011/pt/pais-bridgerton.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 2316
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 13,
+   "total": 60,
+   "iso": "👑🇬🇧🫖",
+   "img": "emoji/1f451.svg",
+   "imgs": [
+    "emoji/1f451.svg",
+    "emoji/1f1ec-1f1e7.svg",
+    "emoji/1fad6.svg"
+   ],
+   "nome": "The Crown",
+   "audio": "v011/pt/pais-the-crown.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 2474
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 14,
+   "total": 60,
+   "iso": "🏝️✈️🔢",
+   "img": "emoji/1f3dd.svg",
+   "imgs": [
+    "emoji/1f3dd.svg",
+    "emoji/2708.svg",
+    "emoji/1f522.svg"
+   ],
+   "nome": "Lost",
+   "audio": "v011/pt/pais-lost.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 2632
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 15,
+   "total": 60,
+   "iso": "🙅‍♂️👦🏿🏫",
+   "img": "emoji/1f645-200d-2642-fe0f.svg",
+   "imgs": [
+    "emoji/1f645-200d-2642-fe0f.svg",
+    "emoji/1f466-1f3ff.svg",
+    "emoji/1f3eb.svg"
+   ],
+   "nome": "Todo Mundo Odeia o Chris",
+   "audio": "v011/pt/pais-todo-mundo-odeia-o-chris.mp3",
+   "reacao": "v011/pt/reacao-ultimo.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 218,
+   "from": 2790
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "audio": "v011/pt/nivel-medio.mp3",
+   "dur": 103,
+   "from": 3008
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 16,
+   "total": 60,
+   "iso": "🐺⚔️🧙‍♂️",
+   "img": "emoji/1f43a.svg",
+   "imgs": [
+    "emoji/1f43a.svg",
+    "emoji/2694.svg",
+    "emoji/1f9d9-200d-2642-fe0f.svg"
+   ],
+   "nome": "The Witcher",
+   "audio": "v011/pt/pais-the-witcher.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 3111
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 17,
+   "total": 60,
+   "iso": "⚓🪓🛡️",
+   "img": "emoji/2693.svg",
+   "imgs": [
+    "emoji/2693.svg",
+    "emoji/1fa93.svg",
+    "emoji/1f6e1.svg"
+   ],
+   "nome": "Vikings",
+   "audio": "v011/pt/pais-vikings.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 3269
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 18,
+   "total": 60,
+   "iso": "⏳🕳️🌲",
+   "img": "emoji/23f3.svg",
+   "imgs": [
+    "emoji/23f3.svg",
+    "emoji/1f573.svg",
+    "emoji/1f332.svg"
+   ],
+   "nome": "Dark",
+   "audio": "v011/pt/pais-dark.mp3",
+   "reacao": "v011/pt/reacao-3.mp3",
+   "reacaoTexto": null,
+   "pre": 56,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 214,
+   "from": 3427
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 19,
+   "total": 60,
+   "iso": "👨💬👩‍❤️‍👨",
+   "img": "emoji/1f468.svg",
+   "imgs": [
+    "emoji/1f468.svg",
+    "emoji/1f4ac.svg",
+    "emoji/1f469-200d-2764-fe0f-200d-1f468.svg"
+   ],
+   "nome": "How I Met Your Mother",
+   "audio": "v011/pt/pais-how-i-met-your-mother.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 3641
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 20,
+   "total": 60,
+   "iso": "🔓🏢💪",
+   "img": "emoji/1f513.svg",
+   "imgs": [
+    "emoji/1f513.svg",
+    "emoji/1f3e2.svg",
+    "emoji/1f4aa.svg"
+   ],
+   "nome": "Prison Break",
+   "audio": "v011/pt/pais-prison-break.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 3799
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 21,
+   "total": 60,
+   "iso": "🔪🩸🧑‍🔬",
+   "img": "emoji/1f52a.svg",
+   "imgs": [
+    "emoji/1f52a.svg",
+    "emoji/1fa78.svg",
+    "emoji/1f9d1-200d-1f52c.svg"
+   ],
+   "nome": "Dexter",
+   "audio": "v011/pt/pais-dexter.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 3957
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 22,
+   "total": 60,
+   "iso": "💊🦯🩺",
+   "img": "emoji/1f48a.svg",
+   "imgs": [
+    "emoji/1f48a.svg",
+    "emoji/1f9af.svg",
+    "emoji/1fa7a.svg"
+   ],
+   "nome": "House",
+   "audio": "v011/pt/pais-house.mp3",
+   "reacao": "v011/pt/reacao-4.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 4115
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 23,
+   "total": 60,
+   "iso": "👨👨👦",
+   "img": "emoji/1f468.svg",
+   "imgs": [
+    "emoji/1f468.svg",
+    "emoji/1f468.svg",
+    "emoji/1f466.svg"
+   ],
+   "nome": "Dois Homens e Meio",
+   "audio": "v011/pt/pais-dois-homens-e-meio.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 162,
+   "from": 4324
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 24,
+   "total": 60,
+   "iso": "💥🧪🤓",
+   "img": "emoji/1f4a5.svg",
+   "imgs": [
+    "emoji/1f4a5.svg",
+    "emoji/1f9ea.svg",
+    "emoji/1f913.svg"
+   ],
+   "nome": "The Big Bang Theory",
+   "audio": "v011/pt/pais-the-big-bang-theory.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 165,
+   "from": 4486
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 25,
+   "total": 60,
+   "iso": "👻🚗🔫",
+   "img": "emoji/1f47b.svg",
+   "imgs": [
+    "emoji/1f47b.svg",
+    "emoji/1f697.svg",
+    "emoji/1f52b.svg"
+   ],
+   "nome": "Supernatural",
+   "audio": "v011/pt/pais-supernatural.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 157,
+   "from": 4651
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 26,
+   "total": 60,
+   "iso": "😈👼🔥",
+   "img": "emoji/1f608.svg",
+   "imgs": [
+    "emoji/1f608.svg",
+    "emoji/1f47c.svg",
+    "emoji/1f525.svg"
+   ],
+   "nome": "Lucifer",
+   "audio": "v011/pt/pais-lucifer.mp3",
+   "reacao": "v011/pt/reacao-5.mp3",
+   "reacaoTexto": null,
+   "pre": 56,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 214,
+   "from": 4808
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 27,
+   "total": 60,
+   "iso": "💰🇨🇴🚁",
+   "img": "emoji/1f4b0.svg",
+   "imgs": [
+    "emoji/1f4b0.svg",
+    "emoji/1f1e8-1f1f4.svg",
+    "emoji/1f681.svg"
+   ],
+   "nome": "Narcos",
+   "audio": "v011/pt/pais-narcos.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 5022
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 28,
+   "total": 60,
+   "iso": "🏫💎🔪",
+   "img": "emoji/1f3eb.svg",
+   "imgs": [
+    "emoji/1f3eb.svg",
+    "emoji/1f48e.svg",
+    "emoji/1f52a.svg"
+   ],
+   "nome": "Elite",
+   "audio": "v011/pt/pais-elite.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 5180
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 29,
+   "total": 60,
+   "iso": "🪖👶⭐",
+   "img": "emoji/1fa96.svg",
+   "imgs": [
+    "emoji/1fa96.svg",
+    "emoji/1f476.svg",
+    "emoji/2b50.svg"
+   ],
+   "nome": "The Mandalorian",
+   "audio": "v011/pt/pais-the-mandalorian.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 159,
+   "from": 5338
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 30,
+   "total": 60,
+   "iso": "🍄🧟🎸",
+   "img": "emoji/1f344.svg",
+   "imgs": [
+    "emoji/1f344.svg",
+    "emoji/1f9df.svg",
+    "emoji/1f3b8.svg"
+   ],
+   "nome": "The Last of Us",
+   "audio": "v011/pt/pais-the-last-of-us.mp3",
+   "reacao": "v011/pt/reacao-6.mp3",
+   "reacaoTexto": null,
+   "pre": 64,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 225,
+   "from": 5497
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 31,
+   "total": 60,
+   "iso": "📱🪞⚫",
+   "img": "emoji/1f4f1.svg",
+   "imgs": [
+    "emoji/1f4f1.svg",
+    "emoji/1fa9e.svg",
+    "emoji/26ab.svg"
+   ],
+   "nome": "Black Mirror",
+   "audio": "v011/pt/pais-black-mirror.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 5722
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 32,
+   "total": 60,
+   "iso": "🎤🏫🎶",
+   "img": "emoji/1f3a4.svg",
+   "imgs": [
+    "emoji/1f3a4.svg",
+    "emoji/1f3eb.svg",
+    "emoji/1f3b6.svg"
+   ],
+   "nome": "Glee",
+   "audio": "v011/pt/pais-glee.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 5880
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 33,
+   "total": 60,
+   "iso": "🕰️📞🔵",
+   "img": "emoji/1f570.svg",
+   "imgs": [
+    "emoji/1f570.svg",
+    "emoji/1f4de.svg",
+    "emoji/1f535.svg"
+   ],
+   "nome": "Doctor Who",
+   "audio": "v011/pt/pais-doctor-who.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 6038
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 34,
+   "total": 60,
+   "iso": "⚖️👔📞",
+   "img": "emoji/2696.svg",
+   "imgs": [
+    "emoji/2696.svg",
+    "emoji/1f454.svg",
+    "emoji/1f4de.svg"
+   ],
+   "nome": "Better Call Saul",
+   "audio": "v011/pt/pais-better-call-saul.mp3",
+   "reacao": "v011/pt/reacao-7.mp3",
+   "reacaoTexto": null,
+   "pre": 68,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 227,
+   "from": 6196
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 35,
+   "total": 60,
+   "iso": "💋📱👗",
+   "img": "emoji/1f48b.svg",
+   "imgs": [
+    "emoji/1f48b.svg",
+    "emoji/1f4f1.svg",
+    "emoji/1f457.svg"
+   ],
+   "nome": "Gossip Girl",
+   "audio": "v011/pt/pais-gossip-girl.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 6423
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 36,
+   "total": 60,
+   "iso": "🦸‍♂️🩸💥",
+   "img": "emoji/1f9b8-200d-2642-fe0f.svg",
+   "imgs": [
+    "emoji/1f9b8-200d-2642-fe0f.svg",
+    "emoji/1fa78.svg",
+    "emoji/1f4a5.svg"
+   ],
+   "nome": "The Boys",
+   "audio": "v011/pt/pais-the-boys.mp3",
+   "reacao": "v011/pt/reacao-ultimo.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 6581
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "audio": "v011/pt/nivel-dificil.mp3",
+   "dur": 209,
+   "from": 6790
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 37,
+   "total": 60,
+   "iso": "👽🔦🕵️",
+   "img": "emoji/1f47d.svg",
+   "imgs": [
+    "emoji/1f47d.svg",
+    "emoji/1f526.svg",
+    "emoji/1f575.svg"
+   ],
+   "nome": "Arquivo X",
+   "audio": "v011/pt/pais-arquivo-x.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 6999
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 38,
+   "total": 60,
+   "iso": "🌲☕🦉",
+   "img": "emoji/1f332.svg",
+   "imgs": [
+    "emoji/1f332.svg",
+    "emoji/2615.svg",
+    "emoji/1f989.svg"
+   ],
+   "nome": "Twin Peaks",
+   "audio": "v011/pt/pais-twin-peaks.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 7181
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 39,
+   "total": 60,
+   "iso": "🍝🔫🦆",
+   "img": "emoji/1f35d.svg",
+   "imgs": [
+    "emoji/1f35d.svg",
+    "emoji/1f52b.svg",
+    "emoji/1f986.svg"
+   ],
+   "nome": "Família Soprano",
+   "audio": "v011/pt/pais-familia-soprano.mp3",
+   "reacao": "v011/pt/reacao-0.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 233,
+   "from": 7363
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 40,
+   "total": 60,
+   "iso": "🚬🥃📺",
+   "img": "emoji/1f6ac.svg",
+   "imgs": [
+    "emoji/1f6ac.svg",
+    "emoji/1f943.svg",
+    "emoji/1f4fa.svg"
+   ],
+   "nome": "Mad Men",
+   "audio": "v011/pt/pais-mad-men.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 7596
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 41,
+   "total": 60,
+   "iso": "❄️🔫💰",
+   "img": "emoji/2744.svg",
+   "imgs": [
+    "emoji/2744.svg",
+    "emoji/1f52b.svg",
+    "emoji/1f4b0.svg"
+   ],
+   "nome": "Fargo",
+   "audio": "v011/pt/pais-fargo.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 7778
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 42,
+   "total": 60,
+   "iso": "🐍👑🌀",
+   "img": "emoji/1f40d.svg",
+   "imgs": [
+    "emoji/1f40d.svg",
+    "emoji/1f451.svg",
+    "emoji/1f300.svg"
+   ],
+   "nome": "Loki",
+   "audio": "v011/pt/pais-loki.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 7960
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 43,
+   "total": 60,
+   "iso": "✨💄🌈",
+   "img": "emoji/2728.svg",
+   "imgs": [
+    "emoji/2728.svg",
+    "emoji/1f484.svg",
+    "emoji/1f308.svg"
+   ],
+   "nome": "Euphoria",
+   "audio": "v011/pt/pais-euphoria.mp3",
+   "reacao": "v011/pt/reacao-1.mp3",
+   "reacaoTexto": null,
+   "pre": 61,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 243,
+   "from": 8142
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 44,
+   "total": 60,
+   "iso": "🏰🫖👑",
+   "img": "emoji/1f3f0.svg",
+   "imgs": [
+    "emoji/1f3f0.svg",
+    "emoji/1fad6.svg",
+    "emoji/1f451.svg"
+   ],
+   "nome": "Downton Abbey",
+   "audio": "v011/pt/pais-downton-abbey.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 8385
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 45,
+   "total": 60,
+   "iso": "🕵️‍♂️🌀🦌",
+   "img": "emoji/1f575-fe0f-200d-2642-fe0f.svg",
+   "imgs": [
+    "emoji/1f575-fe0f-200d-2642-fe0f.svg",
+    "emoji/1f300.svg",
+    "emoji/1f98c.svg"
+   ],
+   "nome": "True Detective",
+   "audio": "v011/pt/pais-true-detective.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 8567
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 46,
+   "total": 60,
+   "iso": "🐎🤠🏔️",
+   "img": "emoji/1f40e.svg",
+   "imgs": [
+    "emoji/1f40e.svg",
+    "emoji/1f920.svg",
+    "emoji/1f3d4.svg"
+   ],
+   "nome": "Yellowstone",
+   "audio": "v011/pt/pais-yellowstone.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 8749
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 47,
+   "total": 60,
+   "iso": "💰🛥️🏞️",
+   "img": "emoji/1f4b0.svg",
+   "imgs": [
+    "emoji/1f4b0.svg",
+    "emoji/1f6e5.svg",
+    "emoji/1f3de.svg"
+   ],
+   "nome": "Ozark",
+   "audio": "v011/pt/pais-ozark.mp3",
+   "reacao": "v011/pt/reacao-2.mp3",
+   "reacaoTexto": null,
+   "pre": 63,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 245,
+   "from": 8931
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 48,
+   "total": 60,
+   "iso": "💼👑💰",
+   "img": "emoji/1f4bc.svg",
+   "imgs": [
+    "emoji/1f4bc.svg",
+    "emoji/1f451.svg",
+    "emoji/1f4b0.svg"
+   ],
+   "nome": "Succession",
+   "audio": "v011/pt/pais-succession.mp3",
+   "reacao": "v011/pt/reacao-ultimo.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 233,
+   "from": 9176
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "audio": "v011/pt/nivel-impossivel.mp3",
+   "dur": 116,
+   "from": 9409
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 49,
+   "total": 60,
+   "iso": "⚰️🌹🏠",
+   "img": "emoji/26b0.svg",
+   "imgs": [
+    "emoji/26b0.svg",
+    "emoji/1f339.svg",
+    "emoji/1f3e0.svg"
+   ],
+   "nome": "A Sete Palmos",
+   "audio": "v011/pt/pais-a-sete-palmos.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 183,
+   "from": 9525
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 50,
+   "total": 60,
+   "iso": "🧼🕵️‍♂️😬",
+   "img": "emoji/1f9fc.svg",
+   "imgs": [
+    "emoji/1f9fc.svg",
+    "emoji/1f575-fe0f-200d-2642-fe0f.svg",
+    "emoji/1f62c.svg"
+   ],
+   "nome": "Monk",
+   "audio": "v011/pt/pais-monk.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 170,
+   "from": 9708
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 51,
+   "total": 60,
+   "iso": "🤓🖥️🔫",
+   "img": "emoji/1f913.svg",
+   "imgs": [
+    "emoji/1f913.svg",
+    "emoji/1f5a5.svg",
+    "emoji/1f52b.svg"
+   ],
+   "nome": "Chuck",
+   "audio": "v011/pt/pais-chuck.mp3",
+   "reacao": "v011/pt/reacao-3.mp3",
+   "reacaoTexto": null,
+   "pre": 56,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 238,
+   "from": 9878
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 52,
+   "total": 60,
+   "iso": "🧪🐄🌀",
+   "img": "emoji/1f9ea.svg",
+   "imgs": [
+    "emoji/1f9ea.svg",
+    "emoji/1f404.svg",
+    "emoji/1f300.svg"
+   ],
+   "nome": "Fringe",
+   "audio": "v011/pt/pais-fringe.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 10116
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 53,
+   "total": 60,
+   "iso": "🧠🏢✂️",
+   "img": "emoji/1f9e0.svg",
+   "imgs": [
+    "emoji/1f9e0.svg",
+    "emoji/1f3e2.svg",
+    "emoji/2702.svg"
+   ],
+   "nome": "Ruptura",
+   "audio": "v011/pt/pais-ruptura.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 10298
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 54,
+   "total": 60,
+   "iso": "🤖🤠🏜️",
+   "img": "emoji/1f916.svg",
+   "imgs": [
+    "emoji/1f916.svg",
+    "emoji/1f920.svg",
+    "emoji/1f3dc.svg"
+   ],
+   "nome": "Westworld",
+   "audio": "v011/pt/pais-westworld.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 10480
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 55,
+   "total": 60,
+   "iso": "🧠🔪🗣️",
+   "img": "emoji/1f9e0.svg",
+   "imgs": [
+    "emoji/1f9e0.svg",
+    "emoji/1f52a.svg",
+    "emoji/1f5e3.svg"
+   ],
+   "nome": "Mindhunter",
+   "audio": "v011/pt/pais-mindhunter.mp3",
+   "reacao": "v011/pt/reacao-4.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 233,
+   "from": 10662
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 56,
+   "total": 60,
+   "iso": "🍷🧠🔪",
+   "img": "emoji/1f377.svg",
+   "imgs": [
+    "emoji/1f377.svg",
+    "emoji/1f9e0.svg",
+    "emoji/1f52a.svg"
+   ],
+   "nome": "Hannibal",
+   "audio": "v011/pt/pais-hannibal.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 10895
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 57,
+   "total": 60,
+   "iso": "🔫🎭🎬",
+   "img": "emoji/1f52b.svg",
+   "imgs": [
+    "emoji/1f52b.svg",
+    "emoji/1f3ad.svg",
+    "emoji/1f3ac.svg"
+   ],
+   "nome": "Barry",
+   "audio": "v011/pt/pais-barry.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 11077
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 58,
+   "total": 60,
+   "iso": "💻🎭🤖",
+   "img": "emoji/1f4bb.svg",
+   "imgs": [
+    "emoji/1f4bb.svg",
+    "emoji/1f3ad.svg",
+    "emoji/1f916.svg"
+   ],
+   "nome": "Mr Robot",
+   "audio": "v011/pt/pais-mr-robot.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 11259
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 59,
+   "total": 60,
+   "iso": "😏🔍🧠",
+   "img": "emoji/1f60f.svg",
+   "imgs": [
+    "emoji/1f60f.svg",
+    "emoji/1f50d.svg",
+    "emoji/1f9e0.svg"
+   ],
+   "nome": "Lie to Me",
+   "audio": "v011/pt/pais-lie-to-me.mp3",
+   "reacao": "v011/pt/reacao-5.mp3",
+   "reacaoTexto": null,
+   "pre": 56,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 248,
+   "from": 11441
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 60,
+   "total": 60,
+   "iso": "🌍❓👥",
+   "img": "emoji/1f30d.svg",
+   "imgs": [
+    "emoji/1f30d.svg",
+    "emoji/2753.svg",
+    "emoji/1f465.svg"
+   ],
+   "nome": "The Leftovers",
+   "audio": "v011/pt/pais-the-leftovers.mp3",
+   "reacao": "v011/pt/reacao-ultimo-final.mp3",
+   "reacaoTexto": null,
+   "pre": 68,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 250,
+   "from": 11689
+  },
+  {
+   "tipo": "outro",
+   "audio": "v011/pt/outro.mp3",
+   "dur": 494,
+   "from": 11939
+  }
+ ]
+}

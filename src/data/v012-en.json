@@ -1,0 +1,1640 @@
+{
+ "lang": "en",
+ "fps": 24,
+ "leve": true,
+ "v2": true,
+ "musica": "cued-for-liftoff.mp3",
+ "vozes": [
+  [
+   0,
+   266
+  ],
+  [
+   295,
+   340
+  ],
+  [
+   347,
+   411
+  ],
+  [
+   549,
+   569
+  ],
+  [
+   593,
+   647
+  ],
+  [
+   785,
+   830
+  ],
+  [
+   843,
+   893
+  ],
+  [
+   1031,
+   1051
+  ],
+  [
+   1075,
+   1121
+  ],
+  [
+   1259,
+   1279
+  ],
+  [
+   1303,
+   1354
+  ],
+  [
+   1493,
+   1511
+  ],
+  [
+   1537,
+   1592
+  ],
+  [
+   1730,
+   1775
+  ],
+  [
+   1798,
+   1869
+  ],
+  [
+   1876,
+   1923
+  ],
+  [
+   2061,
+   2106
+  ],
+  [
+   2119,
+   2170
+  ],
+  [
+   2309,
+   2329
+  ],
+  [
+   2353,
+   2414
+  ],
+  [
+   2552,
+   2597
+  ],
+  [
+   2610,
+   2664
+  ],
+  [
+   2802,
+   2847
+  ],
+  [
+   2860,
+   2932
+  ],
+  [
+   3070,
+   3088
+  ],
+  [
+   3114,
+   3178
+  ],
+  [
+   3316,
+   3334
+  ],
+  [
+   3360,
+   3462
+  ],
+  [
+   3600,
+   3645
+  ],
+  [
+   3658,
+   3730
+  ],
+  [
+   3868,
+   3913
+  ],
+  [
+   3926,
+   4006
+  ],
+  [
+   4144,
+   4189
+  ],
+  [
+   4202,
+   4257
+  ],
+  [
+   4396,
+   4414
+  ],
+  [
+   4440,
+   4514
+  ],
+  [
+   4652,
+   4697
+  ],
+  [
+   4710,
+   4770
+  ],
+  [
+   4909,
+   4954
+  ],
+  [
+   4967,
+   5021
+  ],
+  [
+   5159,
+   5181
+  ],
+  [
+   5203,
+   5248
+  ],
+  [
+   5386,
+   5431
+  ],
+  [
+   5444,
+   5523
+  ],
+  [
+   5662,
+   5684
+  ],
+  [
+   5706,
+   5780
+  ],
+  [
+   5919,
+   5964
+  ],
+  [
+   5977,
+   6048
+  ],
+  [
+   6186,
+   6205
+  ],
+  [
+   6230,
+   6304
+  ],
+  [
+   6443,
+   6488
+  ],
+  [
+   6501,
+   6548
+  ],
+  [
+   6687,
+   6732
+  ],
+  [
+   6745,
+   6849
+  ],
+  [
+   6988,
+   7033
+  ],
+  [
+   7046,
+   7093
+  ],
+  [
+   7231,
+   7250
+  ],
+  [
+   7285,
+   7430
+  ],
+  [
+   7437,
+   7521
+  ],
+  [
+   7683,
+   7728
+  ],
+  [
+   7741,
+   7829
+  ],
+  [
+   7992,
+   8037
+  ],
+  [
+   8050,
+   8102
+  ],
+  [
+   8265,
+   8310
+  ],
+  [
+   8323,
+   8377
+  ],
+  [
+   8540,
+   8585
+  ],
+  [
+   8598,
+   8647
+  ],
+  [
+   8809,
+   8827
+  ],
+  [
+   8853,
+   8907
+  ],
+  [
+   9070,
+   9115
+  ],
+  [
+   9128,
+   9213
+  ],
+  [
+   9376,
+   9421
+  ],
+  [
+   9434,
+   9498
+  ],
+  [
+   9660,
+   9705
+  ],
+  [
+   9718,
+   9811
+  ],
+  [
+   9974,
+   10019
+  ],
+  [
+   10032,
+   10113
+  ],
+  [
+   10275,
+   10320
+  ],
+  [
+   10333,
+   10407
+  ],
+  [
+   10570,
+   10615
+  ],
+  [
+   10628,
+   10700
+  ],
+  [
+   10862,
+   10907
+  ],
+  [
+   10930,
+   11016
+  ],
+  [
+   11023,
+   11105
+  ],
+  [
+   11267,
+   11312
+  ],
+  [
+   11325,
+   11425
+  ],
+  [
+   11588,
+   11633
+  ],
+  [
+   11646,
+   11744
+  ],
+  [
+   11907,
+   11952
+  ],
+  [
+   11965,
+   12064
+  ],
+  [
+   12226,
+   12271
+  ],
+  [
+   12284,
+   12350
+  ],
+  [
+   12513,
+   12558
+  ],
+  [
+   12571,
+   12647
+  ],
+  [
+   12809,
+   12854
+  ],
+  [
+   12867,
+   12915
+  ],
+  [
+   13077,
+   13122
+  ],
+  [
+   13135,
+   13254
+  ],
+  [
+   13417,
+   13462
+  ],
+  [
+   13475,
+   13554
+  ],
+  [
+   13716,
+   13761
+  ],
+  [
+   13774,
+   13886
+  ],
+  [
+   14048,
+   14064
+  ],
+  [
+   14092,
+   14180
+  ],
+  [
+   14343,
+   14388
+  ],
+  [
+   14401,
+   14808
+  ]
+ ],
+ "lembrete": "✍️ Keep your score!",
+ "shortCta": {
+  "audio": "v012/en/short-cta.mp3",
+  "dur": 110
+ },
+ "shortGanchos": [
+  {
+   "audio": "v012/en/short1-gancho.mp3",
+   "dur": 71
+  },
+  {
+   "audio": "v012/en/short2-gancho.mp3",
+   "dur": 55
+  },
+  {
+   "audio": "v012/en/short3-gancho.mp3",
+   "dur": 68
+  },
+  {
+   "audio": "v012/en/short4-gancho.mp3",
+   "dur": 74
+  },
+  {
+   "audio": "v012/en/short5-gancho.mp3",
+   "dur": 55
+  },
+  {
+   "audio": "v012/en/short6-gancho.mp3",
+   "dur": 55
+  },
+  {
+   "audio": "v012/en/short7-gancho.mp3",
+   "dur": 72
+  },
+  {
+   "audio": "v012/en/short8-gancho.mp3",
+   "dur": 64
+  }
+ ],
+ "total": 14868,
+ "modo": "charada",
+ "imagemNaPergunta": false,
+ "textos": {
+  "cabecalho": "RIDDLE ME THIS!",
+  "niveis": {
+   "facil": "EASY",
+   "medio": "MEDIUM",
+   "dificil": "HARD",
+   "impossivel": "IMPOSSIBLE"
+  },
+  "placar": [
+   "0–14: Nice start",
+   "15–28: Well done",
+   "29–40: Pro!",
+   "41–50: GENIUS! 🧠"
+  ],
+  "canal": "MindBlow",
+  "inscrevase": "SUBSCRIBE",
+  "exemplo": "Comb",
+  "unidade": "RIDDLES"
+ },
+ "cenas": [
+  {
+   "tipo": "intro",
+   "audio": "v012/en/intro.mp3",
+   "dur": 285,
+   "from": 0
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "audio": "v012/en/nivel-facil.mp3",
+   "dur": 62,
+   "from": 285
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 1,
+   "total": 50,
+   "iso": "🎹",
+   "img": "emoji/1f3b9.svg",
+   "imgs": [
+    "emoji/1f3b9.svg"
+   ],
+   "nome": "Piano",
+   "audio": "v012/en/pais-piano.mp3",
+   "reacao": "v012/en/charada-piano.mp3",
+   "reacaoTexto": "What has keys but can't open a single lock?",
+   "pre": 78,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 246,
+   "charada": "What has keys but can't open a single lock?",
+   "from": 347
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 2,
+   "total": 50,
+   "iso": "⏰",
+   "img": "emoji/23f0.svg",
+   "imgs": [
+    "emoji/23f0.svg"
+   ],
+   "nome": "Clock",
+   "audio": "v012/en/pais-clock.mp3",
+   "reacao": "v012/en/charada-clock.mp3",
+   "reacaoTexto": "What has hands but can't clap?",
+   "pre": 68,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 250,
+   "charada": "What has hands but can't clap?",
+   "from": 593
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 3,
+   "total": 50,
+   "iso": "🛁",
+   "img": "emoji/1f6c1.svg",
+   "imgs": [
+    "emoji/1f6c1.svg"
+   ],
+   "nome": "Towel",
+   "audio": "v012/en/pais-towel.mp3",
+   "reacao": "v012/en/charada-towel.mp3",
+   "reacaoTexto": "What gets wetter the more it dries?",
+   "pre": 64,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 232,
+   "charada": "What gets wetter the more it dries?",
+   "from": 843
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 4,
+   "total": 50,
+   "iso": "🍾",
+   "img": "emoji/1f37e.svg",
+   "imgs": [
+    "emoji/1f37e.svg"
+   ],
+   "nome": "Bottle",
+   "audio": "v012/en/pais-bottle.mp3",
+   "reacao": "v012/en/charada-bottle.mp3",
+   "reacaoTexto": "What has a neck but no head?",
+   "pre": 60,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 228,
+   "charada": "What has a neck but no head?",
+   "from": 1075
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 5,
+   "total": 50,
+   "iso": "🥚",
+   "img": "emoji/1f95a.svg",
+   "imgs": [
+    "emoji/1f95a.svg"
+   ],
+   "nome": "Egg",
+   "audio": "v012/en/pais-egg.mp3",
+   "reacao": "v012/en/charada-egg.mp3",
+   "reacaoTexto": "What has to be broken before you can use it?",
+   "pre": 66,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 234,
+   "charada": "What has to be broken before you can use it?",
+   "from": 1303
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 6,
+   "total": 50,
+   "iso": "🎂",
+   "img": "emoji/1f382.svg",
+   "imgs": [
+    "emoji/1f382.svg"
+   ],
+   "nome": "Your age",
+   "audio": "v012/en/pais-your-age.mp3",
+   "reacao": "v012/en/charada-your-age.mp3",
+   "reacaoTexto": "What goes up but never comes down?",
+   "pre": 69,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 251,
+   "charada": "What goes up but never comes down?",
+   "from": 1537
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "audio": "v012/en/nivel-medio.mp3",
+   "dur": 88,
+   "from": 1788
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 7,
+   "total": 50,
+   "iso": "🪮",
+   "img": "emoji/1faae.svg",
+   "imgs": [
+    "emoji/1faae.svg"
+   ],
+   "nome": "Comb",
+   "audio": "v012/en/pais-comb.mp3",
+   "reacao": "v012/en/charada-comb.mp3",
+   "reacaoTexto": "What has teeth but can't bite?",
+   "pre": 61,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 243,
+   "charada": "What has teeth but can't bite?",
+   "from": 1876
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 8,
+   "total": 50,
+   "iso": "🪡",
+   "img": "emoji/1faa1.svg",
+   "imgs": [
+    "emoji/1faa1.svg"
+   ],
+   "nome": "Needle",
+   "audio": "v012/en/pais-needle.mp3",
+   "reacao": "v012/en/charada-needle.mp3",
+   "reacaoTexto": "What has an eye but can't see?",
+   "pre": 66,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 234,
+   "charada": "What has an eye but can't see?",
+   "from": 2119
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 9,
+   "total": 50,
+   "iso": "🧽",
+   "img": "emoji/1f9fd.svg",
+   "imgs": [
+    "emoji/1f9fd.svg"
+   ],
+   "nome": "Sponge",
+   "audio": "v012/en/pais-sponge.mp3",
+   "reacao": "v012/en/charada-sponge.mp3",
+   "reacaoTexto": "What is full of holes but still holds water?",
+   "pre": 75,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 257,
+   "charada": "What is full of holes but still holds water?",
+   "from": 2353
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 10,
+   "total": 50,
+   "iso": "🤧",
+   "img": "emoji/1f927.svg",
+   "imgs": [
+    "emoji/1f927.svg"
+   ],
+   "nome": "A cold",
+   "audio": "v012/en/pais-a-cold.mp3",
+   "reacao": "v012/en/charada-a-cold.mp3",
+   "reacaoTexto": "What can you catch but never throw?",
+   "pre": 68,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 250,
+   "charada": "What can you catch but never throw?",
+   "from": 2610
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 11,
+   "total": 50,
+   "iso": "🛏️",
+   "img": "emoji/1f6cf.svg",
+   "imgs": [
+    "emoji/1f6cf.svg"
+   ],
+   "nome": "Bed",
+   "audio": "v012/en/pais-bed.mp3",
+   "reacao": "v012/en/charada-bed.mp3",
+   "reacaoTexto": "What has one head, one foot and four legs?",
+   "pre": 86,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 254,
+   "charada": "What has one head, one foot and four legs?",
+   "from": 2860
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 12,
+   "total": 50,
+   "iso": "📖",
+   "img": "emoji/1f4d6.svg",
+   "imgs": [
+    "emoji/1f4d6.svg"
+   ],
+   "nome": "Book",
+   "audio": "v012/en/pais-book.mp3",
+   "reacao": "v012/en/charada-book.mp3",
+   "reacaoTexto": "What has many leaves but isn't a tree?",
+   "pre": 78,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 246,
+   "charada": "What has many leaves but isn't a tree?",
+   "from": 3114
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 13,
+   "total": 50,
+   "iso": "🏞️",
+   "img": "emoji/1f3de.svg",
+   "imgs": [
+    "emoji/1f3de.svg"
+   ],
+   "nome": "River",
+   "audio": "v012/en/pais-river.mp3",
+   "reacao": "v012/en/charada-river.mp3",
+   "reacaoTexto": "What runs but never walks, and has a bed but never sleeps?",
+   "pre": 116,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 298,
+   "charada": "What runs but never walks, and has a bed but never sleeps?",
+   "from": 3360
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 14,
+   "total": 50,
+   "iso": "📛",
+   "img": "emoji/1f4db.svg",
+   "imgs": [
+    "emoji/1f4db.svg"
+   ],
+   "nome": "Your name",
+   "audio": "v012/en/pais-your-name.mp3",
+   "reacao": "v012/en/charada-your-name.mp3",
+   "reacaoTexto": "What belongs to you, but other people use it more?",
+   "pre": 86,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 268,
+   "charada": "What belongs to you, but other people use it more?",
+   "from": 3658
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 15,
+   "total": 50,
+   "iso": "🧤",
+   "img": "emoji/1f9e4.svg",
+   "imgs": [
+    "emoji/1f9e4.svg"
+   ],
+   "nome": "Glove",
+   "audio": "v012/en/pais-glove.mp3",
+   "reacao": "v012/en/charada-glove.mp3",
+   "reacaoTexto": "What has a thumb and four fingers but isn't alive?",
+   "pre": 94,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 276,
+   "charada": "What has a thumb and four fingers but isn't alive?",
+   "from": 3926
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 16,
+   "total": 50,
+   "iso": "🕳️",
+   "img": "emoji/1f573.svg",
+   "imgs": [
+    "emoji/1f573.svg"
+   ],
+   "nome": "Hole",
+   "audio": "v012/en/pais-hole.mp3",
+   "reacao": "v012/en/charada-hole.mp3",
+   "reacaoTexto": "What gets bigger the more you take away from it?",
+   "pre": 70,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 238,
+   "charada": "What gets bigger the more you take away from it?",
+   "from": 4202
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 17,
+   "total": 50,
+   "iso": "📮",
+   "img": "emoji/1f4ee.svg",
+   "imgs": [
+    "emoji/1f4ee.svg"
+   ],
+   "nome": "Stamp",
+   "audio": "v012/en/pais-stamp.mp3",
+   "reacao": "v012/en/charada-stamp.mp3",
+   "reacaoTexto": "What can travel around the world while staying in a corner?",
+   "pre": 88,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 270,
+   "charada": "What can travel around the world while staying in a corner?",
+   "from": 4440
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 18,
+   "total": 50,
+   "iso": "🪙",
+   "img": "emoji/1fa99.svg",
+   "imgs": [
+    "emoji/1fa99.svg"
+   ],
+   "nome": "Coin",
+   "audio": "v012/en/pais-coin.mp3",
+   "reacao": "v012/en/charada-coin.mp3",
+   "reacaoTexto": "What has a head and a tail but no body?",
+   "pre": 75,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 257,
+   "charada": "What has a head and a tail but no body?",
+   "from": 4710
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 19,
+   "total": 50,
+   "iso": "☂️",
+   "img": "emoji/2602.svg",
+   "imgs": [
+    "emoji/2602.svg"
+   ],
+   "nome": "Umbrella",
+   "audio": "v012/en/pais-umbrella.mp3",
+   "reacao": "v012/en/charada-umbrella.mp3",
+   "reacaoTexto": "What goes up when the rain comes down?",
+   "pre": 68,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 236,
+   "charada": "What goes up when the rain comes down?",
+   "from": 4967
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 20,
+   "total": 50,
+   "iso": "🦵",
+   "img": "emoji/1f9b5.svg",
+   "imgs": [
+    "emoji/1f9b5.svg"
+   ],
+   "nome": "Legs",
+   "audio": "v012/en/pais-legs.mp3",
+   "reacao": "v012/en/charada-legs.mp3",
+   "reacaoTexto": "What has a bottom at the top?",
+   "pre": 59,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 241,
+   "charada": "What has a bottom at the top?",
+   "from": 5203
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 21,
+   "total": 50,
+   "iso": "🍄",
+   "img": "emoji/1f344.svg",
+   "imgs": [
+    "emoji/1f344.svg"
+   ],
+   "nome": "Mushroom",
+   "audio": "v012/en/pais-mushroom.mp3",
+   "reacao": "v012/en/charada-mushroom.mp3",
+   "reacaoTexto": "What kind of room has no doors or windows?",
+   "pre": 94,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 262,
+   "charada": "What kind of room has no doors or windows?",
+   "from": 5444
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 22,
+   "total": 50,
+   "iso": "🔮",
+   "img": "emoji/1f52e.svg",
+   "imgs": [
+    "emoji/1f52e.svg"
+   ],
+   "nome": "The future",
+   "audio": "v012/en/pais-the-future.mp3",
+   "reacao": "v012/en/charada-the-future.mp3",
+   "reacaoTexto": "What is always in front of you but can't be seen?",
+   "pre": 89,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 271,
+   "charada": "What is always in front of you but can't be seen?",
+   "from": 5706
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 23,
+   "total": 50,
+   "iso": "💡",
+   "img": "emoji/1f4a1.svg",
+   "imgs": [
+    "emoji/1f4a1.svg"
+   ],
+   "nome": "Light",
+   "audio": "v012/en/pais-light.mp3",
+   "reacao": "v012/en/charada-light.mp3",
+   "reacaoTexto": "What can fill a room but takes up no space?",
+   "pre": 85,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 253,
+   "charada": "What can fill a room but takes up no space?",
+   "from": 5977
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 24,
+   "total": 50,
+   "iso": "🤫",
+   "img": "emoji/1f92b.svg",
+   "imgs": [
+    "emoji/1f92b.svg"
+   ],
+   "nome": "Silence",
+   "audio": "v012/en/pais-silence.mp3",
+   "reacao": "v012/en/charada-silence.mp3",
+   "reacaoTexto": "What is so fragile that saying its name breaks it?",
+   "pre": 89,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 271,
+   "charada": "What is so fragile that saying its name breaks it?",
+   "from": 6230
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 25,
+   "total": 50,
+   "iso": "📞",
+   "img": "emoji/1f4de.svg",
+   "imgs": [
+    "emoji/1f4de.svg"
+   ],
+   "nome": "Phone",
+   "audio": "v012/en/pais-phone.mp3",
+   "reacao": "v012/en/charada-phone.mp3",
+   "reacaoTexto": "What has a ring but no finger?",
+   "pre": 62,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 244,
+   "charada": "What has a ring but no finger?",
+   "from": 6501
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 26,
+   "total": 50,
+   "iso": "🔥",
+   "img": "emoji/1f525.svg",
+   "imgs": [
+    "emoji/1f525.svg"
+   ],
+   "nome": "Charcoal",
+   "audio": "v012/en/pais-charcoal.mp3",
+   "reacao": "v012/en/charada-charcoal.mp3",
+   "reacaoTexto": "What is black when you buy it, red when you use it and gray when you toss it?",
+   "pre": 119,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 301,
+   "charada": "What is black when you buy it, red when you use it and gray when you toss it?",
+   "from": 6745
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 27,
+   "total": 50,
+   "iso": "⏳",
+   "img": "emoji/23f3.svg",
+   "imgs": [
+    "emoji/23f3.svg"
+   ],
+   "nome": "Time",
+   "audio": "v012/en/pais-time.mp3",
+   "reacao": "v012/en/charada-time.mp3",
+   "reacaoTexto": "What flies without wings?",
+   "pre": 61,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 229,
+   "charada": "What flies without wings?",
+   "from": 7046
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "audio": "v012/en/nivel-dificil.mp3",
+   "dur": 162,
+   "from": 7275
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 28,
+   "total": 50,
+   "iso": "🗺️",
+   "img": "emoji/1f5fa.svg",
+   "imgs": [
+    "emoji/1f5fa.svg"
+   ],
+   "nome": "Map",
+   "audio": "v012/en/pais-map.mp3",
+   "reacao": "v012/en/charada-map.mp3",
+   "reacaoTexto": "What has cities but no houses, and rivers but no water?",
+   "pre": 98,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 304,
+   "charada": "What has cities but no houses, and rivers but no water?",
+   "from": 7437
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 29,
+   "total": 50,
+   "iso": "👣",
+   "img": "emoji/1f463.svg",
+   "imgs": [
+    "emoji/1f463.svg"
+   ],
+   "nome": "Footsteps",
+   "audio": "v012/en/pais-footsteps.mp3",
+   "reacao": "v012/en/charada-footsteps.mp3",
+   "reacaoTexto": "The more you take, the more you leave behind. What are they?",
+   "pre": 103,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 309,
+   "charada": "The more you take, the more you leave behind. What are they?",
+   "from": 7741
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 30,
+   "total": 50,
+   "iso": "🤞",
+   "img": "emoji/1f91e.svg",
+   "imgs": [
+    "emoji/1f91e.svg"
+   ],
+   "nome": "Your word",
+   "audio": "v012/en/pais-your-word.mp3",
+   "reacao": "v012/en/charada-your-word.mp3",
+   "reacaoTexto": "What can you keep after giving it to someone?",
+   "pre": 67,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 273,
+   "charada": "What can you keep after giving it to someone?",
+   "from": 8050
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 31,
+   "total": 50,
+   "iso": "🚛",
+   "img": "emoji/1f69b.svg",
+   "imgs": [
+    "emoji/1f69b.svg"
+   ],
+   "nome": "Garbage truck",
+   "audio": "v012/en/pais-garbage-truck.mp3",
+   "reacao": "v012/en/charada-garbage-truck.mp3",
+   "reacaoTexto": "What has four wheels and flies?",
+   "pre": 69,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 275,
+   "charada": "What has four wheels and flies?",
+   "from": 8323
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 32,
+   "total": 50,
+   "iso": "👅",
+   "img": "emoji/1f445.svg",
+   "imgs": [
+    "emoji/1f445.svg"
+   ],
+   "nome": "Tongue",
+   "audio": "v012/en/pais-tongue.mp3",
+   "reacao": "v012/en/charada-tongue.mp3",
+   "reacaoTexto": "What tastes better than it smells?",
+   "pre": 63,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 255,
+   "charada": "What tastes better than it smells?",
+   "from": 8598
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 33,
+   "total": 50,
+   "iso": "📅",
+   "img": "emoji/1f4c5.svg",
+   "imgs": [
+    "emoji/1f4c5.svg"
+   ],
+   "nome": "All of them",
+   "audio": "v012/en/pais-all-of-them.mp3",
+   "reacao": "v012/en/charada-all-of-them.mp3",
+   "reacaoTexto": "Which month has twenty-eight days?",
+   "pre": 69,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 275,
+   "charada": "Which month has twenty-eight days?",
+   "from": 8853
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 34,
+   "total": 50,
+   "iso": "🫖",
+   "img": "emoji/1fad6.svg",
+   "imgs": [
+    "emoji/1fad6.svg"
+   ],
+   "nome": "Teapot",
+   "audio": "v012/en/pais-teapot.mp3",
+   "reacao": "v012/en/charada-teapot.mp3",
+   "reacaoTexto": "What starts with T, ends with T and has T in it?",
+   "pre": 100,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 306,
+   "charada": "What starts with T, ends with T and has T in it?",
+   "from": 9128
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 35,
+   "total": 50,
+   "iso": "🌅",
+   "img": "emoji/1f305.svg",
+   "imgs": [
+    "emoji/1f305.svg"
+   ],
+   "nome": "Tomorrow",
+   "audio": "v012/en/pais-tomorrow.mp3",
+   "reacao": "v012/en/charada-tomorrow.mp3",
+   "reacaoTexto": "What is always coming but never arrives?",
+   "pre": 78,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 284,
+   "charada": "What is always coming but never arrives?",
+   "from": 9434
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 36,
+   "total": 50,
+   "iso": "🌗",
+   "img": "emoji/1f317.svg",
+   "imgs": [
+    "emoji/1f317.svg"
+   ],
+   "nome": "Day and night",
+   "audio": "v012/en/pais-day-and-night.mp3",
+   "reacao": "v012/en/charada-day-and-night.mp3",
+   "reacaoTexto": "What breaks but never falls, and falls but never breaks?",
+   "pre": 108,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 314,
+   "charada": "What breaks but never falls, and falls but never breaks?",
+   "from": 9718
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 37,
+   "total": 50,
+   "iso": "😂",
+   "img": "emoji/1f602.svg",
+   "imgs": [
+    "emoji/1f602.svg"
+   ],
+   "nome": "A joke",
+   "audio": "v012/en/pais-a-joke.mp3",
+   "reacao": "v012/en/charada-a-joke.mp3",
+   "reacaoTexto": "What can be cracked, made, told and played?",
+   "pre": 95,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 301,
+   "charada": "What can be cracked, made, told and played?",
+   "from": 10032
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 38,
+   "total": 50,
+   "iso": "🛣️",
+   "img": "emoji/1f6e3.svg",
+   "imgs": [
+    "emoji/1f6e3.svg"
+   ],
+   "nome": "A road",
+   "audio": "v012/en/pais-a-road.mp3",
+   "reacao": "v012/en/charada-a-road.mp3",
+   "reacaoTexto": "What goes through cities and fields but never moves?",
+   "pre": 89,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 295,
+   "charada": "What goes through cities and fields but never moves?",
+   "from": 10333
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 39,
+   "total": 50,
+   "iso": "🃏",
+   "img": "emoji/1f0cf.svg",
+   "imgs": [
+    "emoji/1f0cf.svg"
+   ],
+   "nome": "Deck of cards",
+   "audio": "v012/en/pais-deck-of-cards.mp3",
+   "reacao": "v012/en/charada-deck-of-cards.mp3",
+   "reacaoTexto": "What has thirteen hearts but no other organs?",
+   "pre": 86,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 292,
+   "charada": "What has thirteen hearts but no other organs?",
+   "from": 10628
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "audio": "v012/en/nivel-impossivel.mp3",
+   "dur": 103,
+   "from": 10920
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 40,
+   "total": 50,
+   "iso": "🗣️",
+   "img": "emoji/1f5e3.svg",
+   "imgs": [
+    "emoji/1f5e3.svg"
+   ],
+   "nome": "An echo",
+   "audio": "v012/en/pais-an-echo.mp3",
+   "reacao": "v012/en/charada-an-echo.mp3",
+   "reacaoTexto": "What speaks every language without ever learning one?",
+   "pre": 96,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 302,
+   "charada": "What speaks every language without ever learning one?",
+   "from": 11023
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 41,
+   "total": 50,
+   "iso": "🤐",
+   "img": "emoji/1f910.svg",
+   "imgs": [
+    "emoji/1f910.svg"
+   ],
+   "nome": "A secret",
+   "audio": "v012/en/pais-a-secret.mp3",
+   "reacao": "v012/en/charada-a-secret.mp3",
+   "reacaoTexto": "If you have me, you want to share me. If you share me, you lose me?",
+   "pre": 115,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 321,
+   "charada": "If you have me, you want to share me. If you share me, you lose me?",
+   "from": 11325
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 42,
+   "total": 50,
+   "iso": "🧓",
+   "img": "emoji/1f9d3.svg",
+   "imgs": [
+    "emoji/1f9d3.svg"
+   ],
+   "nome": "A human",
+   "audio": "v012/en/pais-a-human.mp3",
+   "reacao": "v012/en/charada-a-human.mp3",
+   "reacaoTexto": "What walks on four legs, then on two, and finally on three?",
+   "pre": 113,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 319,
+   "charada": "What walks on four legs, then on two, and finally on three?",
+   "from": 11646
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 43,
+   "total": 50,
+   "iso": "⚰️",
+   "img": "emoji/26b0.svg",
+   "imgs": [
+    "emoji/26b0.svg"
+   ],
+   "nome": "A coffin",
+   "audio": "v012/en/pais-a-coffin.mp3",
+   "reacao": "v012/en/charada-a-coffin.mp3",
+   "reacaoTexto": "Who makes it sells it, who buys it never uses it, who uses it never sees it?",
+   "pre": 113,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 319,
+   "charada": "Who makes it sells it, who buys it never uses it, who uses it never sees it?",
+   "from": 11965
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 44,
+   "total": 50,
+   "iso": "💔",
+   "img": "emoji/1f494.svg",
+   "imgs": [
+    "emoji/1f494.svg"
+   ],
+   "nome": "A promise",
+   "audio": "v012/en/pais-a-promise.mp3",
+   "reacao": "v012/en/charada-a-promise.mp3",
+   "reacaoTexto": "What can be broken without ever being touched?",
+   "pre": 81,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 287,
+   "charada": "What can be broken without ever being touched?",
+   "from": 12284
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 45,
+   "total": 50,
+   "iso": "⌨️",
+   "img": "emoji/2328.svg",
+   "imgs": [
+    "emoji/2328.svg"
+   ],
+   "nome": "A keyboard",
+   "audio": "v012/en/pais-a-keyboard.mp3",
+   "reacao": "v012/en/charada-a-keyboard.mp3",
+   "reacaoTexto": "What has keys but no locks and space but no room?",
+   "pre": 90,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 296,
+   "charada": "What has keys but no locks and space but no room?",
+   "from": 12571
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 46,
+   "total": 50,
+   "iso": "🧠",
+   "img": "emoji/1f9e0.svg",
+   "imgs": [
+    "emoji/1f9e0.svg"
+   ],
+   "nome": "Your brain",
+   "audio": "v012/en/pais-your-brain.mp3",
+   "reacao": "v012/en/charada-your-brain.mp3",
+   "reacaoTexto": "What gets sharper the more you use it?",
+   "pre": 62,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 268,
+   "charada": "What gets sharper the more you use it?",
+   "from": 12867
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 47,
+   "total": 50,
+   "iso": "🔤",
+   "img": "emoji/1f524.svg",
+   "imgs": [
+    "emoji/1f524.svg"
+   ],
+   "nome": "Letter M",
+   "audio": "v012/en/pais-letter-m.mp3",
+   "reacao": "v012/en/charada-letter-m.mp3",
+   "reacaoTexto": "What comes once in a minute, twice in a moment, but never in a thousand years?",
+   "pre": 134,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 340,
+   "charada": "What comes once in a minute, twice in a moment, but never in a thousand years?",
+   "from": 13135
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 48,
+   "total": 50,
+   "iso": "💪",
+   "img": "emoji/1f4aa.svg",
+   "imgs": [
+    "emoji/1f4aa.svg"
+   ],
+   "nome": "Left elbow",
+   "audio": "v012/en/pais-left-elbow.mp3",
+   "reacao": "v012/en/charada-left-elbow.mp3",
+   "reacaoTexto": "What can your right hand hold that your left hand never can?",
+   "pre": 93,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 299,
+   "charada": "What can your right hand hold that your left hand never can?",
+   "from": 13475
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 49,
+   "total": 50,
+   "iso": "🏋️",
+   "img": "emoji/1f3cb.svg",
+   "imgs": [
+    "emoji/1f3cb.svg"
+   ],
+   "nome": "Ton",
+   "audio": "v012/en/pais-ton.mp3",
+   "reacao": "v012/en/charada-ton.mp3",
+   "reacaoTexto": "Forward I am heavy, but backward I am not. What am I?",
+   "pre": 126,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 318,
+   "charada": "Forward I am heavy, but backward I am not. What am I?",
+   "from": 13774
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 50,
+   "total": 50,
+   "iso": "🌀",
+   "img": "emoji/1f300.svg",
+   "imgs": [
+    "emoji/1f300.svg"
+   ],
+   "nome": "Hurricane",
+   "audio": "v012/en/pais-hurricane.mp3",
+   "reacao": "v012/en/charada-hurricane.mp3",
+   "reacaoTexto": "What has an eye but cannot see, and spins with rage?",
+   "pre": 103,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 309,
+   "charada": "What has an eye but cannot see, and spins with rage?",
+   "from": 14092
+  },
+  {
+   "tipo": "outro",
+   "audio": "v012/en/outro.mp3",
+   "dur": 467,
+   "from": 14401
+  }
+ ]
+}

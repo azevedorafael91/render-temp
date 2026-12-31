@@ -1,0 +1,544 @@
+{
+ "jogadores": {
+  "neymar": {
+   "arquivo": "Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Bryan Berlin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg/960px-Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg",
+   "local": "v015/img/jogadores/neymar.jpg"
+  },
+  "messi": {
+   "arquivo": "Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Bryan Berlin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/960px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+   "local": "v015/img/jogadores/messi.jpg"
+  },
+  "cristiano-ronaldo": {
+   "arquivo": "Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Bryan Berlin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/960px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+   "local": "v015/img/jogadores/cristiano-ronaldo.jpg"
+  },
+  "mbappe": {
+   "arquivo": "Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Bryan Berlin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg/960px-Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
+   "local": "v015/img/jogadores/mbappe.jpg"
+  },
+  "vinicius-junior": {
+   "arquivo": "Vinícius_Júnior_Brazil_V_Morocco_13_June_2026-207_(cropped).jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Bryan Berlin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg/960px-Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_(cropped).jpg",
+   "local": "v015/img/jogadores/vinicius-junior.jpg"
+  },
+  "haaland": {
+   "arquivo": "Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Bryan Berlin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg/960px-Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg",
+   "local": "v015/img/jogadores/haaland.jpg"
+  },
+  "ronaldinho": {
+   "arquivo": "2019_-_Press_conferences_-_Day_1_ENX_6950_(49019873887)_(cropped).jpg",
+   "licenca": "CC BY 2.0",
+   "autor": "Web Summit",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2019_-_Press_conferences_-_Day_1_ENX_6950_%2849019873887%29_%28cropped%29.jpg/960px-2019_-_Press_conferences_-_Day_1_ENX_6950_%2849019873887%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:2019_-_Press_conferences_-_Day_1_ENX_6950_(49019873887)_(cropped).jpg",
+   "local": "v015/img/jogadores/ronaldinho.jpg"
+  },
+  "kaka": {
+   "arquivo": "Kaká_visited_Stadium_St._Petersburg.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "autor": "Евгений Асмолов",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Kak%C3%A1_visited_Stadium_St._Petersburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Kak%C3%A1_visited_Stadium_St._Petersburg.jpg",
+   "local": "v015/img/jogadores/kaka.jpg"
+  },
+  "ibrahimovic": {
+   "arquivo": "Zlatan_Ibrahimović_nyc.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Colleen Sturtevant",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Zlatan_Ibrahimovi%C4%87_nyc.jpg/960px-Zlatan_Ibrahimovi%C4%87_nyc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Zlatan_Ibrahimovi%C4%87_nyc.jpg",
+   "local": "v015/img/jogadores/ibrahimovic.jpg"
+  },
+  "casemiro": {
+   "arquivo": "Casemiro_Brazil_V_Morocco_13_June_2026-76_(cropped).jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Bryan Berlin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg/960px-Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Casemiro_Brazil_V_Morocco_13_June_2026-76_(cropped).jpg",
+   "local": "v015/img/jogadores/casemiro.jpg"
+  },
+  "modric": {
+   "arquivo": "Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Bryan Berlin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg/960px-Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg",
+   "local": "v015/img/jogadores/modric.jpg"
+  },
+  "lewandowski": {
+   "arquivo": "Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Bryan Berlin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg/960px-Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg",
+   "local": "v015/img/jogadores/lewandowski.jpg"
+  },
+  "salah": {
+   "arquivo": "Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_(cropped).jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Bryan Berlin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_%28cropped%29.jpg/960px-Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_(cropped).jpg",
+   "local": "v015/img/jogadores/salah.jpg"
+  },
+  "de-bruyne": {
+   "arquivo": "Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Bryan Berlin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+   "local": "v015/img/jogadores/de-bruyne.jpg"
+  },
+  "griezmann": {
+   "arquivo": "FRA-ARG_(10)_(cropped).jpg",
+   "licenca": "CC BY-SA 3.0",
+   "autor": "Антон Зайцев",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/FRA-ARG_%2810%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:FRA-ARG_(10)_(cropped).jpg",
+   "local": "v015/img/jogadores/griezmann.jpg"
+  },
+  "hulk": {
+   "arquivo": "Spar-Zen2015_(3).jpg",
+   "licenca": "CC BY-SA 3.0",
+   "autor": "Вячеслав Евдокимов",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Spar-Zen2015_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Spar-Zen2015_(3).jpg",
+   "local": "v015/img/jogadores/hulk.jpg"
+  },
+  "gabigol": {
+   "arquivo": "Gabriel_Barbosa_2022.jpg",
+   "licenca": "CC0",
+   "autor": "Arthur Miranda",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Gabriel_Barbosa_2022.jpg/960px-Gabriel_Barbosa_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gabriel_Barbosa_2022.jpg",
+   "local": "v015/img/jogadores/gabigol.jpg"
+  },
+  "thiago-silva": {
+   "arquivo": "20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Thiago_Silva_850_1582.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Granada",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Thiago_Silva_850_1582.jpg/960px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Thiago_Silva_850_1582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Thiago_Silva_850_1582.jpg",
+   "local": "v015/img/jogadores/thiago-silva.jpg"
+  },
+  "luis-suarez": {
+   "arquivo": "Luis_Suárez_2026_(cropped).jpg",
+   "licenca": "Public domain",
+   "autor": "The White House",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Luis_Su%C3%A1rez_2026_%28cropped%29.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Luis_Su%C3%A1rez_2026_(cropped).jpg",
+   "local": "v015/img/jogadores/luis-suarez.jpg"
+  },
+  "di-maria": {
+   "arquivo": "NIG-ARG_(5).jpg",
+   "licenca": "CC BY-SA 3.0",
+   "autor": "Кирилл Венедиктов",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/NIG-ARG_%285%29.jpg/500px-NIG-ARG_%285%29.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:NIG-ARG_(5).jpg",
+   "local": "v015/img/jogadores/di-maria.jpg"
+  },
+  "philippe-coutinho": {
+   "arquivo": "20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Philippe_Coutinho_850_1692.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Granada",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Philippe_Coutinho_850_1692.jpg/500px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Philippe_Coutinho_850_1692.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Philippe_Coutinho_850_1692.jpg",
+   "local": "v015/img/jogadores/philippe-coutinho.jpg"
+  },
+  "bellingham": {
+   "arquivo": "Jude_Bellingham_England_v_Ghana_23_June_2026-061_(cropped).jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Bryan Berlin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Jude_Bellingham_England_v_Ghana_23_June_2026-061_%28cropped%29.jpg/500px-Jude_Bellingham_England_v_Ghana_23_June_2026-061_%28cropped%29.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-061_(cropped).jpg",
+   "local": "v015/img/jogadores/bellingham.jpg"
+  },
+  "richarlison": {
+   "arquivo": "Richarlison_é_homenageado_na_ALES_(10.July.2019)_08_(cropped).jpg",
+   "licenca": "CC BY 2.0",
+   "autor": "Assembleia Legislativa do Espírito Santo",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Richarlison_%C3%A9_homenageado_na_ALES_%2810.July.2019%29_08_%28cropped%29.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Richarlison_%C3%A9_homenageado_na_ALES_(10.July.2019)_08_(cropped).jpg",
+   "local": "v015/img/jogadores/richarlison.jpg"
+  },
+  "roberto-firmino": {
+   "arquivo": "20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Roberto_Firmino_850_1557.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Granada",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Roberto_Firmino_850_1557.jpg/500px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Roberto_Firmino_850_1557.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Roberto_Firmino_850_1557.jpg",
+   "local": "v015/img/jogadores/roberto-firmino.jpg"
+  },
+  "lautaro-martinez": {
+   "arquivo": "Lautaro_Martinez_Argentina_v_Spain_19_July_2026-049_(cropped).jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Bryan Berlin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Lautaro_Martinez_Argentina_v_Spain_19_July_2026-049_%28cropped%29.jpg/500px-Lautaro_Martinez_Argentina_v_Spain_19_July_2026-049_%28cropped%29.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Lautaro_Martinez_Argentina_v_Spain_19_July_2026-049_(cropped).jpg",
+   "local": "v015/img/jogadores/lautaro-martinez.jpg"
+  },
+  "son-heung-min": {
+   "arquivo": "BFA_2023_-2_Heung-Min_Son_(cropped).jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Ujishadow",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/BFA_2023_-2_Heung-Min_Son_%28cropped%29.jpg/500px-BFA_2023_-2_Heung-Min_Son_%28cropped%29.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:BFA_2023_-2_Heung-Min_Son_(cropped).jpg",
+   "local": "v015/img/jogadores/son-heung-min.jpg"
+  },
+  "pogba": {
+   "arquivo": "Paul_Pogba_Cannes_2025.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Gilzetbase",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Paul_Pogba_Cannes_2025.jpg/500px-Paul_Pogba_Cannes_2025.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Paul_Pogba_Cannes_2025.jpg",
+   "local": "v015/img/jogadores/pogba.jpg"
+  },
+  "falcao-garcia": {
+   "arquivo": "Radamel_Falcao_García_en_Millonarios.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Futbolero",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Radamel_Falcao_Garc%C3%ADa_en_Millonarios.jpg/500px-Radamel_Falcao_Garc%C3%ADa_en_Millonarios.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Radamel_Falcao_Garc%C3%ADa_en_Millonarios.jpg",
+   "local": "v015/img/jogadores/falcao-garcia.jpg"
+  },
+  "cavani": {
+   "arquivo": "PALMEIRAS_X_BOCA_JUNIORS_-_COPA_LIBERTADORES_2023_-_53286889335_(cropped_2).jpg",
+   "licenca": "Public domain",
+   "autor": "soccerdigital",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/PALMEIRAS_X_BOCA_JUNIORS_-_COPA_LIBERTADORES_2023_-_53286889335_%28cropped_2%29.jpg/500px-PALMEIRAS_X_BOCA_JUNIORS_-_COPA_LIBERTADORES_2023_-_53286889335_%28cropped_2%29.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:PALMEIRAS_X_BOCA_JUNIORS_-_COPA_LIBERTADORES_2023_-_53286889335_(cropped_2).jpg",
+   "local": "v015/img/jogadores/cavani.jpg"
+  },
+  "diego-costa": {
+   "arquivo": "Iran_and_Spain_match_at_the_FIFA_World_Cup_23.jpg",
+   "licenca": "CC BY 4.0",
+   "autor": "Mahdi Zare/Fars News Agency",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Iran_and_Spain_match_at_the_FIFA_World_Cup_23.jpg/500px-Iran_and_Spain_match_at_the_FIFA_World_Cup_23.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Iran_and_Spain_match_at_the_FIFA_World_Cup_23.jpg",
+   "local": "v015/img/jogadores/diego-costa.jpg"
+  },
+  "jorginho": {
+   "arquivo": "Jorginho,_2021_(cropped).jpg",
+   "licenca": "CC BY-SA 3.0",
+   "autor": "Vyacheslav Yevdokimov",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Jorginho%2C_2021_%28cropped%29.jpg/500px-Jorginho%2C_2021_%28cropped%29.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jorginho,_2021_(cropped).jpg",
+   "local": "v015/img/jogadores/jorginho.jpg"
+  },
+  "pepe": {
+   "arquivo": "Pepe_2018.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "autor": "Анна Нэсси",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Pepe_2018.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pepe_2018.jpg",
+   "local": "v015/img/jogadores/pepe.jpg"
+  },
+  "deco": {
+   "arquivo": "Deco_com_o_Fluminense_em_2013_(cropped).jpg",
+   "licenca": "CC BY 2.0",
+   "autor": "Fotos Flu",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Deco_com_o_Fluminense_em_2013_%28cropped%29.jpg/500px-Deco_com_o_Fluminense_em_2013_%28cropped%29.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Deco_com_o_Fluminense_em_2013_(cropped).jpg",
+   "local": "v015/img/jogadores/deco.jpg"
+  },
+  "thiago-motta": {
+   "arquivo": "Thiago_Motta_Bologna_2023.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Pietro Luca Cassarino",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Thiago_Motta_Bologna_2023.jpg/500px-Thiago_Motta_Bologna_2023.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Thiago_Motta_Bologna_2023.jpg",
+   "local": "v015/img/jogadores/thiago-motta.jpg"
+  },
+  "forlan": {
+   "arquivo": "U10_Diego_Forlán_7524.jpg",
+   "licenca": "CC BY-SA 3.0 at",
+   "autor": "Ailura",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/U10_Diego_Forl%C3%A1n_7524.jpg/500px-U10_Diego_Forl%C3%A1n_7524.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:U10_Diego_Forl%C3%A1n_7524.jpg",
+   "local": "v015/img/jogadores/forlan.jpg"
+  },
+  "seedorf": {
+   "arquivo": "Clarence_Seedorf_Introductory_Press_Conferences,_2_June_2025_-_40_(cropped).jpg",
+   "licenca": "CC BY 4.0",
+   "autor": "فاطمه عموزاد",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Clarence_Seedorf_Introductory_Press_Conferences%2C_2_June_2025_-_40_%28cropped%29.jpg/500px-Clarence_Seedorf_Introductory_Press_Conferences%2C_2_June_2025_-_40_%28cropped%29.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Clarence_Seedorf_Introductory_Press_Conferences,_2_June_2025_-_40_(cropped).jpg",
+   "local": "v015/img/jogadores/seedorf.jpg"
+  },
+  "drogba": {
+   "arquivo": "Didier_Drogba_(2019)_(cropped2).jpg",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Y.Leclercq©",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Didier_Drogba_%282019%29_%28cropped2%29.jpg/500px-Didier_Drogba_%282019%29_%28cropped2%29.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Didier_Drogba_(2019)_(cropped2).jpg",
+   "local": "v015/img/jogadores/drogba.jpg"
+  },
+  "paolo-guerrero": {
+   "arquivo": "Campeonato Carioca - Flamengo - Guerrero (cropped).jpg",
+   "licenca": "CC BY 2.0",
+   "autor": "Agência Brasília",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Campeonato_Carioca_-_Flamengo_-_Guerrero_%28cropped%29.jpg/500px-Campeonato_Carioca_-_Flamengo_-_Guerrero_%28cropped%29.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Campeonato_Carioca_-_Flamengo_-_Guerrero_(cropped).jpg",
+   "local": "v015/img/jogadores/paolo-guerrero.jpg"
+  },
+  "d-alessandro": {
+   "arquivo": "Andrés_D'Alessandro.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "autor": "Agencia de Noticias ANDES",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Andr%C3%A9s_D%27Alessandro.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_D%27Alessandro.jpg",
+   "local": "v015/img/jogadores/d-alessandro.jpg"
+  },
+  "arrascaeta": {
+   "arquivo": "Giorgian_De_Arrascaeta_20171114_AUT_URU_4546_(cropped).jpg",
+   "licenca": "CC BY-SA 3.0 at",
+   "autor": "Ailura",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Giorgian_De_Arrascaeta_20171114_AUT_URU_4546_%28cropped%29.jpg/500px-Giorgian_De_Arrascaeta_20171114_AUT_URU_4546_%28cropped%29.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Giorgian_De_Arrascaeta_20171114_AUT_URU_4546_(cropped).jpg",
+   "local": "v015/img/jogadores/arrascaeta.jpg"
+  }
+ },
+ "clubes": {
+  "santos": {
+   "arquivo": "Santos Futebol Clube logo (with stars and crown).png",
+   "licenca": "Public domain",
+   "autor": "Santos F.C.",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Santos_Futebol_Clube_logo_%28with_stars_and_crown%29.png/330px-Santos_Futebol_Clube_logo_%28with_stars_and_crown%29.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Santos_Futebol_Clube_logo_(with_stars_and_crown).png",
+   "local": "v015/img/clubes/santos.png"
+  },
+  "barcelona": {
+   "arquivo": "Football Club Barcelona Color Update.png",
+   "licenca": "CC0",
+   "autor": "HAMDANI 72",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Football_Club_Barcelona_Color_Update.png/330px-Football_Club_Barcelona_Color_Update.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Football_Club_Barcelona_Color_Update.png",
+   "local": "v015/img/clubes/barcelona.png"
+  },
+  "psg": null,
+  "intermiami": null,
+  "sporting": {
+   "arquivo": "Sporting Clube de Portugal.svg",
+   "licenca": "Public domain",
+   "autor": "Woodbeatcool / Sporting Club de Portugal",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Sporting_Clube_de_Portugal.svg/330px-Sporting_Clube_de_Portugal.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Sporting_Clube_de_Portugal.svg",
+   "local": "v015/img/clubes/sporting.png"
+  },
+  "realmadrid": null,
+  "juventus": {
+   "arquivo": "Juventus FC - logo black (Italy, 2020).svg",
+   "licenca": "Public domain",
+   "autor": "Interbrand – Global Brand Consultancy / Juventus Football Club SpA",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg/330px-Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Juventus_FC_-_logo_black_(Italy,_2020).svg",
+   "local": "v015/img/clubes/juventus.png"
+  },
+  "monaco": null,
+  "flamengo": null,
+  "salzburg": null,
+  "dortmund": {
+   "arquivo": "Borussia Dortmund logo.svg",
+   "licenca": "Public domain",
+   "autor": "Lispir (Lispir)",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Borussia_Dortmund_logo.svg/330px-Borussia_Dortmund_logo.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Borussia_Dortmund_logo.svg",
+   "local": "v015/img/clubes/dortmund.png"
+  },
+  "mancity": null,
+  "gremio": {
+   "arquivo": "Gremio logo.svg",
+   "licenca": "Public domain",
+   "autor": "Grêmio Foot-Ball Porto Alegrense",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Gremio_logo.svg/330px-Gremio_logo.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gremio_logo.svg",
+   "local": "v015/img/clubes/gremio.png"
+  },
+  "saopaulo": {
+   "arquivo": "São Paulo Futebol Clube logo (2022).svg",
+   "licenca": "Public domain",
+   "autor": "São Paulo FC",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/S%C3%A3o_Paulo_Futebol_Clube_logo_%282022%29.svg/330px-S%C3%A3o_Paulo_Futebol_Clube_logo_%282022%29.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_Futebol_Clube_logo_(2022).svg",
+   "local": "v015/img/clubes/saopaulo.png"
+  },
+  "milan": {
+   "arquivo": "Logo of AC Milan.svg",
+   "licenca": "Public domain",
+   "autor": "A.C. Milan Uploaded by Vargklo at en.wikipedia",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Logo_of_AC_Milan.svg/330px-Logo_of_AC_Milan.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Logo_of_AC_Milan.svg",
+   "local": "v015/img/clubes/milan.png"
+  },
+  "ajax": null,
+  "liverpool": null,
+  "manutd": null,
+  "tottenham": null,
+  "bayern": {
+   "arquivo": "FC Bayern München logo (2024).svg",
+   "licenca": "Public domain",
+   "autor": "FC Bayern Munich",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg/330px-FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:FC_Bayern_M%C3%BCnchen_logo_(2024).svg",
+   "local": "v015/img/clubes/bayern.png"
+  },
+  "chelsea": null,
+  "roma": null,
+  "wolfsburg": {
+   "arquivo": "VfL Wolfsburg logo.svg",
+   "licenca": "Public domain",
+   "autor": "VfL Wolfsburg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/VfL_Wolfsburg_logo.svg/330px-VfL_Wolfsburg_logo.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:VfL_Wolfsburg_logo.svg",
+   "local": "v015/img/clubes/wolfsburg.png"
+  },
+  "realsociedad": null,
+  "atletico": null,
+  "porto": null,
+  "zenit": {
+   "arquivo": "FC Zenit 1 star 2015 logo.svg",
+   "licenca": "Public domain",
+   "autor": "FC Zenit Saint Petersburg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/FC_Zenit_1_star_2015_logo.svg/330px-FC_Zenit_1_star_2015_logo.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:FC_Zenit_1_star_2015_logo.svg",
+   "local": "v015/img/clubes/zenit.png"
+  },
+  "galo": {
+   "arquivo": "Clube Atlético Mineiro logo.svg",
+   "licenca": "Public domain",
+   "autor": "Clube Atlético Mineiro",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Clube_Atl%C3%A9tico_Mineiro_logo.svg/330px-Clube_Atl%C3%A9tico_Mineiro_logo.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Clube_Atl%C3%A9tico_Mineiro_logo.svg",
+   "local": "v015/img/clubes/galo.png"
+  },
+  "inter": {
+   "arquivo": "FC Internazionale Milano 2021.svg",
+   "licenca": "Public domain",
+   "autor": "FC Internazionale Milano S.p.A. / Bureau Borsche",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/FC_Internazionale_Milano_2021.svg/330px-FC_Internazionale_Milano_2021.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:FC_Internazionale_Milano_2021.svg",
+   "local": "v015/img/clubes/inter.png"
+  },
+  "fluminense": {
+   "arquivo": "Fluminense logo.gif",
+   "licenca": "Public domain",
+   "autor": "Fluminense Futbol Club",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Fluminense_logo.gif",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fluminense_logo.gif",
+   "local": "v015/img/clubes/fluminense.png"
+  },
+  "benfica": null,
+  "vasco": null,
+  "birmingham": null,
+  "everton": null,
+  "figueirense": null,
+  "hoffenheim": {
+   "arquivo": "TSG Logo-Standard 4c.png",
+   "licenca": "Public domain",
+   "autor": "Template:Lalilu123",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/TSG_Logo-Standard_4c.png/330px-TSG_Logo-Standard_4c.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:TSG_Logo-Standard_4c.png",
+   "local": "v015/img/clubes/hoffenheim.png"
+  },
+  "racing": {
+   "arquivo": "Escudo de Racing Club (2014).svg",
+   "licenca": "Public domain",
+   "autor": "Racing Club de Avellaneda",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Escudo_de_Racing_Club_%282014%29.svg/330px-Escudo_de_Racing_Club_%282014%29.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Escudo_de_Racing_Club_(2014).svg",
+   "local": "v015/img/clubes/racing.png"
+  },
+  "hamburgo": {
+   "arquivo": "Hamburger SV logo.svg",
+   "licenca": "Public domain",
+   "autor": "Hamburger SV",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Hamburger_SV_logo.svg/330px-Hamburger_SV_logo.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hamburger_SV_logo.svg",
+   "local": "v015/img/clubes/hamburgo.png"
+  },
+  "leverkusen": null,
+  "river": {
+   "arquivo": "Club Atlético River Plate logo.svg",
+   "licenca": "Public domain",
+   "autor": "Club Atlético River Plate",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Club_Atl%C3%A9tico_River_Plate_logo.svg/330px-Club_Atl%C3%A9tico_River_Plate_logo.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Club_Atl%C3%A9tico_River_Plate_logo.svg",
+   "local": "v015/img/clubes/river.png"
+  },
+  "napoli": {
+   "arquivo": "SSC Napoli 2024 (deep blue navy).svg",
+   "licenca": "Public domain",
+   "autor": "Logo: SSC Napoli S.p.A. Upload: The White Lion",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/SSC_Napoli_2024_%28deep_blue_navy%29.svg/330px-SSC_Napoli_2024_%28deep_blue_navy%29.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:SSC_Napoli_2024_(deep_blue_navy).svg",
+   "local": "v015/img/clubes/napoli.png"
+  },
+  "verona": null,
+  "arsenal": null,
+  "internacional": {
+   "arquivo": "Escudo do Sport Club Internacional.svg",
+   "licenca": "Public domain",
+   "autor": "Sport Club Internacional",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Escudo_do_Sport_Club_Internacional.svg/330px-Escudo_do_Sport_Club_Internacional.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Escudo_do_Sport_Club_Internacional.svg",
+   "local": "v015/img/clubes/internacional.png"
+  },
+  "botafogo": {
+   "arquivo": "Botafogo de Futebol e Regatas logo.svg",
+   "licenca": "Public domain",
+   "autor": "Botafogo de Futebol e Regatas",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Botafogo_de_Futebol_e_Regatas_logo.svg/330px-Botafogo_de_Futebol_e_Regatas_logo.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Botafogo_de_Futebol_e_Regatas_logo.svg",
+   "local": "v015/img/clubes/botafogo.png"
+  },
+  "marseille": {
+   "arquivo": "Olympique Marseille logo.svg",
+   "licenca": "Public domain",
+   "autor": "Olympique de Marseille",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Olympique_Marseille_logo.svg/330px-Olympique_Marseille_logo.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Olympique_Marseille_logo.svg",
+   "local": "v015/img/clubes/marseille.png"
+  },
+  "galatasaray": {
+   "arquivo": "Galatasaray Sports Club Logo.svg",
+   "licenca": "Public domain",
+   "autor": "Ayet Emin (died on 29 September 1931, Galatasaray Logosunun Doğuşu), Vector draw",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Galatasaray_Sports_Club_Logo.svg/330px-Galatasaray_Sports_Club_Logo.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Galatasaray_Sports_Club_Logo.svg",
+   "local": "v015/img/clubes/galatasaray.png"
+  },
+  "corinthians": null,
+  "defensor": null,
+  "cruzeiro": {
+   "arquivo": "Cruzeiro Esporte Clube (logo).svg",
+   "licenca": "Public domain",
+   "autor": "Cruzeiro Esporte Clube",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Cruzeiro_Esporte_Clube_%28logo%29.svg/330px-Cruzeiro_Esporte_Clube_%28logo%29.svg.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cruzeiro_Esporte_Clube_(logo).svg",
+   "local": "v015/img/clubes/cruzeiro.png"
+  }
+ }
+}

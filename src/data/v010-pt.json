@@ -1,0 +1,2072 @@
+{
+ "lang": "pt",
+ "fps": 24,
+ "leve": true,
+ "v2": true,
+ "musica": "fun-vibe.mp3",
+ "vozes": [
+  [
+   0,
+   333
+  ],
+  [
+   362,
+   407
+  ],
+  [
+   538,
+   583
+  ],
+  [
+   720,
+   765
+  ],
+  [
+   778,
+   823
+  ],
+  [
+   953,
+   998
+  ],
+  [
+   1135,
+   1180
+  ],
+  [
+   1317,
+   1362
+  ],
+  [
+   1499,
+   1544
+  ],
+  [
+   1557,
+   1612
+  ],
+  [
+   1742,
+   1787
+  ],
+  [
+   1924,
+   1969
+  ],
+  [
+   2106,
+   2151
+  ],
+  [
+   2288,
+   2333
+  ],
+  [
+   2346,
+   2403
+  ],
+  [
+   2533,
+   2578
+  ],
+  [
+   2715,
+   2760
+  ],
+  [
+   2897,
+   2942
+  ],
+  [
+   3079,
+   3124
+  ],
+  [
+   3137,
+   3182
+  ],
+  [
+   3312,
+   3357
+  ],
+  [
+   3380,
+   3466
+  ],
+  [
+   3597,
+   3642
+  ],
+  [
+   3779,
+   3824
+  ],
+  [
+   3837,
+   3882
+  ],
+  [
+   4012,
+   4057
+  ],
+  [
+   4194,
+   4239
+  ],
+  [
+   4376,
+   4421
+  ],
+  [
+   4558,
+   4603
+  ],
+  [
+   4616,
+   4661
+  ],
+  [
+   4791,
+   4836
+  ],
+  [
+   4973,
+   5018
+  ],
+  [
+   5155,
+   5200
+  ],
+  [
+   5337,
+   5382
+  ],
+  [
+   5395,
+   5445
+  ],
+  [
+   5575,
+   5620
+  ],
+  [
+   5757,
+   5802
+  ],
+  [
+   5939,
+   5978
+  ],
+  [
+   6115,
+   6160
+  ],
+  [
+   6173,
+   6231
+  ],
+  [
+   6361,
+   6411
+  ],
+  [
+   6548,
+   6593
+  ],
+  [
+   6730,
+   6775
+  ],
+  [
+   6912,
+   6953
+  ],
+  [
+   6966,
+   7011
+  ],
+  [
+   7141,
+   7186
+  ],
+  [
+   7323,
+   7368
+  ],
+  [
+   7381,
+   7426
+  ],
+  [
+   7556,
+   7601
+  ],
+  [
+   7624,
+   7815
+  ],
+  [
+   7970,
+   8015
+  ],
+  [
+   8176,
+   8221
+  ],
+  [
+   8234,
+   8279
+  ],
+  [
+   8433,
+   8479
+  ],
+  [
+   8640,
+   8686
+  ],
+  [
+   8846,
+   8892
+  ],
+  [
+   9052,
+   9103
+  ],
+  [
+   9115,
+   9170
+  ],
+  [
+   9324,
+   9375
+  ],
+  [
+   9536,
+   9581
+  ],
+  [
+   9742,
+   9787
+  ],
+  [
+   9948,
+   9994
+  ],
+  [
+   10007,
+   10064
+  ],
+  [
+   10218,
+   10263
+  ],
+  [
+   10276,
+   10321
+  ],
+  [
+   10475,
+   10520
+  ],
+  [
+   10543,
+   10643
+  ],
+  [
+   10821,
+   10866
+  ],
+  [
+   11051,
+   11097
+  ],
+  [
+   11109,
+   11154
+  ],
+  [
+   11332,
+   11377
+  ],
+  [
+   11562,
+   11607
+  ],
+  [
+   11792,
+   11837
+  ],
+  [
+   12022,
+   12068
+  ],
+  [
+   12080,
+   12125
+  ],
+  [
+   12303,
+   12348
+  ],
+  [
+   12533,
+   12578
+  ],
+  [
+   12763,
+   12808
+  ],
+  [
+   12993,
+   13038
+  ],
+  [
+   13051,
+   13101
+  ],
+  [
+   13279,
+   13324
+  ],
+  [
+   13337,
+   13404
+  ],
+  [
+   13582,
+   13627
+  ],
+  [
+   13640,
+   14075
+  ]
+ ],
+ "lembrete": "✍️ Anote seus acertos!",
+ "shortCta": {
+  "audio": "v010/pt/short-cta.mp3",
+  "dur": 130
+ },
+ "shortGanchos": [
+  {
+   "audio": "v010/pt/short1-gancho.mp3",
+   "dur": 90
+  },
+  {
+   "audio": "v010/pt/short2-gancho.mp3",
+   "dur": 62
+  },
+  {
+   "audio": "v010/pt/short3-gancho.mp3",
+   "dur": 86
+  },
+  {
+   "audio": "v010/pt/short4-gancho.mp3",
+   "dur": 83
+  },
+  {
+   "audio": "v010/pt/short5-gancho.mp3",
+   "dur": 81
+  },
+  {
+   "audio": "v010/pt/short6-gancho.mp3",
+   "dur": 56
+  },
+  {
+   "audio": "v010/pt/short7-gancho.mp3",
+   "dur": 95
+  },
+  {
+   "audio": "v010/pt/short8-gancho.mp3",
+   "dur": 82
+  }
+ ],
+ "total": 14135,
+ "modo": "diferente",
+ "imagemNaPergunta": false,
+ "textos": {
+  "cabecalho": "ACHE O DIFERENTE!",
+  "niveis": {
+   "facil": "FÁCIL",
+   "medio": "MÉDIO",
+   "dificil": "DIFÍCIL",
+   "impossivel": "IMPOSSÍVEL"
+  },
+  "placar": [
+   "0–17: Bom começo",
+   "18–34: Mandou bem",
+   "35–47: Craque!",
+   "48–60: GÊNIO! 🧠"
+  ],
+  "canal": "Choque Mental",
+  "inscrevase": "INSCREVA-SE",
+  "exemplo": "Gato",
+  "unidade": "DESAFIOS"
+ },
+ "cenas": [
+  {
+   "tipo": "intro",
+   "audio": "v010/pt/intro.mp3",
+   "dur": 352,
+   "from": 0
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "audio": "v010/pt/nivel-facil.mp3",
+   "dur": 62,
+   "from": 352
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 1,
+   "total": 60,
+   "iso": "🐶",
+   "img": "emoji/1f436.svg",
+   "imgs": [
+    "emoji/1f436.svg",
+    "emoji/1f431.svg"
+   ],
+   "nome": "Gato",
+   "audio": "v010/pt/pais-gato.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    5,
+    4
+   ],
+   "intruso": 12,
+   "from": 414
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 2,
+   "total": 60,
+   "iso": "🍎",
+   "img": "emoji/1f34e.svg",
+   "imgs": [
+    "emoji/1f34e.svg",
+    "emoji/1f34c.svg"
+   ],
+   "nome": "Banana",
+   "audio": "v010/pt/pais-banana.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    5,
+    4
+   ],
+   "intruso": 11,
+   "from": 596
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 3,
+   "total": 60,
+   "iso": "⚽",
+   "img": "emoji/26bd.svg",
+   "imgs": [
+    "emoji/26bd.svg",
+    "emoji/1f3c0.svg"
+   ],
+   "nome": "Basquete",
+   "audio": "v010/pt/pais-basquete.mp3",
+   "reacao": "v010/pt/reacao-0.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 233,
+   "grade": [
+    5,
+    4
+   ],
+   "intruso": 10,
+   "from": 778
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 4,
+   "total": 60,
+   "iso": "🚗",
+   "img": "emoji/1f697.svg",
+   "imgs": [
+    "emoji/1f697.svg",
+    "emoji/1f6b2.svg"
+   ],
+   "nome": "Bicicleta",
+   "audio": "v010/pt/pais-bicicleta.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    5,
+    4
+   ],
+   "intruso": 9,
+   "from": 1011
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 5,
+   "total": 60,
+   "iso": "🌞",
+   "img": "emoji/1f31e.svg",
+   "imgs": [
+    "emoji/1f31e.svg",
+    "emoji/1f319.svg"
+   ],
+   "nome": "Lua",
+   "audio": "v010/pt/pais-lua.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    5,
+    4
+   ],
+   "intruso": 8,
+   "from": 1193
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 6,
+   "total": 60,
+   "iso": "🐟",
+   "img": "emoji/1f41f.svg",
+   "imgs": [
+    "emoji/1f41f.svg",
+    "emoji/1f419.svg"
+   ],
+   "nome": "Polvo",
+   "audio": "v010/pt/pais-polvo.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    5,
+    4
+   ],
+   "intruso": 7,
+   "from": 1375
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 7,
+   "total": 60,
+   "iso": "🍕",
+   "img": "emoji/1f355.svg",
+   "imgs": [
+    "emoji/1f355.svg",
+    "emoji/1f354.svg"
+   ],
+   "nome": "Hambúrguer",
+   "audio": "v010/pt/pais-hamburguer.mp3",
+   "reacao": "v010/pt/reacao-1.mp3",
+   "reacaoTexto": null,
+   "pre": 61,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 243,
+   "grade": [
+    5,
+    4
+   ],
+   "intruso": 6,
+   "from": 1557
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 8,
+   "total": 60,
+   "iso": "🌳",
+   "img": "emoji/1f333.svg",
+   "imgs": [
+    "emoji/1f333.svg",
+    "emoji/1f335.svg"
+   ],
+   "nome": "Cacto",
+   "audio": "v010/pt/pais-cacto.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    5,
+    4
+   ],
+   "intruso": 5,
+   "from": 1800
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 9,
+   "total": 60,
+   "iso": "🐸",
+   "img": "emoji/1f438.svg",
+   "imgs": [
+    "emoji/1f438.svg",
+    "emoji/1f422.svg"
+   ],
+   "nome": "Tartaruga",
+   "audio": "v010/pt/pais-tartaruga.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    5,
+    4
+   ],
+   "intruso": 4,
+   "from": 1982
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 10,
+   "total": 60,
+   "iso": "⭐",
+   "img": "emoji/2b50.svg",
+   "imgs": [
+    "emoji/2b50.svg",
+    "emoji/2764.svg"
+   ],
+   "nome": "Coração",
+   "audio": "v010/pt/pais-coracao.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    5,
+    4
+   ],
+   "intruso": 3,
+   "from": 2164
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 11,
+   "total": 60,
+   "iso": "🐮",
+   "img": "emoji/1f42e.svg",
+   "imgs": [
+    "emoji/1f42e.svg",
+    "emoji/1f437.svg"
+   ],
+   "nome": "Porco",
+   "audio": "v010/pt/pais-porco.mp3",
+   "reacao": "v010/pt/reacao-2.mp3",
+   "reacaoTexto": null,
+   "pre": 63,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 245,
+   "grade": [
+    5,
+    4
+   ],
+   "intruso": 2,
+   "from": 2346
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 12,
+   "total": 60,
+   "iso": "✈️",
+   "img": "emoji/2708.svg",
+   "imgs": [
+    "emoji/2708.svg",
+    "emoji/1f680.svg"
+   ],
+   "nome": "Foguete",
+   "audio": "v010/pt/pais-foguete.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    5,
+    4
+   ],
+   "intruso": 1,
+   "from": 2591
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 13,
+   "total": 60,
+   "iso": "🎈",
+   "img": "emoji/1f388.svg",
+   "imgs": [
+    "emoji/1f388.svg",
+    "emoji/1f381.svg"
+   ],
+   "nome": "Presente",
+   "audio": "v010/pt/pais-presente.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    5,
+    4
+   ],
+   "intruso": 0,
+   "from": 2773
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 14,
+   "total": 60,
+   "iso": "🦁",
+   "img": "emoji/1f981.svg",
+   "imgs": [
+    "emoji/1f981.svg",
+    "emoji/1f42f.svg"
+   ],
+   "nome": "Tigre",
+   "audio": "v010/pt/pais-tigre.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    5,
+    4
+   ],
+   "intruso": 19,
+   "from": 2955
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 15,
+   "total": 60,
+   "iso": "🍦",
+   "img": "emoji/1f366.svg",
+   "imgs": [
+    "emoji/1f366.svg",
+    "emoji/1f369.svg"
+   ],
+   "nome": "Donut",
+   "audio": "v010/pt/pais-donut.mp3",
+   "reacao": "v010/pt/reacao-ultimo.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 233,
+   "grade": [
+    5,
+    4
+   ],
+   "intruso": 18,
+   "from": 3137
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "audio": "v010/pt/nivel-medio.mp3",
+   "dur": 103,
+   "from": 3370
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 16,
+   "total": 60,
+   "iso": "🐻",
+   "img": "emoji/1f43b.svg",
+   "imgs": [
+    "emoji/1f43b.svg",
+    "emoji/1f428.svg"
+   ],
+   "nome": "Coala",
+   "audio": "v010/pt/pais-coala.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 27,
+   "from": 3473
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 17,
+   "total": 60,
+   "iso": "🍊",
+   "img": "emoji/1f34a.svg",
+   "imgs": [
+    "emoji/1f34a.svg",
+    "emoji/1f351.svg"
+   ],
+   "nome": "Pêssego",
+   "audio": "v010/pt/pais-pessego.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 26,
+   "from": 3655
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 18,
+   "total": 60,
+   "iso": "🐝",
+   "img": "emoji/1f41d.svg",
+   "imgs": [
+    "emoji/1f41d.svg",
+    "emoji/1fab2.svg"
+   ],
+   "nome": "Besouro",
+   "audio": "v010/pt/pais-besouro.mp3",
+   "reacao": "v010/pt/reacao-3.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 233,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 25,
+   "from": 3837
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 19,
+   "total": 60,
+   "iso": "🌻",
+   "img": "emoji/1f33b.svg",
+   "imgs": [
+    "emoji/1f33b.svg",
+    "emoji/1f33c.svg"
+   ],
+   "nome": "Margarida",
+   "audio": "v010/pt/pais-margarida.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 24,
+   "from": 4070
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 20,
+   "total": 60,
+   "iso": "🐴",
+   "img": "emoji/1f434.svg",
+   "imgs": [
+    "emoji/1f434.svg",
+    "emoji/1f984.svg"
+   ],
+   "nome": "Unicórnio",
+   "audio": "v010/pt/pais-unicornio.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 23,
+   "from": 4252
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 21,
+   "total": 60,
+   "iso": "🐳",
+   "img": "emoji/1f433.svg",
+   "imgs": [
+    "emoji/1f433.svg",
+    "emoji/1f42c.svg"
+   ],
+   "nome": "Golfinho",
+   "audio": "v010/pt/pais-golfinho.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 22,
+   "from": 4434
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 22,
+   "total": 60,
+   "iso": "🍇",
+   "img": "emoji/1f347.svg",
+   "imgs": [
+    "emoji/1f347.svg",
+    "emoji/1fad0.svg"
+   ],
+   "nome": "Mirtilo",
+   "audio": "v010/pt/pais-mirtilo.mp3",
+   "reacao": "v010/pt/reacao-4.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 233,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 21,
+   "from": 4616
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 23,
+   "total": 60,
+   "iso": "🦆",
+   "img": "emoji/1f986.svg",
+   "imgs": [
+    "emoji/1f986.svg",
+    "emoji/1f413.svg"
+   ],
+   "nome": "Galo",
+   "audio": "v010/pt/pais-galo.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 20,
+   "from": 4849
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 24,
+   "total": 60,
+   "iso": "🎸",
+   "img": "emoji/1f3b8.svg",
+   "imgs": [
+    "emoji/1f3b8.svg",
+    "emoji/1f3bb.svg"
+   ],
+   "nome": "Violino",
+   "audio": "v010/pt/pais-violino.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 19,
+   "from": 5031
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 25,
+   "total": 60,
+   "iso": "🐁",
+   "img": "emoji/1f401.svg",
+   "imgs": [
+    "emoji/1f401.svg",
+    "emoji/1f439.svg"
+   ],
+   "nome": "Hamster",
+   "audio": "v010/pt/pais-hamster.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 18,
+   "from": 5213
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 26,
+   "total": 60,
+   "iso": "🦊",
+   "img": "emoji/1f98a.svg",
+   "imgs": [
+    "emoji/1f98a.svg",
+    "emoji/1f43a.svg"
+   ],
+   "nome": "Lobo",
+   "audio": "v010/pt/pais-lobo.mp3",
+   "reacao": "v010/pt/reacao-5.mp3",
+   "reacaoTexto": null,
+   "pre": 56,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 238,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 17,
+   "from": 5395
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 27,
+   "total": 60,
+   "iso": "🥕",
+   "img": "emoji/1f955.svg",
+   "imgs": [
+    "emoji/1f955.svg",
+    "emoji/1f336.svg"
+   ],
+   "nome": "Pimenta",
+   "audio": "v010/pt/pais-pimenta.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 16,
+   "from": 5633
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 28,
+   "total": 60,
+   "iso": "🧊",
+   "img": "emoji/1f9ca.svg",
+   "imgs": [
+    "emoji/1f9ca.svg",
+    "emoji/1f48e.svg"
+   ],
+   "nome": "Diamante",
+   "audio": "v010/pt/pais-diamante.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 176,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 15,
+   "from": 5815
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 29,
+   "total": 60,
+   "iso": "🐌",
+   "img": "emoji/1f40c.svg",
+   "imgs": [
+    "emoji/1f40c.svg",
+    "emoji/1f41b.svg"
+   ],
+   "nome": "Lagarta",
+   "audio": "v010/pt/pais-lagarta.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 14,
+   "from": 5991
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 30,
+   "total": 60,
+   "iso": "🍪",
+   "img": "emoji/1f36a.svg",
+   "imgs": [
+    "emoji/1f36a.svg",
+    "emoji/1f960.svg"
+   ],
+   "nome": "Biscoito da sorte",
+   "audio": "v010/pt/pais-biscoito-da-sorte.mp3",
+   "reacao": "v010/pt/reacao-6.mp3",
+   "reacaoTexto": null,
+   "pre": 64,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 251,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 13,
+   "from": 6173
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 31,
+   "total": 60,
+   "iso": "🦓",
+   "img": "emoji/1f993.svg",
+   "imgs": [
+    "emoji/1f993.svg",
+    "emoji/1f434.svg"
+   ],
+   "nome": "Cavalo",
+   "audio": "v010/pt/pais-cavalo.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 12,
+   "from": 6424
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 32,
+   "total": 60,
+   "iso": "🐧",
+   "img": "emoji/1f427.svg",
+   "imgs": [
+    "emoji/1f427.svg",
+    "emoji/1f426.svg"
+   ],
+   "nome": "Passarinho",
+   "audio": "v010/pt/pais-passarinho.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 11,
+   "from": 6606
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 33,
+   "total": 60,
+   "iso": "🌧️",
+   "img": "emoji/1f327.svg",
+   "imgs": [
+    "emoji/1f327.svg",
+    "emoji/26c8.svg"
+   ],
+   "nome": "Tempestade",
+   "audio": "v010/pt/pais-tempestade.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 178,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 10,
+   "from": 6788
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 34,
+   "total": 60,
+   "iso": "🍋",
+   "img": "emoji/1f34b.svg",
+   "imgs": [
+    "emoji/1f34b.svg",
+    "emoji/1f348.svg"
+   ],
+   "nome": "Melão",
+   "audio": "v010/pt/pais-melao.mp3",
+   "reacao": "v010/pt/reacao-7.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 233,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 9,
+   "from": 6966
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 35,
+   "total": 60,
+   "iso": "🐍",
+   "img": "emoji/1f40d.svg",
+   "imgs": [
+    "emoji/1f40d.svg",
+    "emoji/1f98e.svg"
+   ],
+   "nome": "Lagarto",
+   "audio": "v010/pt/pais-lagarto.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 8,
+   "from": 7199
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 36,
+   "total": 60,
+   "iso": "🎃",
+   "img": "emoji/1f383.svg",
+   "imgs": [
+    "emoji/1f383.svg",
+    "emoji/1f34a.svg"
+   ],
+   "nome": "Laranja",
+   "audio": "v010/pt/pais-laranja.mp3",
+   "reacao": "v010/pt/reacao-ultimo.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 233,
+   "grade": [
+    6,
+    5
+   ],
+   "intruso": 7,
+   "from": 7381
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "audio": "v010/pt/nivel-dificil.mp3",
+   "dur": 208,
+   "from": 7614
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 37,
+   "total": 60,
+   "iso": "🕐",
+   "img": "emoji/1f550.svg",
+   "imgs": [
+    "emoji/1f550.svg",
+    "emoji/1f551.svg"
+   ],
+   "nome": "Duas horas",
+   "audio": "v010/pt/pais-duas-horas.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 206,
+   "grade": [
+    7,
+    5
+   ],
+   "intruso": 31,
+   "from": 7822
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 38,
+   "total": 60,
+   "iso": "🌑",
+   "img": "emoji/1f311.svg",
+   "imgs": [
+    "emoji/1f311.svg",
+    "emoji/1f312.svg"
+   ],
+   "nome": "Lua crescente",
+   "audio": "v010/pt/pais-lua-crescente.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 206,
+   "grade": [
+    7,
+    5
+   ],
+   "intruso": 5,
+   "from": 8028
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 39,
+   "total": 60,
+   "iso": "🔴",
+   "img": "emoji/1f534.svg",
+   "imgs": [
+    "emoji/1f534.svg",
+    "emoji/1f7e0.svg"
+   ],
+   "nome": "Bolinha laranja",
+   "audio": "v010/pt/pais-bolinha-laranja.mp3",
+   "reacao": "v010/pt/reacao-0.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 258,
+   "grade": [
+    7,
+    5
+   ],
+   "intruso": 14,
+   "from": 8234
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 40,
+   "total": 60,
+   "iso": "🟦",
+   "img": "emoji/1f7e6.svg",
+   "imgs": [
+    "emoji/1f7e6.svg",
+    "emoji/1f7ea.svg"
+   ],
+   "nome": "Quadrado roxo",
+   "audio": "v010/pt/pais-quadrado-roxo.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 206,
+   "grade": [
+    7,
+    5
+   ],
+   "intruso": 23,
+   "from": 8492
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 41,
+   "total": 60,
+   "iso": "👆",
+   "img": "emoji/1f446.svg",
+   "imgs": [
+    "emoji/1f446.svg",
+    "emoji/1f447.svg"
+   ],
+   "nome": "Dedo para baixo",
+   "audio": "v010/pt/pais-dedo-para-baixo.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 206,
+   "grade": [
+    7,
+    5
+   ],
+   "intruso": 32,
+   "from": 8698
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 42,
+   "total": 60,
+   "iso": "➡️",
+   "img": "emoji/27a1.svg",
+   "imgs": [
+    "emoji/27a1.svg",
+    "emoji/2b05.svg"
+   ],
+   "nome": "Seta para a esquerda",
+   "audio": "v010/pt/pais-seta-para-a-esquerda.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 211,
+   "grade": [
+    7,
+    5
+   ],
+   "intruso": 6,
+   "from": 8904
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 43,
+   "total": 60,
+   "iso": "🙂",
+   "img": "emoji/1f642.svg",
+   "imgs": [
+    "emoji/1f642.svg",
+    "emoji/1f643.svg"
+   ],
+   "nome": "De cabeça para baixo",
+   "audio": "v010/pt/pais-de-cabeca-para-baixo.mp3",
+   "reacao": "v010/pt/reacao-1.mp3",
+   "reacaoTexto": null,
+   "pre": 61,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 273,
+   "grade": [
+    7,
+    5
+   ],
+   "intruso": 15,
+   "from": 9115
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 44,
+   "total": 60,
+   "iso": "😺",
+   "img": "emoji/1f63a.svg",
+   "imgs": [
+    "emoji/1f63a.svg",
+    "emoji/1f638.svg"
+   ],
+   "nome": "Gato rindo",
+   "audio": "v010/pt/pais-gato-rindo.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 206,
+   "grade": [
+    7,
+    5
+   ],
+   "intruso": 24,
+   "from": 9388
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 45,
+   "total": 60,
+   "iso": "💙",
+   "img": "emoji/1f499.svg",
+   "imgs": [
+    "emoji/1f499.svg",
+    "emoji/1f49a.svg"
+   ],
+   "nome": "Coração verde",
+   "audio": "v010/pt/pais-coracao-verde.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 206,
+   "grade": [
+    7,
+    5
+   ],
+   "intruso": 33,
+   "from": 9594
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 46,
+   "total": 60,
+   "iso": "🔒",
+   "img": "emoji/1f512.svg",
+   "imgs": [
+    "emoji/1f512.svg",
+    "emoji/1f513.svg"
+   ],
+   "nome": "Cadeado aberto",
+   "audio": "v010/pt/pais-cadeado-aberto.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 207,
+   "grade": [
+    7,
+    5
+   ],
+   "intruso": 7,
+   "from": 9800
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 47,
+   "total": 60,
+   "iso": "🍏",
+   "img": "emoji/1f34f.svg",
+   "imgs": [
+    "emoji/1f34f.svg",
+    "emoji/1f34e.svg"
+   ],
+   "nome": "Maçã vermelha",
+   "audio": "v010/pt/pais-maca-vermelha.mp3",
+   "reacao": "v010/pt/reacao-2.mp3",
+   "reacaoTexto": null,
+   "pre": 63,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 269,
+   "grade": [
+    7,
+    5
+   ],
+   "intruso": 16,
+   "from": 10007
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 48,
+   "total": 60,
+   "iso": "🌕",
+   "img": "emoji/1f315.svg",
+   "imgs": [
+    "emoji/1f315.svg",
+    "emoji/1f31d.svg"
+   ],
+   "nome": "Lua com rosto",
+   "audio": "v010/pt/pais-lua-com-rosto.mp3",
+   "reacao": "v010/pt/reacao-ultimo.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 257,
+   "grade": [
+    7,
+    5
+   ],
+   "intruso": 25,
+   "from": 10276
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "audio": "v010/pt/nivel-impossivel.mp3",
+   "dur": 116,
+   "from": 10533
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 49,
+   "total": 60,
+   "iso": "😀",
+   "img": "emoji/1f600.svg",
+   "imgs": [
+    "emoji/1f600.svg",
+    "emoji/1f603.svg"
+   ],
+   "nome": "Olhos grandes",
+   "audio": "v010/pt/pais-olhos-grandes.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 168,
+   "segundos": 7,
+   "dur": 230,
+   "grade": [
+    8,
+    6
+   ],
+   "intruso": 12,
+   "from": 10649
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 50,
+   "total": 60,
+   "iso": "😐",
+   "img": "emoji/1f610.svg",
+   "imgs": [
+    "emoji/1f610.svg",
+    "emoji/1f611.svg"
+   ],
+   "nome": "Olhos fechados",
+   "audio": "v010/pt/pais-olhos-fechados.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 168,
+   "segundos": 7,
+   "dur": 230,
+   "grade": [
+    8,
+    6
+   ],
+   "intruso": 11,
+   "from": 10879
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 51,
+   "total": 60,
+   "iso": "🕒",
+   "img": "emoji/1f552.svg",
+   "imgs": [
+    "emoji/1f552.svg",
+    "emoji/1f55e.svg"
+   ],
+   "nome": "Três e meia",
+   "audio": "v010/pt/pais-tres-e-meia.mp3",
+   "reacao": "v010/pt/reacao-3.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 168,
+   "segundos": 7,
+   "dur": 281,
+   "grade": [
+    8,
+    6
+   ],
+   "intruso": 10,
+   "from": 11109
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 52,
+   "total": 60,
+   "iso": "🌖",
+   "img": "emoji/1f316.svg",
+   "imgs": [
+    "emoji/1f316.svg",
+    "emoji/1f317.svg"
+   ],
+   "nome": "Meia lua",
+   "audio": "v010/pt/pais-meia-lua.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 168,
+   "segundos": 7,
+   "dur": 230,
+   "grade": [
+    8,
+    6
+   ],
+   "intruso": 9,
+   "from": 11390
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 53,
+   "total": 60,
+   "iso": "🟧",
+   "img": "emoji/1f7e7.svg",
+   "imgs": [
+    "emoji/1f7e7.svg",
+    "emoji/1f7eb.svg"
+   ],
+   "nome": "Quadrado marrom",
+   "audio": "v010/pt/pais-quadrado-marrom.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 168,
+   "segundos": 7,
+   "dur": 230,
+   "grade": [
+    8,
+    6
+   ],
+   "intruso": 8,
+   "from": 11620
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 54,
+   "total": 60,
+   "iso": "💛",
+   "img": "emoji/1f49b.svg",
+   "imgs": [
+    "emoji/1f49b.svg",
+    "emoji/1f9e1.svg"
+   ],
+   "nome": "Coração laranja",
+   "audio": "v010/pt/pais-coracao-laranja.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 168,
+   "segundos": 7,
+   "dur": 230,
+   "grade": [
+    8,
+    6
+   ],
+   "intruso": 7,
+   "from": 11850
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 55,
+   "total": 60,
+   "iso": "🔵",
+   "img": "emoji/1f535.svg",
+   "imgs": [
+    "emoji/1f535.svg",
+    "emoji/1f7e3.svg"
+   ],
+   "nome": "Bolinha roxa",
+   "audio": "v010/pt/pais-bolinha-roxa.mp3",
+   "reacao": "v010/pt/reacao-4.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 168,
+   "segundos": 7,
+   "dur": 281,
+   "grade": [
+    8,
+    6
+   ],
+   "intruso": 6,
+   "from": 12080
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 56,
+   "total": 60,
+   "iso": "✋",
+   "img": "emoji/270b.svg",
+   "imgs": [
+    "emoji/270b.svg",
+    "emoji/1f91a.svg"
+   ],
+   "nome": "Costas da mão",
+   "audio": "v010/pt/pais-costas-da-mao.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 168,
+   "segundos": 7,
+   "dur": 230,
+   "grade": [
+    8,
+    6
+   ],
+   "intruso": 5,
+   "from": 12361
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 57,
+   "total": 60,
+   "iso": "🐈",
+   "img": "emoji/1f408.svg",
+   "imgs": [
+    "emoji/1f408.svg",
+    "emoji/1f408-200d-2b1b.svg"
+   ],
+   "nome": "Gato preto",
+   "audio": "v010/pt/pais-gato-preto.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 168,
+   "segundos": 7,
+   "dur": 230,
+   "grade": [
+    8,
+    6
+   ],
+   "intruso": 4,
+   "from": 12591
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 58,
+   "total": 60,
+   "iso": "🌲",
+   "img": "emoji/1f332.svg",
+   "imgs": [
+    "emoji/1f332.svg",
+    "emoji/1f333.svg"
+   ],
+   "nome": "Árvore redonda",
+   "audio": "v010/pt/pais-arvore-redonda.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 168,
+   "segundos": 7,
+   "dur": 230,
+   "grade": [
+    8,
+    6
+   ],
+   "intruso": 3,
+   "from": 12821
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 59,
+   "total": 60,
+   "iso": "🔆",
+   "img": "emoji/1f506.svg",
+   "imgs": [
+    "emoji/1f506.svg",
+    "emoji/1f505.svg"
+   ],
+   "nome": "Brilho fraco",
+   "audio": "v010/pt/pais-brilho-fraco.mp3",
+   "reacao": "v010/pt/reacao-5.mp3",
+   "reacaoTexto": null,
+   "pre": 56,
+   "pergunta": 168,
+   "segundos": 7,
+   "dur": 286,
+   "grade": [
+    8,
+    6
+   ],
+   "intruso": 2,
+   "from": 13051
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 60,
+   "total": 60,
+   "iso": "🕖",
+   "img": "emoji/1f556.svg",
+   "imgs": [
+    "emoji/1f556.svg",
+    "emoji/1f557.svg"
+   ],
+   "nome": "Oito horas",
+   "audio": "v010/pt/pais-oito-horas.mp3",
+   "reacao": "v010/pt/reacao-ultimo-final.mp3",
+   "reacaoTexto": null,
+   "pre": 73,
+   "pergunta": 168,
+   "segundos": 7,
+   "dur": 303,
+   "grade": [
+    8,
+    6
+   ],
+   "intruso": 1,
+   "from": 13337
+  },
+  {
+   "tipo": "outro",
+   "audio": "v010/pt/outro.mp3",
+   "dur": 495,
+   "from": 13640
+  }
+ ]
+}

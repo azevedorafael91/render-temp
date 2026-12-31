@@ -1,0 +1,31 @@
+1
+00:00:00,125 --> 00:00:02,741
+DISTÂNCIAS QUE VOCÊ NÃO IMAGINA!
+
+2
+00:00:03,083 --> 00:00:15,011
+Coloque em ordem, do mais próximo para o mais distante: uma viagem de carro até outra cidade, um foguete até a Lua, uma caminhada até a padaria e uma viagem de avião até outro país. Quem vem primeiro?
+
+3
+00:00:17,417 --> 00:00:40,913
+Primeiro, uma caminhada até a padaria, que tem cerca de 0,5 quilômetros. Segundo, uma viagem de carro até outra cidade, que tem cerca de 50 quilômetros. Terceiro, uma viagem de avião até outro país, que tem cerca de 3.000 quilômetros. Quarto, um foguete até a Lua, que tem cerca de 384.000 quilômetros. Uma viagem de foguete até a Lua demora cerca de três dias.
+
+4
+00:00:42,833 --> 00:00:55,961
+Coloque em ordem, do mais próximo para o mais distante: a estrada entre São Paulo e Brasília, a distância entre o Rio de Janeiro e Lisboa, a distância da Terra até a Lua e a estrada entre o Rio de Janeiro e São Paulo. Quem vem primeiro?
+
+5
+00:00:58,375 --> 00:01:24,295
+Primeiro, a estrada entre o Rio de Janeiro e São Paulo, que tem cerca de 430 quilômetros. Segundo, a estrada entre São Paulo e Brasília, que tem cerca de 1.000 quilômetros. Terceiro, a distância entre o Rio de Janeiro e Lisboa, que tem cerca de 7.700 quilômetros. Quarto, a distância da Terra até a Lua, que tem cerca de 384.000 quilômetros. Brasília foi inaugurada em 1960, no meio do Brasil.
+
+6
+00:01:26,208 --> 00:01:40,248
+Coloque em ordem, do mais próximo para o mais distante: a distância entre o Rio de Janeiro e Tóquio, a distância entre Brasília e Nova York, a distância entre Lisboa e Madri e a distância entre o Rio de Janeiro e Buenos Aires. Quem vem primeiro?
+
+7
+00:01:42,667 --> 00:02:11,299
+Primeiro, a distância entre Lisboa e Madri, que tem cerca de 502 quilômetros. Segundo, a distância entre o Rio de Janeiro e Buenos Aires, que tem cerca de 1.964 quilômetros. Terceiro, a distância entre Brasília e Nova York, que tem cerca de 7.650 quilômetros. Quarto, a distância entre o Rio de Janeiro e Tóquio, que tem cerca de 18.500 quilômetros. Um voo direto do Rio a Tóquio não existe hoje: é preciso fazer conexão.
+
+8
+00:02:13,167 --> 00:02:17,631
+Quantos você colocou em ordem certa? Comenta aí e se inscreve!

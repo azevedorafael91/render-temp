@@ -1,0 +1,367 @@
+1
+00:00:00,125 --> 00:00:05,669
+Put it in order! Forty challenges, from easy to impossible. Can you get the order right?
+
+2
+00:00:06,458 --> 00:00:09,650
+Level 1: Easy! Let's get started.
+
+3
+00:00:09,917 --> 00:00:18,293
+Put these in order, from smallest to largest: the ant, the adult African elephant, the house cat and the dog. What comes first?
+
+4
+00:00:24,708 --> 00:00:44,292
+First, the ant, which is about 1 centimeters long. Second, the house cat, which is about 30 centimeters long. Third, the dog, which is about 60 centimeters long. Fourth, the adult African elephant, which is about 300 centimeters long. The African elephant is the largest living land animal today.
+
+5
+00:00:46,208 --> 00:00:54,488
+Put these in order, from oldest to newest: the internet, Gutenberg's printing press, the wheel and paper. What comes first?
+
+6
+00:01:00,917 --> 00:01:19,349
+First, the wheel, which dates to 3500 BC. Second, paper, which dates to 100. Third, Gutenberg's printing press, which dates to 1440. Fourth, the internet, which dates to 1969. The wheel is older than writing itself in several parts of the world.
+
+7
+00:01:21,250 --> 00:01:32,242
+Put these in order, from shortest to tallest: a large tree, the Eiffel Tower, the Statue of Liberty, with its pedestal and a one-story house. What comes first?
+
+8
+00:01:38,667 --> 00:02:01,659
+First, a one-story house, which reaches about 3 meters high. Second, a large tree, which reaches about 30 meters high. Third, the Statue of Liberty, with its pedestal, which reaches about 93 meters high. Fourth, the Eiffel Tower, which reaches about 330 meters high. The Eiffel Tower was built in 1889 for the Paris World's Fair.
+
+9
+00:02:03,583 --> 00:02:10,735
+Put these in order, from slowest to fastest: the cheetah, the dog, the horse and the turtle. What comes first?
+
+10
+00:02:17,167 --> 00:02:40,783
+First, the turtle, which reaches about 0.3 kilometers per hour. Second, the dog, which reaches about 45 kilometers per hour. Third, the horse, which reaches about 70 kilometers per hour. Fourth, the cheetah, which reaches about 100 kilometers per hour. The cheetah is the fastest land animal on the planet, but it can only hold top speed for a few seconds.
+
+11
+00:02:42,708 --> 00:02:51,588
+Put these in order, from lightest to heaviest: the mouse, a large dog, the house cat and the adult African elephant. What comes first?
+
+12
+00:02:58,000 --> 00:03:19,768
+First, the mouse, which weighs about 0.02 kilograms. Second, the house cat, which weighs about 4 kilograms. Third, a large dog, which weighs about 30 kilograms. Fourth, the adult African elephant, which weighs about 5,000 kilograms. The African elephant is the largest living land animal today.
+
+13
+00:03:21,625 --> 00:03:27,001
+How many have you ordered correctly so far? That was 5 rounds! Write it down!
+
+14
+00:03:27,833 --> 00:03:37,601
+Put these in order, from closest to farthest: a car trip to another city, a rocket to the Moon, a walk to the bakery and a flight to another country. What comes first?
+
+15
+00:03:44,000 --> 00:04:05,576
+First, a walk to the bakery, which is about 0.5 kilometers. Second, a car trip to another city, which is about 50 kilometers. Third, a flight to another country, which is about 3,000 kilometers. Fourth, a rocket to the Moon, which is about 384,000 kilometers. A rocket trip to the Moon takes about three days.
+
+16
+00:04:07,500 --> 00:04:15,660
+Put these in order, from shortest to tallest: Tokyo Tower, Mount Everest, a small church and the Burj Khalifa. What comes first?
+
+17
+00:04:22,083 --> 00:04:47,715
+First, a small church, which reaches about 20 meters high. Second, Tokyo Tower, which reaches about 333 meters high. Third, the Burj Khalifa, which reaches about 828 meters high. Fourth, Mount Everest, which reaches about 8,849 meters high. Mount Everest is Earth's highest point, but the Burj Khalifa is the tallest building ever built.
+
+18
+00:04:49,625 --> 00:04:57,353
+Put these in order, from lightest to heaviest: a city bus, the bicycle, the car and the motorcycle. What comes first?
+
+19
+00:05:03,750 --> 00:05:24,486
+First, the bicycle, which weighs about 12 kilograms. Second, the motorcycle, which weighs about 180 kilograms. Third, the car, which weighs about 1,500 kilograms. Fourth, a city bus, which weighs about 12,000 kilograms. A city bus can weigh more than ten times as much as a passenger car.
+
+20
+00:05:26,417 --> 00:05:34,001
+Put these in order, from oldest to newest: the smartphone, the radio, television and the printed book. What comes first?
+
+21
+00:05:40,417 --> 00:06:00,961
+First, the printed book, which dates to 1440. Second, the radio, which dates to 1895. Third, television, which dates to 1927. Fourth, the smartphone, which dates to 2007. The first iPhone, launched in 2007, helped popularize the modern smartphone.
+
+22
+00:06:02,875 --> 00:06:11,155
+Put these in order, from smallest to largest: the blue whale, the great white shark, the dolphin and the shrimp. What comes first?
+
+23
+00:06:17,583 --> 00:06:37,599
+First, the shrimp, which is about 10 centimeters long. Second, the dolphin, which is about 250 centimeters long. Third, the great white shark, which is about 500 centimeters long. Fourth, the blue whale, which is about 2,500 centimeters long. The blue whale is the largest animal that has ever lived on Earth.
+
+24
+00:06:39,458 --> 00:06:48,074
+That is 10 challenges already! If you are doing great, subscribe and hit the bell: new challenge every week. Now it gets harder!
+
+25
+00:06:49,375 --> 00:06:52,759
+Level 2: Medium! Now it heats up.
+
+26
+00:06:53,000 --> 00:07:01,424
+Put these in order, from slowest to fastest: the bicycle, the car, a walking person and a commercial airliner. What comes first?
+
+27
+00:07:08,833 --> 00:07:31,417
+First, a walking person, which reaches about 5 kilometers per hour. Second, the bicycle, which reaches about 20 kilometers per hour. Third, the car, which reaches about 120 kilometers per hour. Fourth, a commercial airliner, which reaches about 900 kilometers per hour. A commercial airliner cruises at about 900 kilometers per hour.
+
+28
+00:07:33,333 --> 00:07:42,813
+Put these in order, from oldest to newest: the Taj Mahal, the Burj Khalifa, the Colosseum and the Statue of Liberty, with its pedestal. What comes first?
+
+29
+00:07:50,250 --> 00:08:09,714
+First, the Colosseum, which dates to 80. Second, the Taj Mahal, which dates to 1653. Third, the Statue of Liberty, with its pedestal, which dates to 1886. Fourth, the Burj Khalifa, which dates to 2010. An emperor built the Taj Mahal in memory of his wife.
+
+30
+00:08:11,625 --> 00:08:20,481
+Put these in order, from lightest to heaviest: the house cat, a large dog, the adult male hippo and the adult male lion. What comes first?
+
+31
+00:08:27,917 --> 00:08:49,781
+First, the house cat, which weighs about 4 kilograms. Second, a large dog, which weighs about 30 kilograms. Third, the adult male lion, which weighs about 190 kilograms. Fourth, the adult male hippo, which weighs about 1,500 kilograms. The hippo spends the day in the water and comes out at night to graze.
+
+32
+00:08:51,708 --> 00:09:02,364
+Put these in order, from shortest to tallest: a five-story building, the Burj Khalifa, the Eiffel Tower and the Statue of Liberty, with its pedestal. What comes first?
+
+33
+00:09:09,792 --> 00:09:34,704
+First, a five-story building, which reaches about 15 meters high. Second, the Statue of Liberty, with its pedestal, which reaches about 93 meters high. Third, the Eiffel Tower, which reaches about 330 meters high. Fourth, the Burj Khalifa, which reaches about 828 meters high. The Statue of Liberty crossed the ocean from France in pieces, packed in crates.
+
+34
+00:09:36,625 --> 00:09:44,857
+Put these in order, from shortest-lived to longest-lived: the horse, the house cat, the dog and the hamster. What comes first?
+
+35
+00:09:52,292 --> 00:10:09,044
+First, the hamster, which lives about 2 years. Second, the dog, which lives about 13 years. Third, the house cat, which lives about 15 years. Fourth, the horse, which lives about 28 years. A horse can live past thirty years old.
+
+36
+00:10:10,917 --> 00:10:15,837
+So, how many have you got right? 15 rounds already! Tell us in the comments.
+
+37
+00:10:16,667 --> 00:10:30,107
+Put these in order, from closest to farthest: the road from São Paulo to Brasília, the distance from Rio de Janeiro to Lisbon, the distance from Earth to the Moon and the road from Rio de Janeiro to São Paulo. What comes first?
+
+38
+00:10:37,542 --> 00:11:05,502
+First, the road from Rio de Janeiro to São Paulo, which is about 430 kilometers. Second, the road from São Paulo to Brasília, which is about 1,000 kilometers. Third, the distance from Rio de Janeiro to Lisbon, which is about 7,700 kilometers. Fourth, the distance from Earth to the Moon, which is about 384,000 kilometers. Brasília was inaugurated in 1960, in the middle of Brazil.
+
+39
+00:11:07,417 --> 00:11:17,041
+Put these in order, from lightest to heaviest: the upright piano, the car, the acoustic guitar and the adult African elephant. What comes first?
+
+40
+00:11:24,458 --> 00:11:45,818
+First, the acoustic guitar, which weighs about 2 kilograms. Second, the upright piano, which weighs about 200 kilograms. Third, the car, which weighs about 1,500 kilograms. Fourth, the adult African elephant, which weighs about 5,000 kilograms. An upright piano almost always has eighty-eight keys.
+
+41
+00:11:47,750 --> 00:11:55,694
+Put these in order, from oldest to newest: the camera, the telephone, television and the personal computer. What comes first?
+
+42
+00:12:03,125 --> 00:12:24,653
+First, the camera, which dates to 1826. Second, the telephone, which dates to 1876. Third, television, which dates to 1927. Fourth, the personal computer, which dates to 1975. The first permanent photograph was taken in 1826 by Frenchman Nicéphore Niépce.
+
+43
+00:12:26,583 --> 00:12:36,087
+Put these in order, from slowest to fastest: the turtle, the peregrine falcon diving, the adult African elephant and the horse. What comes first?
+
+44
+00:12:43,500 --> 00:13:07,404
+First, the turtle, which reaches about 0.3 kilometers per hour. Second, the adult African elephant, which reaches about 25 kilometers per hour. Third, the horse, which reaches about 70 kilometers per hour. Fourth, the peregrine falcon diving, which reaches about 300 kilometers per hour. The peregrine falcon is the fastest animal on Earth when it dives.
+
+45
+00:13:09,333 --> 00:13:17,061
+Put these in order, from smallest to largest: the house cat, the ant, the horse and the mouse. What comes first?
+
+46
+00:13:24,458 --> 00:13:43,682
+First, the ant, which is about 1 centimeters long. Second, the mouse, which is about 10 centimeters long. Third, the house cat, which is about 30 centimeters long. Fourth, the horse, which is about 160 centimeters long. The ant is one of the strongest animals in the world relative to its size.
+
+47
+00:13:45,542 --> 00:13:52,262
+Halfway there, 20 rounds! Have you been counting how many you got right? If you are enjoying it, subscribe to the channel!
+
+48
+00:13:53,542 --> 00:13:57,214
+Level 3: Hard! The numbers get close.
+
+49
+00:13:57,458 --> 00:14:05,738
+Put these in order, from lightest to heaviest: the adult male lion, the wolf, the house cat and the fox. What comes first?
+
+50
+00:14:13,167 --> 00:14:32,703
+First, the house cat, which weighs about 4 kilograms. Second, the fox, which weighs about 6 kilograms. Third, the wolf, which weighs about 40 kilograms. Fourth, the adult male lion, which weighs about 190 kilograms. Wolves live and hunt in groups called packs.
+
+51
+00:14:34,625 --> 00:14:44,369
+Put these in order, from shortest to tallest: Big Ben, Tokyo Tower, the Burj Khalifa and the Statue of Liberty, with its pedestal. What comes first?
+
+52
+00:14:51,792 --> 00:15:15,264
+First, the Statue of Liberty, with its pedestal, which reaches about 93 meters high. Second, Big Ben, which reaches about 96 meters high. Third, Tokyo Tower, which reaches about 333 meters high. Fourth, the Burj Khalifa, which reaches about 828 meters high. The Statue of Liberty and Big Ben are almost the same height.
+
+53
+00:15:17,167 --> 00:15:25,519
+Put these in order, from slowest to fastest: the dolphin, the racehorse, the adult male lion and the cheetah. What comes first?
+
+54
+00:15:32,917 --> 00:15:54,757
+First, the dolphin, which reaches about 35 kilometers per hour. Second, the racehorse, which reaches about 70 kilometers per hour. Third, the adult male lion, which reaches about 80 kilometers per hour. Fourth, the cheetah, which reaches about 100 kilometers per hour. Dolphins swim fast and love leaping out of the water.
+
+55
+00:15:56,667 --> 00:16:06,939
+Put these in order, from oldest to newest: the discovery of Brazil, the Proclamation of the Republic, Brazil's independence and the Moon landing. What comes first?
+
+56
+00:16:14,375 --> 00:16:35,687
+First, the discovery of Brazil, which dates to 1500. Second, Brazil's independence, which dates to 1822. Third, the Proclamation of the Republic, which dates to 1889. Fourth, the Moon landing, which dates to 1969. Brazil became a republic in 1889, after being an empire.
+
+57
+00:16:37,583 --> 00:16:46,367
+Put these in order, from lightest to heaviest: the brown bear, the adult male gorilla, the adult male lion and the tiger. What comes first?
+
+58
+00:16:53,792 --> 00:17:14,888
+First, the adult male gorilla, which weighs about 160 kilograms. Second, the adult male lion, which weighs about 190 kilograms. Third, the tiger, which weighs about 220 kilograms. Fourth, the brown bear, which weighs about 300 kilograms. The tiger is the largest cat in the world.
+
+59
+00:17:16,750 --> 00:17:21,046
+Scoreboard time! That was 25 rounds. How many did you get?
+
+60
+00:17:21,875 --> 00:17:36,779
+Put these in order, from closest to farthest: the distance between Rio de Janeiro and Tokyo, the distance between Brasília and New York, the distance between Lisbon and Madrid and the distance between Rio de Janeiro and Buenos Aires. What comes first?
+
+61
+00:17:44,208 --> 00:18:15,504
+First, the distance between Lisbon and Madrid, which is about 502 kilometers. Second, the distance between Rio de Janeiro and Buenos Aires, which is about 1,964 kilometers. Third, the distance between Brasília and New York, which is about 7,650 kilometers. Fourth, the distance between Rio de Janeiro and Tokyo, which is about 18,500 kilometers. There's no direct flight from Rio to Tokyo today: a layover is required.
+
+62
+00:18:17,417 --> 00:18:26,177
+Put these in order, from shortest-lived to longest-lived: the parrot, the giant tortoise, the dog and the house cat. What comes first?
+
+63
+00:18:33,583 --> 00:18:53,935
+First, the dog, which lives about 13 years. Second, the house cat, which lives about 15 years. Third, the parrot, which lives about 50 years. Fourth, the giant tortoise, which lives about 100 years. Some parrots live so long they get passed down from one generation to the next in the same family.
+
+64
+00:18:55,833 --> 00:19:04,497
+Put these in order, from shortest to tallest: Mount Everest, Mount Kilimanjaro, Aconcagua and Mont Blanc. What comes first?
+
+65
+00:19:11,917 --> 00:19:37,453
+First, Mont Blanc, which reaches about 4,809 meters high. Second, Mount Kilimanjaro, which reaches about 5,895 meters high. Third, Aconcagua, which reaches about 6,961 meters high. Fourth, Mount Everest, which reaches about 8,849 meters high. Aconcagua is the highest point outside of Asia.
+
+66
+00:19:39,375 --> 00:19:48,207
+Put these in order, from lightest to heaviest: a big motorcycle, an SUV, a small car and a small truck. What comes first?
+
+67
+00:19:55,625 --> 00:20:16,265
+First, a big motorcycle, which weighs about 250 kilograms. Second, a small car, which weighs about 1,000 kilograms. Third, an SUV, which weighs about 2,000 kilograms. Fourth, a small truck, which weighs about 7,000 kilograms. An SUV can weigh twice as much as a small car.
+
+68
+00:20:18,167 --> 00:20:25,727
+Put these in order, from oldest to newest: television, the telephone, the radio and the home microwave. What comes first?
+
+69
+00:20:33,125 --> 00:20:53,909
+First, the telephone, which dates to 1876. Second, the radio, which dates to 1895. Third, television, which dates to 1927. Fourth, the home microwave, which dates to 1967. The home microwave oven only reached people's kitchens decades after it was invented.
+
+70
+00:20:56,083 --> 00:20:59,683
+Level 4: Impossible! Only the best get these.
+
+71
+00:20:59,917 --> 00:21:09,085
+Put these in order, from lightest to heaviest: the adult male gorilla, the brown bear, the ostrich and the adult male lion. What comes first?
+
+72
+00:21:17,500 --> 00:21:38,404
+First, the ostrich, which weighs about 100 kilograms. Second, the adult male gorilla, which weighs about 160 kilograms. Third, the adult male lion, which weighs about 190 kilograms. Fourth, the brown bear, which weighs about 300 kilograms. The gorilla is lighter than an adult lion.
+
+73
+00:21:40,333 --> 00:21:50,029
+Put these in order, from shortest to tallest: Big Ben, Tokyo Tower, the Leaning Tower of Pisa and the Statue of Liberty, with its pedestal. What comes first?
+
+74
+00:21:58,458 --> 00:22:21,594
+First, the Leaning Tower of Pisa, which reaches about 55 meters high. Second, the Statue of Liberty, with its pedestal, which reaches about 93 meters high. Third, Big Ben, which reaches about 96 meters high. Fourth, Tokyo Tower, which reaches about 333 meters high. The Statue of Liberty and Big Ben are almost the same height.
+
+75
+00:22:23,500 --> 00:22:32,380
+Put these in order, from slowest to fastest: the brown bear, the cheetah, the adult male lion and the ostrich. What comes first?
+
+76
+00:22:40,792 --> 00:23:02,272
+First, the brown bear, which reaches about 50 kilometers per hour. Second, the ostrich, which reaches about 70 kilometers per hour. Third, the adult male lion, which reaches about 80 kilometers per hour. Fourth, the cheetah, which reaches about 100 kilometers per hour. A brown bear runs almost as fast as a car in the city.
+
+77
+00:23:04,208 --> 00:23:12,152
+Put these in order, from oldest to newest: the electric light bulb, the automobile, the phonograph and the telephone. What comes first?
+
+78
+00:23:20,583 --> 00:23:41,223
+First, the telephone, which dates to 1876. Second, the phonograph, which dates to 1877. Third, the electric light bulb, which dates to 1879. Fourth, the automobile, which dates to 1886. All these inventions were born within less than ten years of each other.
+
+79
+00:23:43,125 --> 00:23:52,461
+Put these in order, from lightest to heaviest: the adult male polar bear, the giant panda, the adult male gorilla and the rhino. What comes first?
+
+80
+00:24:00,875 --> 00:24:24,395
+First, the giant panda, which weighs about 100 kilograms. Second, the adult male gorilla, which weighs about 160 kilograms. Third, the adult male polar bear, which weighs about 450 kilograms. Fourth, the rhino, which weighs about 2,300 kilograms. A rhino can weigh more than twenty times as much as a giant panda.
+
+81
+00:24:26,250 --> 00:24:29,466
+Keep your score! 35 rounds so far.
+
+82
+00:24:30,292 --> 00:24:39,268
+Put these in order, from shortest-lived to longest-lived: the house cat, the bat, the dog and the adult African elephant. What comes first?
+
+83
+00:24:47,667 --> 00:25:06,123
+First, the dog, which lives about 13 years. Second, the house cat, which lives about 15 years. Third, the bat, which lives about 20 years. Fourth, the adult African elephant, which lives about 65 years. The bat is small, but it lives longer than the cat and the dog.
+
+84
+00:25:08,042 --> 00:25:18,242
+Put these in order, from shortest to tallest: the Burj Khalifa, Mount Everest, the International Space Station and an airliner at cruising altitude. What comes first?
+
+85
+00:25:26,667 --> 00:25:51,507
+First, the Burj Khalifa, which reaches about 828 meters high. Second, Mount Everest, which reaches about 8,849 meters high. Third, an airliner at cruising altitude, which reaches about 11,000 meters high. Fourth, the International Space Station, which reaches about 408,000 meters high. A commercial airliner flies higher than Mount Everest.
+
+86
+00:25:53,417 --> 00:26:02,897
+Put these in order, from lightest to heaviest: the giant Pacific octopus, the elephant seal, the great white shark and the sea lion. What comes first?
+
+87
+00:26:11,333 --> 00:26:34,373
+First, the giant Pacific octopus, which weighs about 50 kilograms. Second, the sea lion, which weighs about 300 kilograms. Third, the great white shark, which weighs about 1,100 kilograms. Fourth, the elephant seal, which weighs about 2,000 kilograms. The male elephant seal is one of the largest pinnipeds in the world.
+
+88
+00:26:36,292 --> 00:26:44,452
+Put these in order, from oldest to newest: velcro, the zipper, the Post-it note and adhesive tape. What comes first?
+
+89
+00:26:52,875 --> 00:27:12,267
+First, the zipper, which dates to 1913. Second, adhesive tape, which dates to 1930. Third, velcro, which dates to 1955. Fourth, the Post-it note, which dates to 1980. Velcro was inspired by burr seeds that stuck to a Swiss inventor's clothes.
+
+90
+00:27:14,167 --> 00:27:24,631
+Put these in order, from slowest to fastest: a supersonic jet fighter, the space shuttle during reentry, Earth spinning at the equator and sound in air. What comes first?
+
+91
+00:27:33,042 --> 00:27:59,682
+First, sound in air, which reaches about 1,235 kilometers per hour. Second, Earth spinning at the equator, which reaches about 1,670 kilometers per hour. Third, a supersonic jet fighter, which reaches about 2,000 kilometers per hour. Fourth, the space shuttle during reentry, which reaches about 28,000 kilometers per hour. The Earth spins faster than the speed of sound.
+
+92
+00:28:01,542 --> 00:28:08,334
+So, how many did you order correctly? Tell us in the comments and subscribe to MindBlow for the next challenge!

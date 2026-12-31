@@ -1,0 +1,367 @@
+1
+00:00:00,125 --> 00:00:11,141
+Eighty foods, with no vowels! From breakfast all the way to impossible, including Brazilian classics and seafood. How many can you guess? Grab a pen and keep score!
+
+2
+00:00:11,917 --> 00:00:13,789
+Block 1: Breakfast!
+
+3
+00:00:21,792 --> 00:00:30,096
+Cereal! The first breakfast cereal was created in 1894 by the Kellogg brothers as food for patients at a sanatorium in the United States.
+
+4
+00:00:38,375 --> 00:00:43,943
+Butter! Butter is made by churning cream until the fat separates from the liquid, called buttermilk.
+
+5
+00:00:52,250 --> 00:00:57,050
+Milk! A dairy cow can produce more than twenty-five liters of milk a day.
+
+6
+00:01:05,333 --> 00:01:13,397
+Omelette! The name comes from the French 'omelette', and the dish appears in European recipes as far back as the sixteenth century.
+
+7
+00:01:21,708 --> 00:01:29,316
+Juice! Orange juice only became popular in the United States after scientists created frozen concentrate in the 1940s.
+
+8
+00:01:37,625 --> 00:01:44,201
+Coffee! Brazil has been the world's largest coffee producer and exporter for more than one hundred fifty years.
+
+9
+00:01:52,500 --> 00:01:59,916
+Tapioca! Tapioca is made from cassava starch and is one of the most traditional breakfasts in northeastern Brazil.
+
+10
+00:02:08,208 --> 00:02:14,160
+Chocolate Milk! Chocolate milk powder was created to flavor milk for children who didn't want to drink it plain.
+
+11
+00:02:22,458 --> 00:02:28,770
+Granola! Granola was invented in the nineteenth century in the United States as a health food at a sanatorium.
+
+12
+00:02:37,083 --> 00:02:43,107
+Porridge! Oatmeal porridge is one of humanity's oldest foods, eaten for thousands of years.
+
+13
+00:02:44,000 --> 00:02:46,328
+Block 2: Fast Snacks!
+
+14
+00:02:54,333 --> 00:03:01,389
+Chicken Nugget! The chicken nugget was created by a researcher at Cornell University in the United States in the 1950s.
+
+15
+00:03:09,708 --> 00:03:17,316
+Milkshake! The word milkshake first appeared in 1885, but back then it was an alcoholic drink, not today's cold dessert.
+
+16
+00:03:25,625 --> 00:03:31,889
+Shoestring Fries! Shoestring fries are made from very thin potato strips fried until extra crispy.
+
+17
+00:03:40,208 --> 00:03:47,192
+Coxinha! The coxinha originated in São Paulo in the nineteenth century and is shaped to resemble a chicken leg.
+
+18
+00:03:55,500 --> 00:04:01,692
+Esfiha! The esfiha arrived in Brazil with Lebanese and Syrian immigrants in the early twentieth century.
+
+19
+00:04:10,000 --> 00:04:17,176
+Churros! Churros are fried and then rolled in cinnamon sugar, and are very popular at street fairs in Brazil and Spain.
+
+20
+00:04:25,458 --> 00:04:32,130
+Nachos! Nachos were created in 1943 by a Mexican cook named Ignacio 'Nacho' Anaya.
+
+21
+00:04:40,417 --> 00:04:48,385
+Brazilian Cheese Bread! Pão de queijo originated in Minas Gerais and is made with cassava starch, so it's naturally gluten-free.
+
+22
+00:04:56,667 --> 00:05:03,099
+Grilled Ham and Cheese! Misto quente is the Brazilian version of the grilled ham and cheese sandwich.
+
+23
+00:05:11,417 --> 00:05:19,961
+Loaded Cheeseburger! The X comes from the way Brazilians pronounce the English word 'cheese', used for loaded burgers piled with extra ingredients.
+
+24
+00:05:20,542 --> 00:05:29,158
+That is 20 names already! If you are doing great, subscribe and hit the bell: new challenge every week. Now it gets harder!
+
+25
+00:05:30,458 --> 00:05:33,170
+Block 3: Sweets and Desserts!
+
+26
+00:05:40,167 --> 00:05:47,775
+Brigadeiro! The brigadeiro is named after Brigadier Eduardo Gomes, a Brazilian presidential candidate in 1945.
+
+27
+00:05:55,083 --> 00:06:01,707
+Beijinho! The beijinho is made from condensed milk and coconut and is traditionally topped with a clove.
+
+28
+00:06:09,000 --> 00:06:15,168
+Paçoca! Peanut paçoca has indigenous roots: the word comes from Tupi and means 'to crumble'.
+
+29
+00:06:22,458 --> 00:06:27,450
+Peanut Brittle! Pé-de-moleque is made from roasted peanuts with melted raw sugar.
+
+30
+00:06:34,750 --> 00:06:41,854
+Cheesecake! Cheesecake has roots in Ancient Greece, where it was already served to athletes at the first Olympic Games.
+
+31
+00:06:49,167 --> 00:06:55,119
+Tiramisu! Tiramisu means 'pick me up' in Italian, thanks to the coffee and cocoa that give it a kick.
+
+32
+00:07:02,417 --> 00:07:07,865
+Mousse! Chocolate mousse is whipped with air to get its light, fluffy texture.
+
+33
+00:07:15,167 --> 00:07:21,983
+Pavê! Pavê is built in layers of cookie and cream, just like a tiled floor, which in French is called 'pavé'.
+
+34
+00:07:29,292 --> 00:07:36,948
+Tapioca Pearl Pudding! Brazilian sagu is made from tapioca pearls cooked in wine and is often served with cream at Christmas.
+
+35
+00:07:44,250 --> 00:07:50,226
+Raw Cane Sugar! Rapadura is made from sugarcane juice boiled down until it hardens into blocks.
+
+36
+00:07:51,125 --> 00:07:52,997
+Block 4: Fruits!
+
+37
+00:08:00,000 --> 00:08:05,376
+Guava! Guava is native to tropical America and has more vitamin C than an orange.
+
+38
+00:08:12,667 --> 00:08:20,203
+Passion Fruit! Passion fruit is also used as a natural calming agent, thanks to compounds in its peel and pulp.
+
+39
+00:08:27,500 --> 00:08:33,692
+Cashew Fruit! The cashew fruit is the red, fleshy part; the cashew nut actually grows outside of it.
+
+40
+00:08:41,000 --> 00:08:46,808
+Jabuticaba! The jabuticaba grows straight out of the tree trunk, not on the branches like most fruit.
+
+41
+00:08:54,125 --> 00:09:01,037
+Star Fruit! Star fruit forms a star shape when sliced into rounds, which is where its English name comes from.
+
+42
+00:09:08,333 --> 00:09:13,949
+Lychee! Lychee originated in China and has been grown there for more than two thousand years.
+
+43
+00:09:21,250 --> 00:09:27,634
+Raspberry! The raspberry is a strawberry relative, but it's hollow inside, like a tiny thimble.
+
+44
+00:09:34,917 --> 00:09:41,517
+Fig! The fig isn't technically a fruit: botanically, it's a flower that grows turned inward on itself.
+
+45
+00:09:48,833 --> 00:09:54,737
+Plum! Dried plums are rich in fiber and have been used for centuries as a natural digestive aid.
+
+46
+00:10:02,042 --> 00:10:06,818
+Cantaloupe! Cantaloupe is part of the same family as squash and cucumber.
+
+47
+00:10:07,417 --> 00:10:12,193
+Halfway there! Keeping score? If you're enjoying it, subscribe to the channel!
+
+48
+00:10:13,500 --> 00:10:15,996
+Block 5: Brazilian Food!
+
+49
+00:10:23,000 --> 00:10:29,720
+Feijoada! Feijoada is traditionally served on Saturdays and comes from mixing black beans with various meats.
+
+50
+00:10:37,000 --> 00:10:45,736
+Moqueca Fish Stew! Moqueca is made with coconut milk and palm oil in Bahia, but without them in Espírito Santo, which uses annatto instead.
+
+51
+00:10:53,042 --> 00:10:58,802
+Acarajé! Acarajé is made from black-eyed pea dough fried in palm oil and has African origins.
+
+52
+00:11:06,083 --> 00:11:13,571
+Vatapá! Vatapá is made with bread, dried shrimp, peanuts and coconut milk, and often comes alongside acarajé.
+
+53
+00:11:20,875 --> 00:11:27,643
+Picanha Steak! Picanha is a typically Brazilian cut, barely known by that name outside South America.
+
+54
+00:11:34,958 --> 00:11:40,934
+Garlic Bread! Garlic bread became popular at Brazilian steakhouses as a starter before the meat.
+
+55
+00:11:48,250 --> 00:11:55,666
+Toasted Cassava Flour! Farofa is made from toasted cassava flour and goes with almost every Brazilian lunch.
+
+56
+00:12:02,958 --> 00:12:10,062
+Bean Purée! Tutu de feijão is a bean purée made with cassava flour and seasoning, typical of Minas Gerais.
+
+57
+00:12:17,375 --> 00:12:24,599
+Rice and Beans Dish! Baião de dois mixes rice with cowpeas and is a traditional dish from northeastern Brazil.
+
+58
+00:12:31,917 --> 00:12:38,781
+Brazilian Couscous! Brazilian cuscuz is made from steamed corn flour, very different from Moroccan couscous.
+
+59
+00:12:39,667 --> 00:12:41,947
+Block 6: World Food!
+
+60
+00:12:48,958 --> 00:12:55,726
+Lasagna! Lasagna is one of Italy's oldest pasta dishes, with records dating back to the Middle Ages.
+
+61
+00:13:03,042 --> 00:13:10,170
+Risotto! Risotto is made with arborio rice, which releases starch and turns creamy when stirred constantly.
+
+62
+00:13:17,458 --> 00:13:25,162
+Croquette! The croquette arrived in Europe via France in the nineteenth century and spread across many countries with local variations.
+
+63
+00:13:32,458 --> 00:13:40,114
+Hummus! Hummus is made from mashed chickpeas with tahini, olive oil and lemon, hugely popular across the Middle East.
+
+64
+00:13:47,417 --> 00:13:53,345
+Curry! Curry isn't a single spice, but a blend that varies from region to region across India.
+
+65
+00:14:00,625 --> 00:14:06,961
+Fondue! Cheese fondue originated in Switzerland as a way to use up hard cheese and stale bread in winter.
+
+66
+00:14:14,250 --> 00:14:21,498
+Ceviche! Ceviche is raw fish marinated in lime juice, and the citrus acid is what makes the flesh look cooked.
+
+67
+00:14:28,792 --> 00:14:34,888
+Goulash! Goulash is a Hungarian meat stew seasoned with paprika, considered the country's national dish.
+
+68
+00:14:42,208 --> 00:14:48,448
+Baklava! Baklava is made from very thin layers of pastry filled with nuts and honey syrup.
+
+69
+00:14:55,750 --> 00:15:01,726
+Pierogi! Pierogi are boiled Polish dumplings, usually filled with potato, cheese or meat.
+
+70
+00:15:02,625 --> 00:15:04,617
+Block 7: Seafood!
+
+71
+00:15:10,625 --> 00:15:15,497
+Crab! Crabs shed their shell several times throughout their life in order to grow.
+
+72
+00:15:21,792 --> 00:15:28,128
+Lobster! Until the nineteenth century, lobster was considered poor people's food in the United States.
+
+73
+00:15:34,417 --> 00:15:39,913
+Shrimp! Shrimp turn pink when cooked because heat releases the red pigment hidden in their shell.
+
+74
+00:15:46,208 --> 00:15:51,416
+Squid! Squid have three hearts and can change color to camouflage themselves.
+
+75
+00:15:57,708 --> 00:16:02,844
+Oyster! A single oyster can filter more than one hundred fifty liters of water per day.
+
+76
+00:16:09,125 --> 00:16:14,957
+Octopus! The octopus has eight arms and can change its color and texture in a split second.
+
+77
+00:16:21,250 --> 00:16:28,426
+Salmon! Salmon are born in fresh water, migrate to the sea, and return to the very same river to spawn.
+
+78
+00:16:34,708 --> 00:16:41,884
+Cod! The bacalhau eaten in Brazil is actually salted, dried fish, imported mostly from Portugal and Norway.
+
+79
+00:16:48,167 --> 00:16:54,215
+Mussel! Mussels attach themselves to rocks and boat hulls using sturdy threads they produce themselves.
+
+80
+00:17:00,500 --> 00:17:07,244
+Tilapia! Tilapia originated in Africa, but today it's one of the most farmed freshwater fish in the world.
+
+81
+00:17:08,125 --> 00:17:10,477
+Block 8: Impossible!
+
+82
+00:17:16,500 --> 00:17:23,412
+Durian! Durian smells so strong that it's banned in hotels and on public transport in several Asian countries.
+
+83
+00:17:29,708 --> 00:17:37,052
+Natto! Natto is fermented soybeans with a sticky texture, and it's one of Japan's most traditional breakfast dishes.
+
+84
+00:17:43,333 --> 00:17:50,293
+Haggis! Haggis is a Scottish dish made from sheep's offal mixed with oats, considered the country's national dish.
+
+85
+00:17:56,583 --> 00:18:03,039
+Escargot! Escargot is the French name for snails prepared as a dish, usually with butter and garlic.
+
+86
+00:18:09,333 --> 00:18:15,837
+Caviar! True caviar is made from sturgeon fish eggs, and it's one of the most expensive foods in the world.
+
+87
+00:18:22,125 --> 00:18:28,533
+Kimchi! Kimchi is fermented cabbage with chili, and most Korean families have their own version of the recipe.
+
+88
+00:18:34,833 --> 00:18:40,425
+Poutine! Poutine is a Canadian dish of french fries topped with gravy and cheese curds.
+
+89
+00:18:46,708 --> 00:18:52,588
+Tofu! Tofu is made from coagulated soy milk, in a process similar to making cheese.
+
+90
+00:18:58,875 --> 00:19:06,819
+Seitan! Seitan is made from wheat gluten and has been used as a meat substitute by vegetarians for centuries in Japan and China.
+
+91
+00:19:13,125 --> 00:19:21,165
+Wasabi! Real wasabi comes from a rare, expensive root; most of what's sold worldwide is actually dyed horseradish.
+
+92
+00:19:21,750 --> 00:19:28,782
+So, how many out of eighty did you get? Tell us in the comments and subscribe to MindBlow for the next food challenge!

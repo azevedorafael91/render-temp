@@ -1,0 +1,31 @@
+1
+00:00:00,125 --> 00:00:02,861
+VOCÊ CONSEGUE ORDENAR OS ANIMAIS?
+
+2
+00:00:03,208 --> 00:00:11,896
+Coloque em ordem, do menor para o maior tamanho: a formiga, o elefante-africano adulto, o gato doméstico e o cachorro. Quem vem primeiro?
+
+3
+00:00:14,333 --> 00:00:33,077
+Primeiro, a formiga, que mede cerca de 1 centímetros. Segundo, o gato doméstico, que mede cerca de 30 centímetros. Terceiro, o cachorro, que mede cerca de 60 centímetros. Quarto, o elefante-africano adulto, que mede cerca de 300 centímetros. O elefante-africano é o maior animal terrestre vivo hoje.
+
+4
+00:00:35,000 --> 00:00:42,368
+Coloque em ordem, do mais lento para o mais rápido: o guepardo, o cachorro, o cavalo e a tartaruga. Quem vem primeiro?
+
+5
+00:00:44,792 --> 00:01:07,904
+Primeiro, a tartaruga, que chega a cerca de 0,3 quilômetros por hora. Segundo, o cachorro, que chega a cerca de 45 quilômetros por hora. Terceiro, o cavalo, que chega a cerca de 70 quilômetros por hora. Quarto, o guepardo, que chega a cerca de 100 quilômetros por hora. O guepardo é o animal terrestre mais rápido do planeta, mas só mantém a velocidade máxima por poucos segundos.
+
+6
+00:01:09,833 --> 00:01:17,849
+Coloque em ordem, do mais lento para o mais rápido: a bicicleta, o carro, uma pessoa andando e um avião comercial. Quem vem primeiro?
+
+7
+00:01:20,250 --> 00:01:42,306
+Primeiro, uma pessoa andando, que chega a cerca de 5 quilômetros por hora. Segundo, a bicicleta, que chega a cerca de 20 quilômetros por hora. Terceiro, o carro, que chega a cerca de 120 quilômetros por hora. Quarto, um avião comercial, que chega a cerca de 900 quilômetros por hora. Um avião comercial de passageiros voa a cerca de 900 quilômetros por hora em cruzeiro.
+
+8
+00:01:44,167 --> 00:01:48,631
+Quantos você colocou em ordem certa? Comenta aí e se inscreve!

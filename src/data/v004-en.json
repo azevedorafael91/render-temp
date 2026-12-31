@@ -1,0 +1,1689 @@
+{
+ "lang": "en",
+ "fps": 24,
+ "leve": true,
+ "v2": true,
+ "musica": "treasure-hunt.mp3",
+ "vozes": [
+  [
+   0,
+   225
+  ],
+  [
+   254,
+   299
+  ],
+  [
+   382,
+   400
+  ],
+  [
+   502,
+   520
+  ],
+  [
+   546,
+   591
+  ],
+  [
+   673,
+   718
+  ],
+  [
+   807,
+   852
+  ],
+  [
+   941,
+   986
+  ],
+  [
+   1075,
+   1120
+  ],
+  [
+   1133,
+   1191
+  ],
+  [
+   1273,
+   1291
+  ],
+  [
+   1393,
+   1411
+  ],
+  [
+   1513,
+   1532
+  ],
+  [
+   1633,
+   1678
+  ],
+  [
+   1691,
+   1737
+  ],
+  [
+   1819,
+   1864
+  ],
+  [
+   1953,
+   1998
+  ],
+  [
+   2087,
+   2132
+  ],
+  [
+   2221,
+   2266
+  ],
+  [
+   2279,
+   2324
+  ],
+  [
+   2406,
+   2451
+  ],
+  [
+   2540,
+   2558
+  ],
+  [
+   2660,
+   2705
+  ],
+  [
+   2718,
+   2763
+  ],
+  [
+   2845,
+   2890
+  ],
+  [
+   2913,
+   2984
+  ],
+  [
+   3067,
+   3112
+  ],
+  [
+   3201,
+   3220
+  ],
+  [
+   3245,
+   3290
+  ],
+  [
+   3372,
+   3400
+  ],
+  [
+   3492,
+   3512
+  ],
+  [
+   3612,
+   3657
+  ],
+  [
+   3746,
+   3791
+  ],
+  [
+   3804,
+   3849
+  ],
+  [
+   3931,
+   3976
+  ],
+  [
+   4065,
+   4110
+  ],
+  [
+   4199,
+   4219
+  ],
+  [
+   4319,
+   4338
+  ],
+  [
+   4363,
+   4408
+  ],
+  [
+   4490,
+   4535
+  ],
+  [
+   4624,
+   4669
+  ],
+  [
+   4758,
+   4803
+  ],
+  [
+   4892,
+   4908
+  ],
+  [
+   4936,
+   4981
+  ],
+  [
+   5063,
+   5077
+  ],
+  [
+   5183,
+   5228
+  ],
+  [
+   5317,
+   5362
+  ],
+  [
+   5451,
+   5496
+  ],
+  [
+   5509,
+   5554
+  ],
+  [
+   5636,
+   5656
+  ],
+  [
+   5756,
+   5801
+  ],
+  [
+   5890,
+   5935
+  ],
+  [
+   5948,
+   5993
+  ],
+  [
+   6075,
+   6120
+  ],
+  [
+   6143,
+   6292
+  ],
+  [
+   6398,
+   6443
+  ],
+  [
+   6556,
+   6601
+  ],
+  [
+   6614,
+   6672
+  ],
+  [
+   6778,
+   6823
+  ],
+  [
+   6936,
+   6981
+  ],
+  [
+   7094,
+   7139
+  ],
+  [
+   7252,
+   7270
+  ],
+  [
+   7296,
+   7342
+  ],
+  [
+   7448,
+   7493
+  ],
+  [
+   7606,
+   7651
+  ],
+  [
+   7764,
+   7809
+  ],
+  [
+   7922,
+   7940
+  ],
+  [
+   7966,
+   8011
+  ],
+  [
+   8117,
+   8162
+  ],
+  [
+   8275,
+   8320
+  ],
+  [
+   8433,
+   8453
+  ],
+  [
+   8577,
+   8622
+  ],
+  [
+   8635,
+   8680
+  ],
+  [
+   8786,
+   8805
+  ],
+  [
+   8930,
+   8975
+  ],
+  [
+   9088,
+   9133
+  ],
+  [
+   9146,
+   9191
+  ],
+  [
+   9297,
+   9342
+  ],
+  [
+   9365,
+   9451
+  ],
+  [
+   9558,
+   9603
+  ],
+  [
+   9716,
+   9761
+  ],
+  [
+   9774,
+   9819
+  ],
+  [
+   9925,
+   9945
+  ],
+  [
+   10069,
+   10114
+  ],
+  [
+   10227,
+   10246
+  ],
+  [
+   10371,
+   10416
+  ],
+  [
+   10429,
+   10474
+  ],
+  [
+   10580,
+   10603
+  ],
+  [
+   10724,
+   10769
+  ],
+  [
+   10882,
+   10908
+  ],
+  [
+   11026,
+   11071
+  ],
+  [
+   11084,
+   11129
+  ],
+  [
+   11235,
+   11280
+  ],
+  [
+   11293,
+   11350
+  ],
+  [
+   11456,
+   11501
+  ],
+  [
+   11514,
+   11933
+  ]
+ ],
+ "lembrete": "✍️ Keep your score!",
+ "shortCta": {
+  "audio": "v004/en/short-cta.mp3",
+  "dur": 110
+ },
+ "shortGanchos": [
+  {
+   "audio": "v004/en/short1-gancho.mp3",
+   "dur": 79
+  },
+  {
+   "audio": "v004/en/short2-gancho.mp3",
+   "dur": 55
+  },
+  {
+   "audio": "v004/en/short3-gancho.mp3",
+   "dur": 70
+  },
+  {
+   "audio": "v004/en/short4-gancho.mp3",
+   "dur": 74
+  },
+  {
+   "audio": "v004/en/short5-gancho.mp3",
+   "dur": 55
+  },
+  {
+   "audio": "v004/en/short6-gancho.mp3",
+   "dur": 55
+  },
+  {
+   "audio": "v004/en/short7-gancho.mp3",
+   "dur": 72
+  },
+  {
+   "audio": "v004/en/short8-gancho.mp3",
+   "dur": 65
+  }
+ ],
+ "total": 11993,
+ "modo": "sem-vogais",
+ "textos": {
+  "cabecalho": "GUESS THE ANIMAL",
+  "niveis": {
+   "facil": "EASY",
+   "medio": "MEDIUM",
+   "dificil": "HARD",
+   "impossivel": "IMPOSSIBLE"
+  },
+  "placar": [
+   "0–20: Nice start",
+   "21–40: Well done",
+   "41–55: Pro!",
+   "56–70: GENIUS! 🧠"
+  ],
+  "canal": "MindBlow",
+  "inscrevase": "SUBSCRIBE",
+  "exemplo": "Lion",
+  "unidade": "ANIMALS"
+ },
+ "cenas": [
+  {
+   "tipo": "intro",
+   "audio": "v004/en/intro.mp3",
+   "dur": 244,
+   "from": 0
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "audio": "v004/en/nivel-facil.mp3",
+   "dur": 62,
+   "from": 244
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 1,
+   "total": 70,
+   "iso": "🐶",
+   "img": "emoji/1f436.svg",
+   "nome": "Dog",
+   "audio": "v004/en/pais-dog.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 306
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 2,
+   "total": 70,
+   "iso": "🐱",
+   "img": "emoji/1f431.svg",
+   "nome": "Cat",
+   "audio": "v004/en/pais-cat.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 426
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 3,
+   "total": 70,
+   "iso": "🐭",
+   "img": "emoji/1f42d.svg",
+   "nome": "Mouse",
+   "audio": "v004/en/pais-mouse.mp3",
+   "reacao": "v004/en/reacao-0.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 546
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 4,
+   "total": 70,
+   "iso": "🐰",
+   "img": "emoji/1f430.svg",
+   "nome": "Rabbit",
+   "audio": "v004/en/pais-rabbit.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 731
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 5,
+   "total": 70,
+   "iso": "🦁",
+   "img": "emoji/1f981.svg",
+   "nome": "Lion",
+   "audio": "v004/en/pais-lion.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 865
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 6,
+   "total": 70,
+   "iso": "🐯",
+   "img": "emoji/1f42f.svg",
+   "nome": "Tiger",
+   "audio": "v004/en/pais-tiger.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 999
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 7,
+   "total": 70,
+   "iso": "🐻",
+   "img": "emoji/1f43b.svg",
+   "nome": "Bear",
+   "audio": "v004/en/pais-bear.mp3",
+   "reacao": "v004/en/reacao-1.mp3",
+   "pre": 64,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 184,
+   "from": 1133
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 8,
+   "total": 70,
+   "iso": "🐷",
+   "img": "emoji/1f437.svg",
+   "nome": "Pig",
+   "audio": "v004/en/pais-pig.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 1317
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 9,
+   "total": 70,
+   "iso": "🐮",
+   "img": "emoji/1f42e.svg",
+   "nome": "Cow",
+   "audio": "v004/en/pais-cow.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 1437
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 10,
+   "total": 70,
+   "iso": "🐸",
+   "img": "emoji/1f438.svg",
+   "nome": "Frog",
+   "audio": "v004/en/pais-frog.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 1557
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 11,
+   "total": 70,
+   "iso": "🐵",
+   "img": "emoji/1f435.svg",
+   "nome": "Monkey",
+   "audio": "v004/en/pais-monkey.mp3",
+   "reacao": "v004/en/reacao-2.mp3",
+   "pre": 52,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 186,
+   "from": 1691
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 12,
+   "total": 70,
+   "iso": "🐔",
+   "img": "emoji/1f414.svg",
+   "nome": "Chicken",
+   "audio": "v004/en/pais-chicken.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 1877
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 13,
+   "total": 70,
+   "iso": "🐴",
+   "img": "emoji/1f434.svg",
+   "nome": "Horse",
+   "audio": "v004/en/pais-horse.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 2011
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 14,
+   "total": 70,
+   "iso": "🐘",
+   "img": "emoji/1f418.svg",
+   "nome": "Elephant",
+   "audio": "v004/en/pais-elephant.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 2145
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 15,
+   "total": 70,
+   "iso": "🐟",
+   "img": "emoji/1f41f.svg",
+   "nome": "Fish",
+   "audio": "v004/en/pais-fish.mp3",
+   "reacao": "v004/en/reacao-3.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 2279
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 16,
+   "total": 70,
+   "iso": "🦆",
+   "img": "emoji/1f986.svg",
+   "nome": "Duck",
+   "audio": "v004/en/pais-duck.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 2464
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 17,
+   "total": 70,
+   "iso": "🐍",
+   "img": "emoji/1f40d.svg",
+   "nome": "Snake",
+   "audio": "v004/en/pais-snake.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 2584
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 18,
+   "total": 70,
+   "iso": "🐑",
+   "img": "emoji/1f411.svg",
+   "nome": "Sheep",
+   "audio": "v004/en/pais-sheep.mp3",
+   "reacao": "v004/en/reacao-ultimo.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 2718
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "audio": "v004/en/nivel-medio.mp3",
+   "dur": 88,
+   "from": 2903
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 19,
+   "total": 70,
+   "iso": "🦒",
+   "img": "emoji/1f992.svg",
+   "nome": "Giraffe",
+   "audio": "v004/en/pais-giraffe.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 2991
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 20,
+   "total": 70,
+   "iso": "🦓",
+   "img": "emoji/1f993.svg",
+   "nome": "Zebra",
+   "audio": "v004/en/pais-zebra.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 3125
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 21,
+   "total": 70,
+   "iso": "🐊",
+   "img": "emoji/1f40a.svg",
+   "nome": "Crocodile",
+   "audio": "v004/en/pais-crocodile.mp3",
+   "reacao": "v004/en/reacao-4.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 171,
+   "from": 3245
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 22,
+   "total": 70,
+   "iso": "🐢",
+   "img": "emoji/1f422.svg",
+   "nome": "Turtle",
+   "audio": "v004/en/pais-turtle.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 3416
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 23,
+   "total": 70,
+   "iso": "🐬",
+   "img": "emoji/1f42c.svg",
+   "nome": "Dolphin",
+   "audio": "v004/en/pais-dolphin.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 3536
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 24,
+   "total": 70,
+   "iso": "🦈",
+   "img": "emoji/1f988.svg",
+   "nome": "Shark",
+   "audio": "v004/en/pais-shark.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 3670
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 25,
+   "total": 70,
+   "iso": "🐙",
+   "img": "emoji/1f419.svg",
+   "nome": "Octopus",
+   "audio": "v004/en/pais-octopus.mp3",
+   "reacao": "v004/en/reacao-5.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 3804
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 26,
+   "total": 70,
+   "iso": "🦀",
+   "img": "emoji/1f980.svg",
+   "nome": "Crab",
+   "audio": "v004/en/pais-crab.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 3989
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 27,
+   "total": 70,
+   "iso": "🦉",
+   "img": "emoji/1f989.svg",
+   "nome": "Owl",
+   "audio": "v004/en/pais-owl.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 4123
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 28,
+   "total": 70,
+   "iso": "🦅",
+   "img": "emoji/1f985.svg",
+   "nome": "Eagle",
+   "audio": "v004/en/pais-eagle.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 4243
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 29,
+   "total": 70,
+   "iso": "🐧",
+   "img": "emoji/1f427.svg",
+   "nome": "Penguin",
+   "audio": "v004/en/pais-penguin.mp3",
+   "reacao": "v004/en/reacao-6.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 4363
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 30,
+   "total": 70,
+   "iso": "🦜",
+   "img": "emoji/1f99c.svg",
+   "nome": "Parrot",
+   "audio": "v004/en/pais-parrot.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 4548
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 31,
+   "total": 70,
+   "iso": "🦋",
+   "img": "emoji/1f98b.svg",
+   "nome": "Butterfly",
+   "audio": "v004/en/pais-butterfly.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 4682
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 32,
+   "total": 70,
+   "iso": "🐝",
+   "img": "emoji/1f41d.svg",
+   "nome": "Bee",
+   "audio": "v004/en/pais-bee.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 120,
+   "from": 4816
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 33,
+   "total": 70,
+   "iso": "🐜",
+   "img": "emoji/1f41c.svg",
+   "nome": "Ant",
+   "audio": "v004/en/pais-ant.mp3",
+   "reacao": "v004/en/reacao-7.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 171,
+   "from": 4936
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 34,
+   "total": 70,
+   "iso": "🕷️",
+   "img": "emoji/1f577.svg",
+   "nome": "Spider",
+   "audio": "v004/en/pais-spider.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 5107
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 35,
+   "total": 70,
+   "iso": "🦊",
+   "img": "emoji/1f98a.svg",
+   "nome": "Fox",
+   "audio": "v004/en/pais-fox.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 5241
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 36,
+   "total": 70,
+   "iso": "🐺",
+   "img": "emoji/1f43a.svg",
+   "nome": "Wolf",
+   "audio": "v004/en/pais-wolf.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 5375
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 37,
+   "total": 70,
+   "iso": "🐨",
+   "img": "emoji/1f428.svg",
+   "nome": "Koala",
+   "audio": "v004/en/pais-koala.mp3",
+   "reacao": "v004/en/reacao-0.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 171,
+   "from": 5509
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 38,
+   "total": 70,
+   "iso": "🐼",
+   "img": "emoji/1f43c.svg",
+   "nome": "Panda",
+   "audio": "v004/en/pais-panda.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 5680
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 39,
+   "total": 70,
+   "iso": "🦘",
+   "img": "emoji/1f998.svg",
+   "nome": "Kangaroo",
+   "audio": "v004/en/pais-kangaroo.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 134,
+   "from": 5814
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 40,
+   "total": 70,
+   "iso": "🐫",
+   "img": "emoji/1f42b.svg",
+   "nome": "Camel",
+   "audio": "v004/en/pais-camel.mp3",
+   "reacao": "v004/en/reacao-ultimo.mp3",
+   "pre": 51,
+   "pergunta": 72,
+   "segundos": 3,
+   "dur": 185,
+   "from": 5948
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "audio": "v004/en/nivel-dificil.mp3",
+   "dur": 165,
+   "from": 6133
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 41,
+   "total": 70,
+   "iso": "🦏",
+   "img": "emoji/1f98f.svg",
+   "nome": "Rhinoceros",
+   "audio": "v004/en/pais-rhinoceros.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 6298
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 42,
+   "total": 70,
+   "iso": "🦛",
+   "img": "emoji/1f99b.svg",
+   "nome": "Hippopotamus",
+   "audio": "v004/en/pais-hippopotamus.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 6456
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 43,
+   "total": 70,
+   "iso": "🦩",
+   "img": "emoji/1f9a9.svg",
+   "nome": "Flamingo",
+   "audio": "v004/en/pais-flamingo.mp3",
+   "reacao": "v004/en/reacao-1.mp3",
+   "pre": 64,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 222,
+   "from": 6614
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 44,
+   "total": 70,
+   "iso": "🦚",
+   "img": "emoji/1f99a.svg",
+   "nome": "Peacock",
+   "audio": "v004/en/pais-peacock.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 6836
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 45,
+   "total": 70,
+   "iso": "🦔",
+   "img": "emoji/1f994.svg",
+   "nome": "Hedgehog",
+   "audio": "v004/en/pais-hedgehog.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 6994
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 46,
+   "total": 70,
+   "iso": "🦇",
+   "img": "emoji/1f987.svg",
+   "nome": "Bat",
+   "audio": "v004/en/pais-bat.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 144,
+   "from": 7152
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 47,
+   "total": 70,
+   "iso": "🐌",
+   "img": "emoji/1f40c.svg",
+   "nome": "Snail",
+   "audio": "v004/en/pais-snail.mp3",
+   "reacao": "v004/en/reacao-2.mp3",
+   "pre": 52,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 210,
+   "from": 7296
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 48,
+   "total": 70,
+   "iso": "🦎",
+   "img": "emoji/1f98e.svg",
+   "nome": "Lizard",
+   "audio": "v004/en/pais-lizard.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 7506
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 49,
+   "total": 70,
+   "iso": "🐿️",
+   "img": "emoji/1f43f.svg",
+   "nome": "Squirrel",
+   "audio": "v004/en/pais-squirrel.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 7664
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 50,
+   "total": 70,
+   "iso": "🦦",
+   "img": "emoji/1f9a6.svg",
+   "nome": "Otter",
+   "audio": "v004/en/pais-otter.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 144,
+   "from": 7822
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 51,
+   "total": 70,
+   "iso": "🦥",
+   "img": "emoji/1f9a5.svg",
+   "nome": "Sloth",
+   "audio": "v004/en/pais-sloth.mp3",
+   "reacao": "v004/en/reacao-3.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 7966
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 52,
+   "total": 70,
+   "iso": "🦡",
+   "img": "emoji/1f9a1.svg",
+   "nome": "Badger",
+   "audio": "v004/en/pais-badger.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 8175
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 53,
+   "total": 70,
+   "iso": "🐆",
+   "img": "emoji/1f406.svg",
+   "nome": "Leopard",
+   "audio": "v004/en/pais-leopard.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 144,
+   "from": 8333
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 54,
+   "total": 70,
+   "iso": "🦍",
+   "img": "emoji/1f98d.svg",
+   "nome": "Gorilla",
+   "audio": "v004/en/pais-gorilla.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 8477
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 55,
+   "total": 70,
+   "iso": "🦌",
+   "img": "emoji/1f98c.svg",
+   "nome": "Deer",
+   "audio": "v004/en/pais-deer.mp3",
+   "reacao": "v004/en/reacao-4.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 195,
+   "from": 8635
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 56,
+   "total": 70,
+   "iso": "🦢",
+   "img": "emoji/1f9a2.svg",
+   "nome": "Swan",
+   "audio": "v004/en/pais-swan.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 8830
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 57,
+   "total": 70,
+   "iso": "🐋",
+   "img": "emoji/1f40b.svg",
+   "nome": "Whale",
+   "audio": "v004/en/pais-whale.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 8988
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 58,
+   "total": 70,
+   "iso": "🦭",
+   "img": "emoji/1f9ad.svg",
+   "nome": "Seal",
+   "audio": "v004/en/pais-seal.mp3",
+   "reacao": "v004/en/reacao-ultimo.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 9146
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "audio": "v004/en/nivel-impossivel.mp3",
+   "dur": 103,
+   "from": 9355
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 59,
+   "total": 70,
+   "iso": "🦣",
+   "img": "emoji/1f9a3.svg",
+   "nome": "Mammoth",
+   "audio": "v004/en/pais-mammoth.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 9458
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 60,
+   "total": 70,
+   "iso": "🦤",
+   "img": "emoji/1f9a4.svg",
+   "nome": "Dodo",
+   "audio": "v004/en/pais-dodo.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 9616
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 61,
+   "total": 70,
+   "iso": "🦫",
+   "img": "emoji/1f9ab.svg",
+   "nome": "Beaver",
+   "audio": "v004/en/pais-beaver.mp3",
+   "reacao": "v004/en/reacao-5.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 195,
+   "from": 9774
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 62,
+   "total": 70,
+   "iso": "🦬",
+   "img": "emoji/1f9ac.svg",
+   "nome": "Bison",
+   "audio": "v004/en/pais-bison.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 9969
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 63,
+   "total": 70,
+   "iso": "🦙",
+   "img": "emoji/1f999.svg",
+   "nome": "Llama",
+   "audio": "v004/en/pais-llama.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 144,
+   "from": 10127
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 64,
+   "total": 70,
+   "iso": "🐡",
+   "img": "emoji/1f421.svg",
+   "nome": "Blowfish",
+   "audio": "v004/en/pais-blowfish.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 10271
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 65,
+   "total": 70,
+   "iso": "🦑",
+   "img": "emoji/1f991.svg",
+   "nome": "Squid",
+   "audio": "v004/en/pais-squid.mp3",
+   "reacao": "v004/en/reacao-6.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 195,
+   "from": 10429
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 66,
+   "total": 70,
+   "iso": "🦐",
+   "img": "emoji/1f990.svg",
+   "nome": "Shrimp",
+   "audio": "v004/en/pais-shrimp.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 10624
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 67,
+   "total": 70,
+   "iso": "🦞",
+   "img": "emoji/1f99e.svg",
+   "nome": "Lobster",
+   "audio": "v004/en/pais-lobster.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 144,
+   "from": 10782
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 68,
+   "total": 70,
+   "iso": "🦂",
+   "img": "emoji/1f982.svg",
+   "nome": "Scorpion",
+   "audio": "v004/en/pais-scorpion.mp3",
+   "reacao": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 10926
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 69,
+   "total": 70,
+   "iso": "🐞",
+   "img": "emoji/1f41e.svg",
+   "nome": "Ladybug",
+   "audio": "v004/en/pais-ladybug.mp3",
+   "reacao": "v004/en/reacao-7.mp3",
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 11084
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 70,
+   "total": 70,
+   "iso": "🦗",
+   "img": "emoji/1f997.svg",
+   "nome": "Cricket",
+   "audio": "v004/en/pais-cricket.mp3",
+   "reacao": "v004/en/reacao-ultimo-final.mp3",
+   "pre": 63,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 221,
+   "from": 11293
+  },
+  {
+   "tipo": "outro",
+   "audio": "v004/en/outro.mp3",
+   "dur": 479,
+   "from": 11514
+  }
+ ]
+}

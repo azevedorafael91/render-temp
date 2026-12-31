@@ -1,0 +1,1640 @@
+{
+ "lang": "pt",
+ "fps": 24,
+ "leve": true,
+ "v2": true,
+ "musica": "cued-for-liftoff.mp3",
+ "vozes": [
+  [
+   0,
+   293
+  ],
+  [
+   322,
+   367
+  ],
+  [
+   374,
+   461
+  ],
+  [
+   599,
+   644
+  ],
+  [
+   657,
+   743
+  ],
+  [
+   882,
+   927
+  ],
+  [
+   940,
+   1034
+  ],
+  [
+   1172,
+   1217
+  ],
+  [
+   1230,
+   1326
+  ],
+  [
+   1465,
+   1510
+  ],
+  [
+   1523,
+   1636
+  ],
+  [
+   1774,
+   1819
+  ],
+  [
+   1832,
+   1956
+  ],
+  [
+   2094,
+   2139
+  ],
+  [
+   2162,
+   2248
+  ],
+  [
+   2255,
+   2354
+  ],
+  [
+   2492,
+   2537
+  ],
+  [
+   2550,
+   2636
+  ],
+  [
+   2774,
+   2819
+  ],
+  [
+   2832,
+   2925
+  ],
+  [
+   3063,
+   3108
+  ],
+  [
+   3121,
+   3245
+  ],
+  [
+   3383,
+   3428
+  ],
+  [
+   3441,
+   3533
+  ],
+  [
+   3672,
+   3717
+  ],
+  [
+   3730,
+   3846
+  ],
+  [
+   3985,
+   4030
+  ],
+  [
+   4043,
+   4125
+  ],
+  [
+   4264,
+   4309
+  ],
+  [
+   4322,
+   4435
+  ],
+  [
+   4574,
+   4619
+  ],
+  [
+   4632,
+   4744
+  ],
+  [
+   4882,
+   4927
+  ],
+  [
+   4940,
+   5045
+  ],
+  [
+   5183,
+   5228
+  ],
+  [
+   5241,
+   5344
+  ],
+  [
+   5483,
+   5528
+  ],
+  [
+   5541,
+   5638
+  ],
+  [
+   5776,
+   5821
+  ],
+  [
+   5834,
+   5934
+  ],
+  [
+   6073,
+   6118
+  ],
+  [
+   6131,
+   6230
+  ],
+  [
+   6368,
+   6408
+  ],
+  [
+   6421,
+   6538
+  ],
+  [
+   6676,
+   6721
+  ],
+  [
+   6734,
+   6826
+  ],
+  [
+   6964,
+   7009
+  ],
+  [
+   7022,
+   7131
+  ],
+  [
+   7269,
+   7314
+  ],
+  [
+   7327,
+   7419
+  ],
+  [
+   7557,
+   7602
+  ],
+  [
+   7615,
+   7699
+  ],
+  [
+   7837,
+   7882
+  ],
+  [
+   7895,
+   7988
+  ],
+  [
+   8127,
+   8172
+  ],
+  [
+   8185,
+   8289
+  ],
+  [
+   8427,
+   8472
+  ],
+  [
+   8495,
+   8686
+  ],
+  [
+   8693,
+   8763
+  ],
+  [
+   8925,
+   8970
+  ],
+  [
+   8983,
+   9081
+  ],
+  [
+   9244,
+   9289
+  ],
+  [
+   9302,
+   9400
+  ],
+  [
+   9562,
+   9607
+  ],
+  [
+   9620,
+   9718
+  ],
+  [
+   9881,
+   9926
+  ],
+  [
+   9939,
+   10034
+  ],
+  [
+   10196,
+   10241
+  ],
+  [
+   10254,
+   10348
+  ],
+  [
+   10510,
+   10555
+  ],
+  [
+   10568,
+   10695
+  ],
+  [
+   10858,
+   10903
+  ],
+  [
+   10916,
+   11034
+  ],
+  [
+   11196,
+   11241
+  ],
+  [
+   11254,
+   11354
+  ],
+  [
+   11517,
+   11562
+  ],
+  [
+   11575,
+   11687
+  ],
+  [
+   11850,
+   11895
+  ],
+  [
+   11908,
+   12023
+  ],
+  [
+   12185,
+   12230
+  ],
+  [
+   12243,
+   12348
+  ],
+  [
+   12511,
+   12556
+  ],
+  [
+   12579,
+   12679
+  ],
+  [
+   12685,
+   12793
+  ],
+  [
+   12955,
+   13000
+  ],
+  [
+   13013,
+   13142
+  ],
+  [
+   13304,
+   13344
+  ],
+  [
+   13357,
+   13462
+  ],
+  [
+   13625,
+   13670
+  ],
+  [
+   13683,
+   13789
+  ],
+  [
+   13951,
+   13996
+  ],
+  [
+   14009,
+   14120
+  ],
+  [
+   14283,
+   14328
+  ],
+  [
+   14341,
+   14452
+  ],
+  [
+   14614,
+   14659
+  ],
+  [
+   14672,
+   14795
+  ],
+  [
+   14957,
+   15002
+  ],
+  [
+   15015,
+   15126
+  ],
+  [
+   15288,
+   15333
+  ],
+  [
+   15346,
+   15466
+  ],
+  [
+   15628,
+   15673
+  ],
+  [
+   15686,
+   15792
+  ],
+  [
+   15954,
+   15999
+  ],
+  [
+   16012,
+   16109
+  ],
+  [
+   16272,
+   16317
+  ],
+  [
+   16330,
+   16736
+  ]
+ ],
+ "lembrete": "✍️ Anote seus acertos!",
+ "shortCta": {
+  "audio": "v012/pt/short-cta.mp3",
+  "dur": 130
+ },
+ "shortGanchos": [
+  {
+   "audio": "v012/pt/short1-gancho.mp3",
+   "dur": 88
+  },
+  {
+   "audio": "v012/pt/short2-gancho.mp3",
+   "dur": 62
+  },
+  {
+   "audio": "v012/pt/short3-gancho.mp3",
+   "dur": 78
+  },
+  {
+   "audio": "v012/pt/short4-gancho.mp3",
+   "dur": 83
+  },
+  {
+   "audio": "v012/pt/short5-gancho.mp3",
+   "dur": 81
+  },
+  {
+   "audio": "v012/pt/short6-gancho.mp3",
+   "dur": 56
+  },
+  {
+   "audio": "v012/pt/short7-gancho.mp3",
+   "dur": 95
+  },
+  {
+   "audio": "v012/pt/short8-gancho.mp3",
+   "dur": 82
+  }
+ ],
+ "total": 16796,
+ "modo": "charada",
+ "imagemNaPergunta": false,
+ "textos": {
+  "cabecalho": "O QUE É, O QUE É?",
+  "niveis": {
+   "facil": "FÁCIL",
+   "medio": "MÉDIO",
+   "dificil": "DIFÍCIL",
+   "impossivel": "IMPOSSÍVEL"
+  },
+  "placar": [
+   "0–14: Bom começo",
+   "15–28: Mandou bem",
+   "29–40: Craque!",
+   "41–50: GÊNIO! 🧠"
+  ],
+  "canal": "Choque Mental",
+  "inscrevase": "INSCREVA-SE",
+  "exemplo": "Pente",
+  "unidade": "CHARADAS"
+ },
+ "cenas": [
+  {
+   "tipo": "intro",
+   "audio": "v012/pt/intro.mp3",
+   "dur": 312,
+   "from": 0
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "audio": "v012/pt/nivel-facil.mp3",
+   "dur": 62,
+   "from": 312
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 1,
+   "total": 50,
+   "iso": "🪮",
+   "img": "emoji/1faae.svg",
+   "imgs": [
+    "emoji/1faae.svg"
+   ],
+   "nome": "Pente",
+   "audio": "v012/pt/pais-pente.mp3",
+   "reacao": "v012/pt/charada-pente.mp3",
+   "reacaoTexto": "O que é, o que é? Tem dentes, mas não morde?",
+   "pre": 101,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 283,
+   "charada": "O que é, o que é? Tem dentes, mas não morde?",
+   "from": 374
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 2,
+   "total": 50,
+   "iso": "🌧️",
+   "img": "emoji/1f327.svg",
+   "imgs": [
+    "emoji/1f327.svg"
+   ],
+   "nome": "Chuva",
+   "audio": "v012/pt/pais-chuva.mp3",
+   "reacao": "v012/pt/charada-chuva.mp3",
+   "reacaoTexto": "O que é, o que é? Cai em pé e corre deitado?",
+   "pre": 101,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 283,
+   "charada": "O que é, o que é? Cai em pé e corre deitado?",
+   "from": 657
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 3,
+   "total": 50,
+   "iso": "🕳️",
+   "img": "emoji/1f573.svg",
+   "imgs": [
+    "emoji/1f573.svg"
+   ],
+   "nome": "Buraco",
+   "audio": "v012/pt/pais-buraco.mp3",
+   "reacao": "v012/pt/charada-buraco.mp3",
+   "reacaoTexto": "O que é, o que é? Quanto mais se tira, maior fica?",
+   "pre": 108,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 290,
+   "charada": "O que é, o que é? Quanto mais se tira, maior fica?",
+   "from": 940
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 4,
+   "total": 50,
+   "iso": "🍾",
+   "img": "emoji/1f37e.svg",
+   "imgs": [
+    "emoji/1f37e.svg"
+   ],
+   "nome": "Garrafa",
+   "audio": "v012/pt/pais-garrafa.mp3",
+   "reacao": "v012/pt/charada-garrafa.mp3",
+   "reacaoTexto": "O que é, o que é? Tem pescoço, mas não tem cabeça?",
+   "pre": 111,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 293,
+   "charada": "O que é, o que é? Tem pescoço, mas não tem cabeça?",
+   "from": 1230
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 5,
+   "total": 50,
+   "iso": "🫖",
+   "img": "emoji/1fad6.svg",
+   "imgs": [
+    "emoji/1fad6.svg"
+   ],
+   "nome": "Bule",
+   "audio": "v012/pt/pais-bule.mp3",
+   "reacao": "v012/pt/charada-bule.mp3",
+   "reacaoTexto": "O que é, o que é? Tem asa, mas não voa, tem bico, mas não bica?",
+   "pre": 127,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 309,
+   "charada": "O que é, o que é? Tem asa, mas não voa, tem bico, mas não bica?",
+   "from": 1523
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 6,
+   "total": 50,
+   "iso": "🍍",
+   "img": "emoji/1f34d.svg",
+   "imgs": [
+    "emoji/1f34d.svg"
+   ],
+   "nome": "Abacaxi",
+   "audio": "v012/pt/pais-abacaxi.mp3",
+   "reacao": "v012/pt/charada-abacaxi.mp3",
+   "reacaoTexto": "O que é, o que é? Tem coroa, mas não é rei, tem escamas, mas não é peixe?",
+   "pre": 138,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 320,
+   "charada": "O que é, o que é? Tem coroa, mas não é rei, tem escamas, mas não é peixe?",
+   "from": 1832
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "audio": "v012/pt/nivel-medio.mp3",
+   "dur": 103,
+   "from": 2152
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 7,
+   "total": 50,
+   "iso": "🛁",
+   "img": "emoji/1f6c1.svg",
+   "imgs": [
+    "emoji/1f6c1.svg"
+   ],
+   "nome": "Toalha",
+   "audio": "v012/pt/pais-toalha.mp3",
+   "reacao": "v012/pt/charada-toalha.mp3",
+   "reacaoTexto": "O que é, o que é? Quanto mais seca, mais molhada fica?",
+   "pre": 113,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 295,
+   "charada": "O que é, o que é? Quanto mais seca, mais molhada fica?",
+   "from": 2255
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 8,
+   "total": 50,
+   "iso": "🪡",
+   "img": "emoji/1faa1.svg",
+   "imgs": [
+    "emoji/1faa1.svg"
+   ],
+   "nome": "Agulha",
+   "audio": "v012/pt/pais-agulha.mp3",
+   "reacao": "v012/pt/charada-agulha.mp3",
+   "reacaoTexto": "O que é, o que é? Tem olho, mas não enxerga?",
+   "pre": 100,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 282,
+   "charada": "O que é, o que é? Tem olho, mas não enxerga?",
+   "from": 2550
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 9,
+   "total": 50,
+   "iso": "👤",
+   "img": "emoji/1f464.svg",
+   "imgs": [
+    "emoji/1f464.svg"
+   ],
+   "nome": "Sombra",
+   "audio": "v012/pt/pais-sombra.mp3",
+   "reacao": "v012/pt/charada-sombra.mp3",
+   "reacaoTexto": "O que é, o que é? Passa pela água e não se molha?",
+   "pre": 107,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 289,
+   "charada": "O que é, o que é? Passa pela água e não se molha?",
+   "from": 2832
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 10,
+   "total": 50,
+   "iso": "⌨️",
+   "img": "emoji/2328.svg",
+   "imgs": [
+    "emoji/2328.svg"
+   ],
+   "nome": "Teclado",
+   "audio": "v012/pt/pais-teclado.mp3",
+   "reacao": "v012/pt/charada-teclado.mp3",
+   "reacaoTexto": "O que é, o que é? Tem teclas, mas não é piano, e não abre nenhuma porta?",
+   "pre": 138,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 320,
+   "charada": "O que é, o que é? Tem teclas, mas não é piano, e não abre nenhuma porta?",
+   "from": 3121
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 11,
+   "total": 50,
+   "iso": "🌑",
+   "img": "emoji/1f311.svg",
+   "imgs": [
+    "emoji/1f311.svg"
+   ],
+   "nome": "Escuridão",
+   "audio": "v012/pt/pais-escuridao.mp3",
+   "reacao": "v012/pt/charada-escuridao.mp3",
+   "reacaoTexto": "O que é, o que é? Quanto mais cresce, menos se vê?",
+   "pre": 107,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 289,
+   "charada": "O que é, o que é? Quanto mais cresce, menos se vê?",
+   "from": 3441
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 12,
+   "total": 50,
+   "iso": "🏞️",
+   "img": "emoji/1f3de.svg",
+   "imgs": [
+    "emoji/1f3de.svg"
+   ],
+   "nome": "Rio",
+   "audio": "v012/pt/pais-rio.mp3",
+   "reacao": "v012/pt/charada-rio.mp3",
+   "reacaoTexto": "O que é, o que é? Tem cama, mas não dorme, tem boca, mas não fala?",
+   "pre": 131,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 313,
+   "charada": "O que é, o que é? Tem cama, mas não dorme, tem boca, mas não fala?",
+   "from": 3730
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 13,
+   "total": 50,
+   "iso": "☂️",
+   "img": "emoji/2602.svg",
+   "imgs": [
+    "emoji/2602.svg"
+   ],
+   "nome": "Guarda-chuva",
+   "audio": "v012/pt/pais-guarda-chuva.mp3",
+   "reacao": "v012/pt/charada-guarda-chuva.mp3",
+   "reacaoTexto": "O que é, o que é? Abre quando a chuva cai?",
+   "pre": 97,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 279,
+   "charada": "O que é, o que é? Abre quando a chuva cai?",
+   "from": 4043
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 14,
+   "total": 50,
+   "iso": "🧄",
+   "img": "emoji/1f9c4.svg",
+   "imgs": [
+    "emoji/1f9c4.svg"
+   ],
+   "nome": "Alho",
+   "audio": "v012/pt/pais-alho.mp3",
+   "reacao": "v012/pt/charada-alho.mp3",
+   "reacaoTexto": "O que é, o que é? Tem cabeça e tem dente, não é bicho nem é gente?",
+   "pre": 128,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 310,
+   "charada": "O que é, o que é? Tem cabeça e tem dente, não é bicho nem é gente?",
+   "from": 4322
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 15,
+   "total": 50,
+   "iso": "📛",
+   "img": "emoji/1f4db.svg",
+   "imgs": [
+    "emoji/1f4db.svg"
+   ],
+   "nome": "Nome",
+   "audio": "v012/pt/pais-nome.mp3",
+   "reacao": "v012/pt/charada-nome.mp3",
+   "reacaoTexto": "O que é, o que é? É seu, mas os outros usam mais do que você?",
+   "pre": 126,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 308,
+   "charada": "O que é, o que é? É seu, mas os outros usam mais do que você?",
+   "from": 4632
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 16,
+   "total": 50,
+   "iso": "⏰",
+   "img": "emoji/23f0.svg",
+   "imgs": [
+    "emoji/23f0.svg"
+   ],
+   "nome": "Relógio",
+   "audio": "v012/pt/pais-relogio.mp3",
+   "reacao": "v012/pt/charada-relogio.mp3",
+   "reacaoTexto": "O que é, o que é? Tem ponteiros, mas não aponta para nada?",
+   "pre": 119,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 301,
+   "charada": "O que é, o que é? Tem ponteiros, mas não aponta para nada?",
+   "from": 4940
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 17,
+   "total": 50,
+   "iso": "👟",
+   "img": "emoji/1f45f.svg",
+   "imgs": [
+    "emoji/1f45f.svg"
+   ],
+   "nome": "Sapato",
+   "audio": "v012/pt/pais-sapato.mp3",
+   "reacao": "v012/pt/charada-sapato.mp3",
+   "reacaoTexto": "O que é, o que é? Fica cheio de dia e vazio de noite?",
+   "pre": 118,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 300,
+   "charada": "O que é, o que é? Fica cheio de dia e vazio de noite?",
+   "from": 5241
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 18,
+   "total": 50,
+   "iso": "📖",
+   "img": "emoji/1f4d6.svg",
+   "imgs": [
+    "emoji/1f4d6.svg"
+   ],
+   "nome": "Livro",
+   "audio": "v012/pt/pais-livro.mp3",
+   "reacao": "v012/pt/charada-livro.mp3",
+   "reacaoTexto": "O que é, o que é? Tem muitas folhas, mas não é árvore?",
+   "pre": 111,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 293,
+   "charada": "O que é, o que é? Tem muitas folhas, mas não é árvore?",
+   "from": 5541
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 19,
+   "total": 50,
+   "iso": "⏳",
+   "img": "emoji/23f3.svg",
+   "imgs": [
+    "emoji/23f3.svg"
+   ],
+   "nome": "Tempo",
+   "audio": "v012/pt/pais-tempo.mp3",
+   "reacao": "v012/pt/charada-tempo.mp3",
+   "reacaoTexto": "O que é, o que é? Passa sem ter pernas e nunca volta?",
+   "pre": 115,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 297,
+   "charada": "O que é, o que é? Passa sem ter pernas e nunca volta?",
+   "from": 5834
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 20,
+   "total": 50,
+   "iso": "🤫",
+   "img": "emoji/1f92b.svg",
+   "imgs": [
+    "emoji/1f92b.svg"
+   ],
+   "nome": "Silêncio",
+   "audio": "v012/pt/pais-silencio.mp3",
+   "reacao": "v012/pt/charada-silencio.mp3",
+   "reacaoTexto": "O que é, o que é? Quebra quando você fala o nome dele?",
+   "pre": 113,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 290,
+   "charada": "O que é, o que é? Quebra quando você fala o nome dele?",
+   "from": 6131
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 21,
+   "total": 50,
+   "iso": "🌀",
+   "img": "emoji/1f300.svg",
+   "imgs": [
+    "emoji/1f300.svg"
+   ],
+   "nome": "Furacão",
+   "audio": "v012/pt/pais-furacao.mp3",
+   "reacao": "v012/pt/charada-furacao.mp3",
+   "reacaoTexto": "O que é, o que é? Tem um olho só, gira sem parar e destrói tudo?",
+   "pre": 131,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 313,
+   "charada": "O que é, o que é? Tem um olho só, gira sem parar e destrói tudo?",
+   "from": 6421
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 22,
+   "total": 50,
+   "iso": "🚪",
+   "img": "emoji/1f6aa.svg",
+   "imgs": [
+    "emoji/1f6aa.svg"
+   ],
+   "nome": "Porta",
+   "audio": "v012/pt/pais-porta.mp3",
+   "reacao": "v012/pt/charada-porta.mp3",
+   "reacaoTexto": "O que é, o que é? Vai e vem sem sair do lugar?",
+   "pre": 106,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 288,
+   "charada": "O que é, o que é? Vai e vem sem sair do lugar?",
+   "from": 6734
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 23,
+   "total": 50,
+   "iso": "🤧",
+   "img": "emoji/1f927.svg",
+   "imgs": [
+    "emoji/1f927.svg"
+   ],
+   "nome": "Resfriado",
+   "audio": "v012/pt/pais-resfriado.mp3",
+   "reacao": "v012/pt/charada-resfriado.mp3",
+   "reacaoTexto": "O que é, o que é? Você pega, mas não consegue jogar fora?",
+   "pre": 123,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 305,
+   "charada": "O que é, o que é? Você pega, mas não consegue jogar fora?",
+   "from": 7022
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 24,
+   "total": 50,
+   "iso": "✏️",
+   "img": "emoji/270f.svg",
+   "imgs": [
+    "emoji/270f.svg"
+   ],
+   "nome": "Lápis",
+   "audio": "v012/pt/pais-lapis.mp3",
+   "reacao": "v012/pt/charada-lapis.mp3",
+   "reacaoTexto": "O que é, o que é? Nasce grande e morre pequeno?",
+   "pre": 106,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 288,
+   "charada": "O que é, o que é? Nasce grande e morre pequeno?",
+   "from": 7327
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 25,
+   "total": 50,
+   "iso": "🥚",
+   "img": "emoji/1f95a.svg",
+   "imgs": [
+    "emoji/1f95a.svg"
+   ],
+   "nome": "Letra V",
+   "audio": "v012/pt/pais-letra-v.mp3",
+   "reacao": "v012/pt/charada-letra-v.mp3",
+   "reacaoTexto": "O que é, o que é? Está bem no meio do ovo?",
+   "pre": 98,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 280,
+   "charada": "O que é, o que é? Está bem no meio do ovo?",
+   "from": 7615
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 26,
+   "total": 50,
+   "iso": "🍞",
+   "img": "emoji/1f35e.svg",
+   "imgs": [
+    "emoji/1f35e.svg"
+   ],
+   "nome": "Pão",
+   "audio": "v012/pt/pais-pao.mp3",
+   "reacao": "v012/pt/charada-pao.mp3",
+   "reacaoTexto": "O que é, o que é? Quanto mais quente, mais fresco é?",
+   "pre": 108,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 290,
+   "charada": "O que é, o que é? Quanto mais quente, mais fresco é?",
+   "from": 7895
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 27,
+   "total": 50,
+   "iso": "🌽",
+   "img": "emoji/1f33d.svg",
+   "imgs": [
+    "emoji/1f33d.svg"
+   ],
+   "nome": "Milho",
+   "audio": "v012/pt/pais-milho.mp3",
+   "reacao": "v012/pt/charada-milho.mp3",
+   "reacaoTexto": "O que é, o que é? Tem barba e tem dentes, mas não é gente?",
+   "pre": 118,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 300,
+   "charada": "O que é, o que é? Tem barba e tem dentes, mas não é gente?",
+   "from": 8185
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "audio": "v012/pt/nivel-dificil.mp3",
+   "dur": 208,
+   "from": 8485
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 28,
+   "total": 50,
+   "iso": "🦆",
+   "img": "emoji/1f986.svg",
+   "imgs": [
+    "emoji/1f986.svg"
+   ],
+   "nome": "Pato",
+   "audio": "v012/pt/pais-pato.mp3",
+   "reacao": "v012/pt/charada-pato.mp3",
+   "reacaoTexto": "Qual é o animal que anda com as patas?",
+   "pre": 84,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 290,
+   "charada": "Qual é o animal que anda com as patas?",
+   "from": 8693
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 29,
+   "total": 50,
+   "iso": "🧤",
+   "img": "emoji/1f9e4.svg",
+   "imgs": [
+    "emoji/1f9e4.svg"
+   ],
+   "nome": "Luva",
+   "audio": "v012/pt/pais-luva.mp3",
+   "reacao": "v012/pt/charada-luva.mp3",
+   "reacaoTexto": "O que é, o que é? Tem cinco dedos, mas não tem unha?",
+   "pre": 113,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 319,
+   "charada": "O que é, o que é? Tem cinco dedos, mas não tem unha?",
+   "from": 8983
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 30,
+   "total": 50,
+   "iso": "🪭",
+   "img": "emoji/1faad.svg",
+   "imgs": [
+    "emoji/1faad.svg"
+   ],
+   "nome": "Ventilador",
+   "audio": "v012/pt/pais-ventilador.mp3",
+   "reacao": "v012/pt/charada-ventilador.mp3",
+   "reacaoTexto": "O que é, o que é? Dá muitas voltas e não sai do lugar?",
+   "pre": 112,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 318,
+   "charada": "O que é, o que é? Dá muitas voltas e não sai do lugar?",
+   "from": 9302
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 31,
+   "total": 50,
+   "iso": "💨",
+   "img": "emoji/1f4a8.svg",
+   "imgs": [
+    "emoji/1f4a8.svg"
+   ],
+   "nome": "Fumaça",
+   "audio": "v012/pt/pais-fumaca.mp3",
+   "reacao": "v012/pt/charada-fumaca.mp3",
+   "reacaoTexto": "O que é, o que é? Enche uma casa, mas não enche uma mão?",
+   "pre": 113,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 319,
+   "charada": "O que é, o que é? Enche uma casa, mas não enche uma mão?",
+   "from": 9620
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 32,
+   "total": 50,
+   "iso": "💧",
+   "img": "emoji/1f4a7.svg",
+   "imgs": [
+    "emoji/1f4a7.svg"
+   ],
+   "nome": "Água",
+   "audio": "v012/pt/pais-agua.mp3",
+   "reacao": "v012/pt/charada-agua.mp3",
+   "reacaoTexto": "O que é, o que é? Quanto mais lava, mais suja fica?",
+   "pre": 109,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 315,
+   "charada": "O que é, o que é? Quanto mais lava, mais suja fica?",
+   "from": 9939
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 33,
+   "total": 50,
+   "iso": "🧂",
+   "img": "emoji/1f9c2.svg",
+   "imgs": [
+    "emoji/1f9c2.svg"
+   ],
+   "nome": "Sal",
+   "audio": "v012/pt/pais-sal.mp3",
+   "reacao": "v012/pt/charada-sal.mp3",
+   "reacaoTexto": "O que é, o que é? Nasce na água e morre na água?",
+   "pre": 108,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 314,
+   "charada": "O que é, o que é? Nasce na água e morre na água?",
+   "from": 10254
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 34,
+   "total": 50,
+   "iso": "🪑",
+   "img": "emoji/1fa91.svg",
+   "imgs": [
+    "emoji/1fa91.svg"
+   ],
+   "nome": "Cadeira",
+   "audio": "v012/pt/pais-cadeira.mp3",
+   "reacao": "v012/pt/charada-cadeira.mp3",
+   "reacaoTexto": "O que é, o que é? Tem pernas, mas não anda, tem braços, mas não abraça?",
+   "pre": 142,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 348,
+   "charada": "O que é, o que é? Tem pernas, mas não anda, tem braços, mas não abraça?",
+   "from": 10568
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 35,
+   "total": 50,
+   "iso": "⛰️",
+   "img": "emoji/26f0.svg",
+   "imgs": [
+    "emoji/26f0.svg"
+   ],
+   "nome": "Montanha",
+   "audio": "v012/pt/pais-montanha.mp3",
+   "reacao": "v012/pt/charada-montanha.mp3",
+   "reacaoTexto": "O que é, o que é? Tem pé, mas não anda, e é mais alto que uma árvore?",
+   "pre": 132,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 338,
+   "charada": "O que é, o que é? Tem pé, mas não anda, e é mais alto que uma árvore?",
+   "from": 10916
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 36,
+   "total": 50,
+   "iso": "🛞",
+   "img": "emoji/1f6de.svg",
+   "imgs": [
+    "emoji/1f6de.svg"
+   ],
+   "nome": "Pneu",
+   "audio": "v012/pt/pais-pneu.mp3",
+   "reacao": "v012/pt/charada-pneu.mp3",
+   "reacaoTexto": "O que é, o que é? Quanto mais rodado, mais careca fica?",
+   "pre": 115,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 321,
+   "charada": "O que é, o que é? Quanto mais rodado, mais careca fica?",
+   "from": 11254
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 37,
+   "total": 50,
+   "iso": "🧊",
+   "img": "emoji/1f9ca.svg",
+   "imgs": [
+    "emoji/1f9ca.svg"
+   ],
+   "nome": "Gelo",
+   "audio": "v012/pt/pais-gelo.mp3",
+   "reacao": "v012/pt/charada-gelo.mp3",
+   "reacaoTexto": "O que é, o que é? É feito de água, mas morre se entrar na água?",
+   "pre": 127,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 333,
+   "charada": "O que é, o que é? É feito de água, mas morre se entrar na água?",
+   "from": 11575
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 38,
+   "total": 50,
+   "iso": "🔮",
+   "img": "emoji/1f52e.svg",
+   "imgs": [
+    "emoji/1f52e.svg"
+   ],
+   "nome": "Futuro",
+   "audio": "v012/pt/pais-futuro.mp3",
+   "reacao": "v012/pt/charada-futuro.mp3",
+   "reacaoTexto": "O que é, o que é? Está sempre na sua frente, mas você nunca vê?",
+   "pre": 129,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 335,
+   "charada": "O que é, o que é? Está sempre na sua frente, mas você nunca vê?",
+   "from": 11908
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 39,
+   "total": 50,
+   "iso": "🪙",
+   "img": "emoji/1fa99.svg",
+   "imgs": [
+    "emoji/1fa99.svg"
+   ],
+   "nome": "Moeda",
+   "audio": "v012/pt/pais-moeda.mp3",
+   "reacao": "v012/pt/charada-moeda.mp3",
+   "reacaoTexto": "O que é, o que é? Tem cara e tem coroa, mas não tem corpo?",
+   "pre": 120,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 326,
+   "charada": "O que é, o que é? Tem cara e tem coroa, mas não tem corpo?",
+   "from": 12243
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "audio": "v012/pt/nivel-impossivel.mp3",
+   "dur": 116,
+   "from": 12569
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 40,
+   "total": 50,
+   "iso": "🌅",
+   "img": "emoji/1f305.svg",
+   "imgs": [
+    "emoji/1f305.svg"
+   ],
+   "nome": "Horizonte",
+   "audio": "v012/pt/pais-horizonte.mp3",
+   "reacao": "v012/pt/charada-horizonte.mp3",
+   "reacaoTexto": "O que é, o que é? Quanto mais você corre atrás, mais ele foge?",
+   "pre": 122,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 328,
+   "charada": "O que é, o que é? Quanto mais você corre atrás, mais ele foge?",
+   "from": 12685
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 41,
+   "total": 50,
+   "iso": "🤐",
+   "img": "emoji/1f910.svg",
+   "imgs": [
+    "emoji/1f910.svg"
+   ],
+   "nome": "Segredo",
+   "audio": "v012/pt/pais-segredo.mp3",
+   "reacao": "v012/pt/charada-segredo.mp3",
+   "reacaoTexto": "O que é, o que é? Se você tem, quer contar. Se contar, não tem mais?",
+   "pre": 143,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 344,
+   "charada": "O que é, o que é? Se você tem, quer contar. Se contar, não tem mais?",
+   "from": 13013
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 42,
+   "total": 50,
+   "iso": "🗺️",
+   "img": "emoji/1f5fa.svg",
+   "imgs": [
+    "emoji/1f5fa.svg"
+   ],
+   "nome": "Mapa",
+   "audio": "v012/pt/pais-mapa.mp3",
+   "reacao": "v012/pt/charada-mapa.mp3",
+   "reacaoTexto": "O que é, o que é? Tem cidades sem casas e rios sem água?",
+   "pre": 120,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 326,
+   "charada": "O que é, o que é? Tem cidades sem casas e rios sem água?",
+   "from": 13357
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 43,
+   "total": 50,
+   "iso": "👣",
+   "img": "emoji/1f463.svg",
+   "imgs": [
+    "emoji/1f463.svg"
+   ],
+   "nome": "Passos",
+   "audio": "v012/pt/pais-passos.mp3",
+   "reacao": "v012/pt/charada-passos.mp3",
+   "reacaoTexto": "O que é, o que é? Quanto mais você dá, mais deixa para trás?",
+   "pre": 120,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 326,
+   "charada": "O que é, o que é? Quanto mais você dá, mais deixa para trás?",
+   "from": 13683
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 44,
+   "total": 50,
+   "iso": "💡",
+   "img": "emoji/1f4a1.svg",
+   "imgs": [
+    "emoji/1f4a1.svg"
+   ],
+   "nome": "Luz",
+   "audio": "v012/pt/pais-luz.mp3",
+   "reacao": "v012/pt/charada-luz.mp3",
+   "reacaoTexto": "O que é, o que é? Enche um quarto inteiro, mas não ocupa espaço?",
+   "pre": 126,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 332,
+   "charada": "O que é, o que é? Enche um quarto inteiro, mas não ocupa espaço?",
+   "from": 14009
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 45,
+   "total": 50,
+   "iso": "🗣️",
+   "img": "emoji/1f5e3.svg",
+   "imgs": [
+    "emoji/1f5e3.svg"
+   ],
+   "nome": "Eco",
+   "audio": "v012/pt/pais-eco.mp3",
+   "reacao": "v012/pt/charada-eco.mp3",
+   "reacaoTexto": "O que é, o que é? Fala todas as línguas sem nunca ter aprendido?",
+   "pre": 125,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 331,
+   "charada": "O que é, o que é? Fala todas as línguas sem nunca ter aprendido?",
+   "from": 14341
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 46,
+   "total": 50,
+   "iso": "⚰️",
+   "img": "emoji/26b0.svg",
+   "imgs": [
+    "emoji/26b0.svg"
+   ],
+   "nome": "Caixão",
+   "audio": "v012/pt/pais-caixao.mp3",
+   "reacao": "v012/pt/charada-caixao.mp3",
+   "reacaoTexto": "O que é, o que é? Quem faz não usa, quem compra não quer, quem usa não vê?",
+   "pre": 137,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 343,
+   "charada": "O que é, o que é? Quem faz não usa, quem compra não quer, quem usa não vê?",
+   "from": 14672
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 47,
+   "total": 50,
+   "iso": "🃏",
+   "img": "emoji/1f0cf.svg",
+   "imgs": [
+    "emoji/1f0cf.svg"
+   ],
+   "nome": "Baralho",
+   "audio": "v012/pt/pais-baralho.mp3",
+   "reacao": "v012/pt/charada-baralho.mp3",
+   "reacaoTexto": "O que é, o que é? Tem treze corações, mas nenhum outro órgão?",
+   "pre": 125,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 331,
+   "charada": "O que é, o que é? Tem treze corações, mas nenhum outro órgão?",
+   "from": 15015
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 48,
+   "total": 50,
+   "iso": "🧓",
+   "img": "emoji/1f9d3.svg",
+   "imgs": [
+    "emoji/1f9d3.svg"
+   ],
+   "nome": "Ser humano",
+   "audio": "v012/pt/pais-ser-humano.mp3",
+   "reacao": "v012/pt/charada-ser-humano.mp3",
+   "reacaoTexto": "O que é, o que é? Anda de quatro, depois com dois e no fim com três?",
+   "pre": 134,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 340,
+   "charada": "O que é, o que é? Anda de quatro, depois com dois e no fim com três?",
+   "from": 15346
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 49,
+   "total": 50,
+   "iso": "📅",
+   "img": "emoji/1f4c5.svg",
+   "imgs": [
+    "emoji/1f4c5.svg"
+   ],
+   "nome": "Amanhã",
+   "audio": "v012/pt/pais-amanha.mp3",
+   "reacao": "v012/pt/charada-amanha.mp3",
+   "reacaoTexto": "O que é, o que é? Está sempre chegando, mas nunca chega?",
+   "pre": 120,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 326,
+   "charada": "O que é, o que é? Está sempre chegando, mas nunca chega?",
+   "from": 15686
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 50,
+   "total": 50,
+   "iso": "🤞",
+   "img": "emoji/1f91e.svg",
+   "imgs": [
+    "emoji/1f91e.svg"
+   ],
+   "nome": "Promessa",
+   "audio": "v012/pt/pais-promessa.mp3",
+   "reacao": "v012/pt/charada-promessa.mp3",
+   "reacaoTexto": "O que é, o que é? Pode ser quebrado sem ninguém tocar?",
+   "pre": 112,
+   "pergunta": 144,
+   "segundos": 6,
+   "dur": 318,
+   "charada": "O que é, o que é? Pode ser quebrado sem ninguém tocar?",
+   "from": 16012
+  },
+  {
+   "tipo": "outro",
+   "audio": "v012/pt/outro.mp3",
+   "dur": 466,
+   "from": 16330
+  }
+ ]
+}

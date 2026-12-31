@@ -1,0 +1,11 @@
+node_modules/
+out/
+saida/
+public/sfx/
+*.mp4
+*.log
+.playwright-mcp/
+pesquisa/.token-*
+
+# trechos de músicas comerciais: nunca no repositório
+public/v*/trecho/

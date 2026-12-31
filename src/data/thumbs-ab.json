@@ -1,0 +1,314 @@
+{
+ "004": {
+  "A": {
+   "mascote": "inventor",
+   "pose": "desconfiado",
+   "cor": "#0f6b3a",
+   "cor2": "#22c55e",
+   "emojis": [
+    "emoji/1f989.svg"
+   ],
+   "pista": "C_R_J_",
+   "pergunta": "QUE ANIMAL É?",
+   "selo": "SÓ 3% ACERTAM!"
+  },
+  "B": {
+   "mascote": "bolinha",
+   "pose": "surpresa",
+   "cor": "#9a3412",
+   "cor2": "#fb923c",
+   "emojis": [
+    "emoji/1f40a.svg"
+   ],
+   "pista": "CRCDL",
+   "pergunta": "ACERTA ESSE?",
+   "selo": "SEM AS VOGAIS!"
+  }
+ },
+ "009": {
+  "A": {
+   "mascote": "inventor",
+   "pose": "rindo",
+   "cor": "#4c1d95",
+   "cor2": "#a855f7",
+   "emojis": [
+    "emoji/1f9fd.svg",
+    "emoji/1f34d.svg",
+    "emoji/1f30a.svg"
+   ],
+   "pergunta": "QUE DESENHO É?",
+   "selo": "ANOS 90!"
+  },
+  "B": {
+   "mascote": "bolinha",
+   "pose": "rindo",
+   "cor": "#115e59",
+   "cor2": "#2dd4bf",
+   "emojis": [
+    "emoji/1f431.svg",
+    "emoji/1f42d.svg",
+    "emoji/1f9c0.svg"
+   ],
+   "pergunta": "LEMBRA DESSE?",
+   "selo": "SÓ QUEM VIVEU!"
+  }
+ },
+ "011": {
+  "A": {
+   "mascote": "inventor",
+   "pose": "pensando",
+   "cor": "#7f1d1d",
+   "cor2": "#ef4444",
+   "emojis": [
+    "emoji/1f991.svg",
+    "emoji/1f53a.svg",
+    "emoji/2b55.svg"
+   ],
+   "pergunta": "QUAL SÉRIE?",
+   "selo": "98% ERRAM!"
+  },
+  "B": {
+   "mascote": "bolinha",
+   "pose": "pensando",
+   "cor": "#1e1b4b",
+   "cor2": "#4f46e5",
+   "emojis": [
+    "emoji/1f6b2.svg",
+    "emoji/1f526.svg",
+    "emoji/1f47e.svg"
+   ],
+   "pergunta": "ACERTA ESSA?",
+   "selo": "PELOS EMOJIS!"
+  }
+ },
+ "012": {
+  "A": {
+   "mascote": "inventor",
+   "pose": "desconfiado",
+   "cor": "#854d0e",
+   "cor2": "#facc15",
+   "emojis": [
+    "emoji/1faae.svg"
+   ],
+   "pista": "TEM DENTES MAS NÃO MORDE",
+   "pergunta": "O QUE É?",
+   "selo": "SÓ 5% ACERTAM!"
+  },
+  "B": {
+   "mascote": "bolinha",
+   "pose": "dica",
+   "cor": "#831843",
+   "cor2": "#ec4899",
+   "emojis": [
+    "emoji/1f34d.svg"
+   ],
+   "pista": "TEM COROA MAS NÃO É REI",
+   "pergunta": "VOCÊ RESOLVE?",
+   "selo": "CHARADAS!"
+  }
+ },
+ "008": {
+  "A": {
+   "mascote": "inventor",
+   "pose": "surpreso",
+   "cor": "#14532d",
+   "cor2": "#22c55e",
+   "emojis": [],
+   "foto": "v015/img/jogadores/vinicius-junior.jpg",
+   "pista": "VNCS JNR",
+   "pergunta": "SEM VOGAIS!",
+   "selo": "99% ERRAM!"
+  },
+  "B": {
+   "mascote": "bolinha",
+   "pose": "pensando",
+   "cor": "#1e3a8a",
+   "cor2": "#facc15",
+   "emojis": [],
+   "foto": "v015/img/jogadores/messi.jpg",
+   "silhueta": true,
+   "pergunta": "QUEM É?",
+   "selo": "SÓ CRAQUES ACERTAM!"
+  }
+ },
+ "002": {
+  "A": {
+   "mascote": "inventor",
+   "pose": "desconfiado",
+   "cor": "#0e7490",
+   "cor2": "#22d3ee",
+   "emojis": [
+    "flags-hd/np.svg"
+   ],
+   "pergunta": "QUE PAÍS É?",
+   "selo": "SÓ 2% ACERTAM!"
+  },
+  "B": {
+   "mascote": "bolinha",
+   "pose": "surpresa",
+   "cor": "#7c2d12",
+   "cor2": "#f97316",
+   "emojis": [
+    "flags-hd/bt.svg",
+    "flags-hd/kr.svg"
+   ],
+   "pergunta": "ACERTA ESSAS?",
+   "selo": "BANDEIRAS!"
+  }
+ },
+ "006": {
+  "A": {
+   "mascote": "inventor",
+   "pose": "pensando",
+   "cor": "#312e81",
+   "cor2": "#818cf8",
+   "emojis": [
+    "flags-hd/ch.svg",
+    "flags-hd/jp.svg"
+   ],
+   "pergunta": "QUAIS PAÍSES?",
+   "selo": "PARTE 2!"
+  },
+  "B": {
+   "mascote": "bolinha",
+   "pose": "rindo",
+   "cor": "#065f46",
+   "cor2": "#34d399",
+   "emojis": [
+    "flags-hd/ca.svg"
+   ],
+   "pergunta": "FÁCIL? SERÁ?",
+   "selo": "99% ERRAM!"
+  }
+ },
+ "001": {
+  "A": {
+   "mascote": "inventor",
+   "pose": "desconfiado",
+   "cor": "#1d4ed8",
+   "cor2": "#60a5fa",
+   "emojis": [
+    "flags-hd/ar.svg"
+   ],
+   "pista": "RGNTN",
+   "pergunta": "QUE PAÍS É?",
+   "selo": "SEM VOGAIS!"
+  },
+  "B": {
+   "mascote": "bolinha",
+   "pose": "pensando",
+   "cor": "#9d174d",
+   "cor2": "#f472b6",
+   "emojis": [],
+   "pista": "J P N",
+   "pergunta": "ACERTA ESSE?",
+   "selo": "SÓ CONSOANTES!"
+  }
+ },
+ "003": {
+  "A": {
+   "mascote": "inventor",
+   "pose": "surpreso",
+   "cor": "#b45309",
+   "cor2": "#fbbf24",
+   "emojis": [
+    "flags-hd/kr.svg"
+   ],
+   "pista": "CR D SL",
+   "pergunta": "QUE PAÍS É?",
+   "selo": "PARTE 2!"
+  },
+  "B": {
+   "mascote": "bolinha",
+   "pose": "surpresa",
+   "cor": "#4c1d95",
+   "cor2": "#a78bfa",
+   "emojis": [],
+   "pista": "TRNDD TBG",
+   "pergunta": "IMPOSSÍVEL?",
+   "selo": "SEM VOGAIS!"
+  }
+ },
+ "005": {
+  "A": {
+   "mascote": "inventor",
+   "pose": "rindo",
+   "cor": "#9a3412",
+   "cor2": "#fb923c",
+   "emojis": [
+    "emoji/1f355.svg"
+   ],
+   "pista": "PZZ",
+   "pergunta": "QUE COMIDA?",
+   "selo": "SEM VOGAIS!"
+  },
+  "B": {
+   "mascote": "bolinha",
+   "pose": "rindo",
+   "cor": "#831843",
+   "cor2": "#fb7185",
+   "emojis": [
+    "emoji/1f363.svg",
+    "emoji/1f32e.svg"
+   ],
+   "pergunta": "ACERTA TUDO?",
+   "selo": "99% ERRAM!"
+  }
+ },
+ "007": {
+  "A": {
+   "mascote": "inventor",
+   "pose": "pensando",
+   "cor": "#111827",
+   "cor2": "#ef4444",
+   "emojis": [
+    "emoji/1f981.svg",
+    "emoji/1f451.svg"
+   ],
+   "pergunta": "QUAL FILME?",
+   "selo": "PELOS EMOJIS!"
+  },
+  "B": {
+   "mascote": "bolinha",
+   "pose": "surpresa",
+   "cor": "#0c4a6e",
+   "cor2": "#38bdf8",
+   "emojis": [
+    "emoji/1f9ca.svg",
+    "emoji/1f6a2.svg",
+    "emoji/1f494.svg"
+   ],
+   "pergunta": "ACERTA ESSE?",
+   "selo": "99% ERRAM!"
+  }
+ },
+ "010": {
+  "A": {
+   "mascote": "inventor",
+   "pose": "desconfiado",
+   "cor": "#166534",
+   "cor2": "#4ade80",
+   "emojis": [
+    "emoji/1f43c.svg",
+    "emoji/1f43c.svg",
+    "emoji/1f43c.svg",
+    "emoji/1f428.svg"
+   ],
+   "pergunta": "ACHE O DIFERENTE",
+   "selo": "SÓ 1% ACHA!"
+  },
+  "B": {
+   "mascote": "bolinha",
+   "pose": "pensando",
+   "cor": "#7e22ce",
+   "cor2": "#e879f9",
+   "emojis": [
+    "emoji/1f34e.svg",
+    "emoji/1f345.svg",
+    "emoji/1f34e.svg"
+   ],
+   "pergunta": "VOCÊ ACHA?",
+   "selo": "TESTE DE VISÃO!"
+  }
+ }
+}

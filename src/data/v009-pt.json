@@ -1,0 +1,1821 @@
+{
+ "lang": "pt",
+ "fps": 24,
+ "leve": true,
+ "v2": true,
+ "musica": "oats-with-sugar.mp3",
+ "vozes": [
+  [
+   0,
+   321
+  ],
+  [
+   350,
+   395
+  ],
+  [
+   502,
+   547
+  ],
+  [
+   660,
+   705
+  ],
+  [
+   718,
+   763
+  ],
+  [
+   869,
+   914
+  ],
+  [
+   1027,
+   1072
+  ],
+  [
+   1185,
+   1230
+  ],
+  [
+   1343,
+   1388
+  ],
+  [
+   1401,
+   1456
+  ],
+  [
+   1562,
+   1607
+  ],
+  [
+   1720,
+   1765
+  ],
+  [
+   1878,
+   1923
+  ],
+  [
+   2036,
+   2081
+  ],
+  [
+   2094,
+   2151
+  ],
+  [
+   2257,
+   2302
+  ],
+  [
+   2415,
+   2460
+  ],
+  [
+   2573,
+   2618
+  ],
+  [
+   2731,
+   2776
+  ],
+  [
+   2789,
+   2834
+  ],
+  [
+   2940,
+   2985
+  ],
+  [
+   3008,
+   3094
+  ],
+  [
+   3201,
+   3256
+  ],
+  [
+   3369,
+   3414
+  ],
+  [
+   3427,
+   3472
+  ],
+  [
+   3578,
+   3636
+  ],
+  [
+   3749,
+   3791
+  ],
+  [
+   3904,
+   3962
+  ],
+  [
+   4074,
+   4129
+  ],
+  [
+   4142,
+   4187
+  ],
+  [
+   4293,
+   4338
+  ],
+  [
+   4451,
+   4496
+  ],
+  [
+   4609,
+   4654
+  ],
+  [
+   4767,
+   4812
+  ],
+  [
+   4825,
+   4875
+  ],
+  [
+   4981,
+   5016
+  ],
+  [
+   5129,
+   5174
+  ],
+  [
+   5287,
+   5332
+  ],
+  [
+   5445,
+   5492
+  ],
+  [
+   5505,
+   5563
+  ],
+  [
+   5669,
+   5714
+  ],
+  [
+   5827,
+   5872
+  ],
+  [
+   5985,
+   6033
+  ],
+  [
+   6146,
+   6196
+  ],
+  [
+   6209,
+   6254
+  ],
+  [
+   6360,
+   6405
+  ],
+  [
+   6518,
+   6563
+  ],
+  [
+   6576,
+   6621
+  ],
+  [
+   6727,
+   6779
+  ],
+  [
+   6802,
+   6994
+  ],
+  [
+   7125,
+   7171
+  ],
+  [
+   7308,
+   7356
+  ],
+  [
+   7369,
+   7414
+  ],
+  [
+   7544,
+   7592
+  ],
+  [
+   7729,
+   7774
+  ],
+  [
+   7911,
+   7956
+  ],
+  [
+   8093,
+   8138
+  ],
+  [
+   8151,
+   8206
+  ],
+  [
+   8336,
+   8381
+  ],
+  [
+   8518,
+   8563
+  ],
+  [
+   8700,
+   8745
+  ],
+  [
+   8882,
+   8928
+  ],
+  [
+   8941,
+   8998
+  ],
+  [
+   9128,
+   9175
+  ],
+  [
+   9188,
+   9233
+  ],
+  [
+   9363,
+   9408
+  ],
+  [
+   9431,
+   9531
+  ],
+  [
+   9661,
+   9708
+  ],
+  [
+   9844,
+   9889
+  ],
+  [
+   9902,
+   9947
+  ],
+  [
+   10077,
+   10122
+  ],
+  [
+   10259,
+   10304
+  ],
+  [
+   10441,
+   10486
+  ],
+  [
+   10623,
+   10668
+  ],
+  [
+   10681,
+   10726
+  ],
+  [
+   10856,
+   10901
+  ],
+  [
+   11038,
+   11083
+  ],
+  [
+   11220,
+   11265
+  ],
+  [
+   11402,
+   11447
+  ],
+  [
+   11460,
+   11510
+  ],
+  [
+   11640,
+   11685
+  ],
+  [
+   11698,
+   11763
+  ],
+  [
+   11893,
+   11938
+  ],
+  [
+   11951,
+   12386
+  ]
+ ],
+ "lembrete": "✍️ Anote seus acertos!",
+ "shortCta": {
+  "audio": "v009/pt/short-cta.mp3",
+  "dur": 130
+ },
+ "shortGanchos": [
+  {
+   "audio": "v009/pt/short1-gancho.mp3",
+   "dur": 88
+  },
+  {
+   "audio": "v009/pt/short2-gancho.mp3",
+   "dur": 62
+  },
+  {
+   "audio": "v009/pt/short3-gancho.mp3",
+   "dur": 80
+  },
+  {
+   "audio": "v009/pt/short4-gancho.mp3",
+   "dur": 83
+  },
+  {
+   "audio": "v009/pt/short5-gancho.mp3",
+   "dur": 81
+  },
+  {
+   "audio": "v009/pt/short6-gancho.mp3",
+   "dur": 56
+  },
+  {
+   "audio": "v009/pt/short7-gancho.mp3",
+   "dur": 95
+  },
+  {
+   "audio": "v009/pt/short8-gancho.mp3",
+   "dur": 83
+  }
+ ],
+ "total": 12446,
+ "modo": "emojis",
+ "imagemNaPergunta": false,
+ "textos": {
+  "cabecalho": "QUE DESENHO É ESSE?",
+  "niveis": {
+   "facil": "FÁCIL",
+   "medio": "MÉDIO",
+   "dificil": "DIFÍCIL",
+   "impossivel": "IMPOSSÍVEL"
+  },
+  "placar": [
+   "0–17: Bom começo",
+   "18–34: Mandou bem",
+   "35–47: Craque!",
+   "48–60: GÊNIO! 🧠"
+  ],
+  "canal": "Choque Mental",
+  "inscrevase": "INSCREVA-SE",
+  "exemplo": "Garfield",
+  "unidade": "DESENHOS"
+ },
+ "cenas": [
+  {
+   "tipo": "intro",
+   "audio": "v009/pt/intro.mp3",
+   "dur": 340,
+   "from": 0
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "audio": "v009/pt/nivel-facil.mp3",
+   "dur": 62,
+   "from": 340
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 1,
+   "total": 60,
+   "iso": "🧽🍍🌊",
+   "img": "emoji/1f9fd.svg",
+   "imgs": [
+    "emoji/1f9fd.svg",
+    "emoji/1f34d.svg",
+    "emoji/1f30a.svg"
+   ],
+   "nome": "Bob Esponja",
+   "audio": "v009/pt/pais-bob-esponja.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 402
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 2,
+   "total": 60,
+   "iso": "🍩📺👨‍👩‍👧‍👦",
+   "img": "emoji/1f369.svg",
+   "imgs": [
+    "emoji/1f369.svg",
+    "emoji/1f4fa.svg",
+    "emoji/1f468-200d-1f469-200d-1f467-200d-1f466.svg"
+   ],
+   "nome": "Os Simpsons",
+   "audio": "v009/pt/pais-os-simpsons.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 560
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 3,
+   "total": 60,
+   "iso": "🐦🔴🔨",
+   "img": "emoji/1f426.svg",
+   "imgs": [
+    "emoji/1f426.svg",
+    "emoji/1f534.svg",
+    "emoji/1f528.svg"
+   ],
+   "nome": "Pica-Pau",
+   "audio": "v009/pt/pais-pica-pau.mp3",
+   "reacao": "v009/pt/reacao-0.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 718
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 4,
+   "total": 60,
+   "iso": "🐱🐭🧀",
+   "img": "emoji/1f431.svg",
+   "imgs": [
+    "emoji/1f431.svg",
+    "emoji/1f42d.svg",
+    "emoji/1f9c0.svg"
+   ],
+   "nome": "Tom e Jerry",
+   "audio": "v009/pt/pais-tom-e-jerry.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 927
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 5,
+   "total": 60,
+   "iso": "⚡🐭🔴",
+   "img": "emoji/26a1.svg",
+   "imgs": [
+    "emoji/26a1.svg",
+    "emoji/1f42d.svg",
+    "emoji/1f534.svg"
+   ],
+   "nome": "Pokémon",
+   "audio": "v009/pt/pais-pokemon.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 1085
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 6,
+   "total": 60,
+   "iso": "🐉🟠⭐",
+   "img": "emoji/1f409.svg",
+   "imgs": [
+    "emoji/1f409.svg",
+    "emoji/1f7e0.svg",
+    "emoji/2b50.svg"
+   ],
+   "nome": "Dragon Ball",
+   "audio": "v009/pt/pais-dragon-ball.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 1243
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 7,
+   "total": 60,
+   "iso": "🐶👻🚐",
+   "img": "emoji/1f436.svg",
+   "imgs": [
+    "emoji/1f436.svg",
+    "emoji/1f47b.svg",
+    "emoji/1f690.svg"
+   ],
+   "nome": "Scooby-Doo",
+   "audio": "v009/pt/pais-scooby-doo.mp3",
+   "reacao": "v009/pt/reacao-1.mp3",
+   "reacaoTexto": null,
+   "pre": 61,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 219,
+   "from": 1401
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 8,
+   "total": 60,
+   "iso": "🐰🥕",
+   "img": "emoji/1f430.svg",
+   "imgs": [
+    "emoji/1f430.svg",
+    "emoji/1f955.svg"
+   ],
+   "nome": "Pernalonga",
+   "audio": "v009/pt/pais-pernalonga.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 1620
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 9,
+   "total": 60,
+   "iso": "🦴🦕🏠",
+   "img": "emoji/1f9b4.svg",
+   "imgs": [
+    "emoji/1f9b4.svg",
+    "emoji/1f995.svg",
+    "emoji/1f3e0.svg"
+   ],
+   "nome": "Os Flintstones",
+   "audio": "v009/pt/pais-os-flintstones.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 1778
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 10,
+   "total": 60,
+   "iso": "👧🐰🦷",
+   "img": "emoji/1f467.svg",
+   "imgs": [
+    "emoji/1f467.svg",
+    "emoji/1f430.svg",
+    "emoji/1f9b7.svg"
+   ],
+   "nome": "Turma da Mônica",
+   "audio": "v009/pt/pais-turma-da-monica.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 1936
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 11,
+   "total": 60,
+   "iso": "🔵🍄",
+   "img": "emoji/1f535.svg",
+   "imgs": [
+    "emoji/1f535.svg",
+    "emoji/1f344.svg"
+   ],
+   "nome": "Os Smurfs",
+   "audio": "v009/pt/pais-os-smurfs.mp3",
+   "reacao": "v009/pt/reacao-2.mp3",
+   "reacaoTexto": null,
+   "pre": 63,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 221,
+   "from": 2094
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 12,
+   "total": 60,
+   "iso": "🥬💪⚓",
+   "img": "emoji/1f96c.svg",
+   "imgs": [
+    "emoji/1f96c.svg",
+    "emoji/1f4aa.svg",
+    "emoji/2693.svg"
+   ],
+   "nome": "Popeye",
+   "audio": "v009/pt/pais-popeye.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 2315
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 13,
+   "total": 60,
+   "iso": "🐭🎩🏰",
+   "img": "emoji/1f42d.svg",
+   "imgs": [
+    "emoji/1f42d.svg",
+    "emoji/1f3a9.svg",
+    "emoji/1f3f0.svg"
+   ],
+   "nome": "Mickey Mouse",
+   "audio": "v009/pt/pais-mickey-mouse.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 2473
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 14,
+   "total": 60,
+   "iso": "🦆👔💢",
+   "img": "emoji/1f986.svg",
+   "imgs": [
+    "emoji/1f986.svg",
+    "emoji/1f454.svg",
+    "emoji/1f4a2.svg"
+   ],
+   "nome": "Pato Donald",
+   "audio": "v009/pt/pais-pato-donald.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 2631
+  },
+  {
+   "tipo": "item",
+   "nivel": "facil",
+   "cor": "#22C55E",
+   "n": 15,
+   "total": 60,
+   "iso": "🐱🍝😴",
+   "img": "emoji/1f431.svg",
+   "imgs": [
+    "emoji/1f431.svg",
+    "emoji/1f35d.svg",
+    "emoji/1f634.svg"
+   ],
+   "nome": "Garfield",
+   "audio": "v009/pt/pais-garfield.mp3",
+   "reacao": "v009/pt/reacao-ultimo.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 2789
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "audio": "v009/pt/nivel-medio.mp3",
+   "dur": 103,
+   "from": 2998
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 16,
+   "total": 60,
+   "iso": "⭐🛡️⚔️",
+   "img": "emoji/2b50.svg",
+   "imgs": [
+    "emoji/2b50.svg",
+    "emoji/1f6e1.svg",
+    "emoji/2694.svg"
+   ],
+   "nome": "Cavaleiros do Zodíaco",
+   "audio": "v009/pt/pais-cavaleiros-do-zodiaco.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 168,
+   "from": 3101
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 17,
+   "total": 60,
+   "iso": "🦖📟",
+   "img": "emoji/1f996.svg",
+   "imgs": [
+    "emoji/1f996.svg",
+    "emoji/1f4df.svg"
+   ],
+   "nome": "Digimon",
+   "audio": "v009/pt/pais-digimon.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 3269
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 18,
+   "total": 60,
+   "iso": "🌸🃏🪄",
+   "img": "emoji/1f338.svg",
+   "imgs": [
+    "emoji/1f338.svg",
+    "emoji/1f0cf.svg",
+    "emoji/1fa84.svg"
+   ],
+   "nome": "Sakura Card Captors",
+   "audio": "v009/pt/pais-sakura-card-captors.mp3",
+   "reacao": "v009/pt/reacao-3.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 222,
+   "from": 3427
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 19,
+   "total": 60,
+   "iso": "🐭🧠🌍",
+   "img": "emoji/1f42d.svg",
+   "imgs": [
+    "emoji/1f42d.svg",
+    "emoji/1f9e0.svg",
+    "emoji/1f30d.svg"
+   ],
+   "nome": "Pinky e Cérebro",
+   "audio": "v009/pt/pais-pinky-e-cerebro.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 155,
+   "from": 3649
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 20,
+   "total": 60,
+   "iso": "👧👧👧💥",
+   "img": "emoji/1f467.svg",
+   "imgs": [
+    "emoji/1f467.svg",
+    "emoji/1f467.svg",
+    "emoji/1f467.svg",
+    "emoji/1f4a5.svg"
+   ],
+   "nome": "Meninas Superpoderosas",
+   "audio": "v009/pt/pais-meninas-superpoderosas.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 170,
+   "from": 3804
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 21,
+   "total": 60,
+   "iso": "🧪👦🔬",
+   "img": "emoji/1f9ea.svg",
+   "imgs": [
+    "emoji/1f9ea.svg",
+    "emoji/1f466.svg",
+    "emoji/1f52c.svg"
+   ],
+   "nome": "O Laboratório de Dexter",
+   "audio": "v009/pt/pais-o-laboratorio-de-dexter.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 168,
+   "from": 3974
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 22,
+   "total": 60,
+   "iso": "💪🕶️💇‍♂️",
+   "img": "emoji/1f4aa.svg",
+   "imgs": [
+    "emoji/1f4aa.svg",
+    "emoji/1f576.svg",
+    "emoji/1f487-200d-2642-fe0f.svg"
+   ],
+   "nome": "Johnny Bravo",
+   "audio": "v009/pt/pais-johnny-bravo.mp3",
+   "reacao": "v009/pt/reacao-4.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 4142
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 23,
+   "total": 60,
+   "iso": "🐶😱🏚️",
+   "img": "emoji/1f436.svg",
+   "imgs": [
+    "emoji/1f436.svg",
+    "emoji/1f631.svg",
+    "emoji/1f3da.svg"
+   ],
+   "nome": "Coragem",
+   "audio": "v009/pt/pais-coragem.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 4351
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 24,
+   "total": 60,
+   "iso": "🏈👦🏙️",
+   "img": "emoji/1f3c8.svg",
+   "imgs": [
+    "emoji/1f3c8.svg",
+    "emoji/1f466.svg",
+    "emoji/1f3d9.svg"
+   ],
+   "nome": "Hey Arnold",
+   "audio": "v009/pt/pais-hey-arnold.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 4509
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 25,
+   "total": 60,
+   "iso": "👶🍼🧸",
+   "img": "emoji/1f476.svg",
+   "imgs": [
+    "emoji/1f476.svg",
+    "emoji/1f37c.svg",
+    "emoji/1f9f8.svg"
+   ],
+   "nome": "Rugrats",
+   "audio": "v009/pt/pais-rugrats.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 4667
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 26,
+   "total": 60,
+   "iso": "🃏🔺🐉",
+   "img": "emoji/1f0cf.svg",
+   "imgs": [
+    "emoji/1f0cf.svg",
+    "emoji/1f53a.svg",
+    "emoji/1f409.svg"
+   ],
+   "nome": "Yu-Gi-Oh",
+   "audio": "v009/pt/pais-yu-gi-oh.mp3",
+   "reacao": "v009/pt/reacao-5.mp3",
+   "reacaoTexto": null,
+   "pre": 56,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 204,
+   "from": 4825
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 27,
+   "total": 60,
+   "iso": "🌀⚔️🏟️",
+   "img": "emoji/1f300.svg",
+   "imgs": [
+    "emoji/1f300.svg",
+    "emoji/2694.svg",
+    "emoji/1f3df.svg"
+   ],
+   "nome": "Beyblade",
+   "audio": "v009/pt/pais-beyblade.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 5029
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 28,
+   "total": 60,
+   "iso": "🍥🦊🥷",
+   "img": "emoji/1f365.svg",
+   "imgs": [
+    "emoji/1f365.svg",
+    "emoji/1f98a.svg",
+    "emoji/1f977.svg"
+   ],
+   "nome": "Naruto",
+   "audio": "v009/pt/pais-naruto.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 5187
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 29,
+   "total": 60,
+   "iso": "🐉🏹🎢",
+   "img": "emoji/1f409.svg",
+   "imgs": [
+    "emoji/1f409.svg",
+    "emoji/1f3f9.svg",
+    "emoji/1f3a2.svg"
+   ],
+   "nome": "Caverna do Dragão",
+   "audio": "v009/pt/pais-caverna-do-dragao.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 160,
+   "from": 5345
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 30,
+   "total": 60,
+   "iso": "⚔️💪🏰",
+   "img": "emoji/2694.svg",
+   "imgs": [
+    "emoji/2694.svg",
+    "emoji/1f4aa.svg",
+    "emoji/1f3f0.svg"
+   ],
+   "nome": "He-Man",
+   "audio": "v009/pt/pais-he-man.mp3",
+   "reacao": "v009/pt/reacao-6.mp3",
+   "reacaoTexto": null,
+   "pre": 64,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 222,
+   "from": 5505
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 31,
+   "total": 60,
+   "iso": "🐱⚡🗡️",
+   "img": "emoji/1f431.svg",
+   "imgs": [
+    "emoji/1f431.svg",
+    "emoji/26a1.svg",
+    "emoji/1f5e1.svg"
+   ],
+   "nome": "Thundercats",
+   "audio": "v009/pt/pais-thundercats.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 5727
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 32,
+   "total": 60,
+   "iso": "🐢🥷🍕",
+   "img": "emoji/1f422.svg",
+   "imgs": [
+    "emoji/1f422.svg",
+    "emoji/1f977.svg",
+    "emoji/1f355.svg"
+   ],
+   "nome": "Tartarugas Ninja",
+   "audio": "v009/pt/pais-tartarugas-ninja.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 161,
+   "from": 5885
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 33,
+   "total": 60,
+   "iso": "🍌🍌🛌",
+   "img": "emoji/1f34c.svg",
+   "imgs": [
+    "emoji/1f34c.svg",
+    "emoji/1f34c.svg",
+    "emoji/1f6cc.svg"
+   ],
+   "nome": "Bananas de Pijama",
+   "audio": "v009/pt/pais-bananas-de-pijama.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 163,
+   "from": 6046
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 34,
+   "total": 60,
+   "iso": "📺👶☀️",
+   "img": "emoji/1f4fa.svg",
+   "imgs": [
+    "emoji/1f4fa.svg",
+    "emoji/1f476.svg",
+    "emoji/2600.svg"
+   ],
+   "nome": "Teletubbies",
+   "audio": "v009/pt/pais-teletubbies.mp3",
+   "reacao": "v009/pt/reacao-7.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 209,
+   "from": 6209
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 35,
+   "total": 60,
+   "iso": "🐶📓👦",
+   "img": "emoji/1f436.svg",
+   "imgs": [
+    "emoji/1f436.svg",
+    "emoji/1f4d3.svg",
+    "emoji/1f466.svg"
+   ],
+   "nome": "Doug",
+   "audio": "v009/pt/pais-doug.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 158,
+   "from": 6418
+  },
+  {
+   "tipo": "item",
+   "nivel": "medio",
+   "cor": "#FFD60A",
+   "n": 36,
+   "total": 60,
+   "iso": "🐻🌈❤️",
+   "img": "emoji/1f43b.svg",
+   "imgs": [
+    "emoji/1f43b.svg",
+    "emoji/1f308.svg",
+    "emoji/2764.svg"
+   ],
+   "nome": "Ursinhos Carinhosos",
+   "audio": "v009/pt/pais-ursinhos-carinhosos.mp3",
+   "reacao": "v009/pt/reacao-ultimo.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 96,
+   "segundos": 4,
+   "dur": 216,
+   "from": 6576
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "audio": "v009/pt/nivel-dificil.mp3",
+   "dur": 209,
+   "from": 6792
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 37,
+   "total": 60,
+   "iso": "🌍🦸‍♂️♻️",
+   "img": "emoji/1f30d.svg",
+   "imgs": [
+    "emoji/1f30d.svg",
+    "emoji/1f9b8-200d-2642-fe0f.svg",
+    "emoji/267b.svg"
+   ],
+   "nome": "Capitão Planeta",
+   "audio": "v009/pt/pais-capitao-planeta.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 183,
+   "from": 7001
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 38,
+   "total": 60,
+   "iso": "🧚‍♀️🧚‍♂️👦",
+   "img": "emoji/1f9da-200d-2640-fe0f.svg",
+   "imgs": [
+    "emoji/1f9da-200d-2640-fe0f.svg",
+    "emoji/1f9da-200d-2642-fe0f.svg",
+    "emoji/1f466.svg"
+   ],
+   "nome": "Padrinhos Mágicos",
+   "audio": "v009/pt/pais-padrinhos-magicos.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 185,
+   "from": 7184
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 39,
+   "total": 60,
+   "iso": "🐄🐔",
+   "img": "emoji/1f404.svg",
+   "imgs": [
+    "emoji/1f404.svg",
+    "emoji/1f414.svg"
+   ],
+   "nome": "A Vaca e o Frango",
+   "audio": "v009/pt/pais-a-vaca-e-o-frango.mp3",
+   "reacao": "v009/pt/reacao-0.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 236,
+   "from": 7369
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 40,
+   "total": 60,
+   "iso": "🐻🧺🌲",
+   "img": "emoji/1f43b.svg",
+   "imgs": [
+    "emoji/1f43b.svg",
+    "emoji/1f9fa.svg",
+    "emoji/1f332.svg"
+   ],
+   "nome": "Zé Colmeia",
+   "audio": "v009/pt/pais-ze-colmeia.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 7605
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 41,
+   "total": 60,
+   "iso": "🏎️🤪🐶",
+   "img": "emoji/1f3ce.svg",
+   "imgs": [
+    "emoji/1f3ce.svg",
+    "emoji/1f92a.svg",
+    "emoji/1f436.svg"
+   ],
+   "nome": "Corrida Maluca",
+   "audio": "v009/pt/pais-corrida-maluca.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 7787
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 42,
+   "total": 60,
+   "iso": "🚀🏠🤖",
+   "img": "emoji/1f680.svg",
+   "imgs": [
+    "emoji/1f680.svg",
+    "emoji/1f3e0.svg",
+    "emoji/1f916.svg"
+   ],
+   "nome": "Os Jetsons",
+   "audio": "v009/pt/pais-os-jetsons.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 7969
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 43,
+   "total": 60,
+   "iso": "🧪👦🚀",
+   "img": "emoji/1f9ea.svg",
+   "imgs": [
+    "emoji/1f9ea.svg",
+    "emoji/1f466.svg",
+    "emoji/1f680.svg"
+   ],
+   "nome": "Jimmy Neutron",
+   "audio": "v009/pt/pais-jimmy-neutron.mp3",
+   "reacao": "v009/pt/reacao-1.mp3",
+   "reacaoTexto": null,
+   "pre": 61,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 243,
+   "from": 8151
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 44,
+   "total": 60,
+   "iso": "👧🔴📟",
+   "img": "emoji/1f467.svg",
+   "imgs": [
+    "emoji/1f467.svg",
+    "emoji/1f534.svg",
+    "emoji/1f4df.svg"
+   ],
+   "nome": "Kim Possible",
+   "audio": "v009/pt/pais-kim-possible.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 8394
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 45,
+   "total": 60,
+   "iso": "🌙👧✨",
+   "img": "emoji/1f319.svg",
+   "imgs": [
+    "emoji/1f319.svg",
+    "emoji/1f467.svg",
+    "emoji/2728.svg"
+   ],
+   "nome": "Sailor Moon",
+   "audio": "v009/pt/pais-sailor-moon.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 8576
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 46,
+   "total": 60,
+   "iso": "🦸‍♂️🦸‍♀️🌍",
+   "img": "emoji/1f9b8-200d-2642-fe0f.svg",
+   "imgs": [
+    "emoji/1f9b8-200d-2642-fe0f.svg",
+    "emoji/1f9b8-200d-2640-fe0f.svg",
+    "emoji/1f30d.svg"
+   ],
+   "nome": "Liga da Justiça",
+   "audio": "v009/pt/pais-liga-da-justica.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 183,
+   "from": 8758
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 47,
+   "total": 60,
+   "iso": "🕵️‍♀️🌎🧥",
+   "img": "emoji/1f575-fe0f-200d-2640-fe0f.svg",
+   "imgs": [
+    "emoji/1f575-fe0f-200d-2640-fe0f.svg",
+    "emoji/1f30e.svg",
+    "emoji/1f9e5.svg"
+   ],
+   "nome": "Carmen Sandiego",
+   "audio": "v009/pt/pais-carmen-sandiego.mp3",
+   "reacao": "v009/pt/reacao-2.mp3",
+   "reacaoTexto": null,
+   "pre": 63,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 247,
+   "from": 8941
+  },
+  {
+   "tipo": "item",
+   "nivel": "dificil",
+   "cor": "#F97316",
+   "n": 48,
+   "total": 60,
+   "iso": "👻🧒",
+   "img": "emoji/1f47b.svg",
+   "imgs": [
+    "emoji/1f47b.svg",
+    "emoji/1f9d2.svg"
+   ],
+   "nome": "Gasparzinho",
+   "audio": "v009/pt/pais-gasparzinho.mp3",
+   "reacao": "v009/pt/reacao-ultimo.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 233,
+   "from": 9188
+  },
+  {
+   "tipo": "nivel",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "audio": "v009/pt/nivel-impossivel.mp3",
+   "dur": 116,
+   "from": 9421
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 49,
+   "total": 60,
+   "iso": "🗡️✖️",
+   "img": "emoji/1f5e1.svg",
+   "imgs": [
+    "emoji/1f5e1.svg",
+    "emoji/2716.svg"
+   ],
+   "nome": "Samurai X",
+   "audio": "v009/pt/pais-samurai-x.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 183,
+   "from": 9537
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 50,
+   "total": 60,
+   "iso": "👊👻",
+   "img": "emoji/1f44a.svg",
+   "imgs": [
+    "emoji/1f44a.svg",
+    "emoji/1f47b.svg"
+   ],
+   "nome": "Yu Yu Hakusho",
+   "audio": "v009/pt/pais-yu-yu-hakusho.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 9720
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 51,
+   "total": 60,
+   "iso": "👦😈🏠",
+   "img": "emoji/1f466.svg",
+   "imgs": [
+    "emoji/1f466.svg",
+    "emoji/1f608.svg",
+    "emoji/1f3e0.svg"
+   ],
+   "nome": "Pimentinha",
+   "audio": "v009/pt/pais-pimentinha.mp3",
+   "reacao": "v009/pt/reacao-3.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 233,
+   "from": 9902
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 52,
+   "total": 60,
+   "iso": "🏫⚽👧",
+   "img": "emoji/1f3eb.svg",
+   "imgs": [
+    "emoji/1f3eb.svg",
+    "emoji/26bd.svg",
+    "emoji/1f467.svg"
+   ],
+   "nome": "Recreio",
+   "audio": "v009/pt/pais-recreio.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 10135
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 53,
+   "total": 60,
+   "iso": "👦👦👦🍬",
+   "img": "emoji/1f466.svg",
+   "imgs": [
+    "emoji/1f466.svg",
+    "emoji/1f466.svg",
+    "emoji/1f466.svg",
+    "emoji/1f36c.svg"
+   ],
+   "nome": "Du Dudu e Edu",
+   "audio": "v009/pt/pais-du-dudu-e-edu.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 10317
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 54,
+   "total": 60,
+   "iso": "🥋🧿",
+   "img": "emoji/1f94b.svg",
+   "imgs": [
+    "emoji/1f94b.svg",
+    "emoji/1f9ff.svg"
+   ],
+   "nome": "Jackie Chan",
+   "audio": "v009/pt/pais-jackie-chan.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 10499
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 55,
+   "total": 60,
+   "iso": "🐒🚐🌍",
+   "img": "emoji/1f412.svg",
+   "imgs": [
+    "emoji/1f412.svg",
+    "emoji/1f690.svg",
+    "emoji/1f30d.svg"
+   ],
+   "nome": "Os Thornberrys",
+   "audio": "v009/pt/pais-os-thornberrys.mp3",
+   "reacao": "v009/pt/reacao-4.mp3",
+   "reacaoTexto": null,
+   "pre": 51,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 233,
+   "from": 10681
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 56,
+   "total": 60,
+   "iso": "🦆💢",
+   "img": "emoji/1f986.svg",
+   "imgs": [
+    "emoji/1f986.svg",
+    "emoji/1f4a2.svg"
+   ],
+   "nome": "Patolino",
+   "audio": "v009/pt/pais-patolino.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 10914
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 57,
+   "total": 60,
+   "iso": "🐹🌻",
+   "img": "emoji/1f439.svg",
+   "imgs": [
+    "emoji/1f439.svg",
+    "emoji/1f33b.svg"
+   ],
+   "nome": "Hamtaro",
+   "audio": "v009/pt/pais-hamtaro.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 11096
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 58,
+   "total": 60,
+   "iso": "🍜🥢",
+   "img": "emoji/1f35c.svg",
+   "imgs": [
+    "emoji/1f35c.svg",
+    "emoji/1f962.svg"
+   ],
+   "nome": "Pucca",
+   "audio": "v009/pt/pais-pucca.mp3",
+   "reacao": null,
+   "reacaoTexto": null,
+   "pre": 0,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 182,
+   "from": 11278
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 59,
+   "total": 60,
+   "iso": "🛡️🌀",
+   "img": "emoji/1f6e1.svg",
+   "imgs": [
+    "emoji/1f6e1.svg",
+    "emoji/1f300.svg"
+   ],
+   "nome": "Shurato",
+   "audio": "v009/pt/pais-shurato.mp3",
+   "reacao": "v009/pt/reacao-5.mp3",
+   "reacaoTexto": null,
+   "pre": 56,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 238,
+   "from": 11460
+  },
+  {
+   "tipo": "item",
+   "nivel": "impossivel",
+   "cor": "#EF4444",
+   "n": 60,
+   "total": 60,
+   "iso": "🦘🏙️",
+   "img": "emoji/1f998.svg",
+   "imgs": [
+    "emoji/1f998.svg",
+    "emoji/1f3d9.svg"
+   ],
+   "nome": "Rocko",
+   "audio": "v009/pt/pais-rocko.mp3",
+   "reacao": "v009/pt/reacao-ultimo-final.mp3",
+   "reacaoTexto": null,
+   "pre": 71,
+   "pergunta": 120,
+   "segundos": 5,
+   "dur": 253,
+   "from": 11698
+  },
+  {
+   "tipo": "outro",
+   "audio": "v009/pt/outro.mp3",
+   "dur": 495,
+   "from": 11951
+  }
+ ]
+}

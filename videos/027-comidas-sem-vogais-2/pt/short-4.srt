@@ -1,0 +1,27 @@
+1
+00:00:00,125 --> 00:00:02,285
+FRUTAS SEM AS VOGAIS!
+
+2
+00:00:09,292 --> 00:00:14,644
+Lichi! O lichi é originário da China e é cultivado há mais de dois mil anos.
+
+3
+00:00:21,958 --> 00:00:27,862
+Framboesa! A framboesa é parente do morango, mas por dentro é vazada, como um pequeno dedal.
+
+4
+00:00:35,167 --> 00:00:41,791
+Figo! O figo não é tecnicamente uma fruta: botanicamente, é uma flor que cresce voltada para dentro.
+
+5
+00:00:49,083 --> 00:00:55,491
+Ameixa! A ameixa seca é rica em fibras e é usada há séculos como remédio natural para a digestão.
+
+6
+00:01:02,792 --> 00:01:07,088
+Melão! O melão é da mesma família da abóbora e do pepino.
+
+7
+00:01:07,667 --> 00:01:10,931
+Qual você errou? Comenta aí e se inscreve!
